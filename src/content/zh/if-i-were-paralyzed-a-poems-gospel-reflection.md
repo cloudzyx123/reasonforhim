@@ -2,8 +2,11 @@
 urlName: if-i-were-paralyzed-a-poems-gospel-reflection
 section: literature
 title: 如果我是瘫子｜一首诗的福音默想
-description: "一首以《马可福音》瘫子蒙赦罪故事为灵感的诗歌，默想神赦罪之恩如何临到不能自救的人（附中英对照）。"
+description: "一首以《马可福音》瘫子蒙赦罪故事为灵感的诗歌，默想神赦罪之恩如何临到不能自救的人。"
 pubDate: '2025-08-02'
+updatedDate: '2026-11-30'
+contentFormat: poetry
+translationId: if-i-am-a-paralytic
 tags:
   - 赦罪
   - 救赎
@@ -21,10 +24,7 @@ draft: false
 
 诗人以这个“不能动弹的人”的角度，将人的绝望、被动、惊恐，甚至错误的期待，一一展现出来。直到那位“可以触摸的主”显明自己的身份：他不只是医生，更是审判者、也是被钉者。最后，赦罪临到，瘫子被唤起，一切归于各各他。
 
-英语译文由本人翻译，OpenAI略作润饰，愿能帮助更多读者体会其中的神学之美。
-
-
-
+本诗的英文译本见 [If I Am a Paralytic](/en/if-i-am-a-paralytic/)。
 
 ##### 如果我是瘫子
 王怡（2018年）
@@ -68,49 +68,6 @@ draft: false
 回头望见了各各他
 
 ![](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/4zx4a4389.webp)
-
-
-
-##### If I Am a Paralytic
-Wang Yi (tr. revised)
-
-
-If I am a paralytic,
-For a lifetime bound,
-Wouldn’t it be a strange kind of grace
-Even to be kidnapped?
-
-Unwillingly carried to a distant place,
-As if lifted from the earth,
-Then let down through a torn roof-space.
-
-O what ecstasy
-For one who could not move.
-The fabric of space split open,
-And I sway in streaming air.
-
-Now I am equal
-To those who run and leap.
-At last I was laid
-Before a man named Jesus.
-
-My bearers whispered:
-He is the Lord you can touch.
-And I, a cripple
-Thought him a healer.
-
-But the Judge looked at me
-As one who could not move—
-A prisoner nailed to the cross.
-Terror seized me.
-Then I heard him say,
-“Your sins are forgiven.”
-“Rise, take your cot, and walk.”
-
-I rose without willing it.
-Through weeping joy,
-I turned and saw—Golgotha,
-Where the paralyzed made me whole.
 
 ---
 
