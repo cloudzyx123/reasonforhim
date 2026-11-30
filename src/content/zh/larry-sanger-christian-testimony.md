@@ -1,7 +1,7 @@
 ---
 urlName: larry-sanger-christian-testimony
 section: faith
-title: "一个怀疑论哲学家如何成为基督徒？——维基百科联合创始人拉里·桑格的见证"
+title: "从怀疑论哲学家到基督徒——维基百科创始人拉里·桑格的信主见证"
 description: "曾有三十五年不信上帝的拉里·桑格，回顾自己如何重新审视上帝存在的论证，又如何在一次从头读起的圣经阅读中走向基督信仰。"
 pubDate: '2026-11-30'
 coverImage: /images/larry-sanger-christian-testimony/larry-sanger.jpg
