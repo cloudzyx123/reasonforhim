@@ -82,6 +82,19 @@
           "submittedAt": 1796037301892
         }
       ]
+    },
+    "facc43a4379f1abd8bc19cb58b15b47e": {
+      "url": "https://reasonforhim.com/en/if-i-am-a-paralytic/",
+      "planned": true,
+      "targets": [
+        {
+          "channelId": "6b05aad08541f09ecb8b43c3",
+          "state": "pending",
+          "createdAt": 1796052208407,
+          "updatedAt": 1796052208407,
+          "retryAt": 0
+        }
+      ]
     }
   }
 }
