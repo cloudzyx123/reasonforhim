@@ -62,6 +62,10 @@ I turned and saw—Golgotha.
 
 *Translated from the Chinese by Richard Zhang, with editorial assistance from OpenAI.* [Read the original poem and reflection in Chinese.](/zh/if-i-were-paralyzed-a-poems-gospel-reflection/)
 
+![Men lower the paralyzed man through the roof as Jesus reaches toward him from the left.](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/ewl5awlno.webp)
+
+*James Tissot, The Palsied Man Let Down through the Roof, 1886–1896. Opaque watercolor over graphite. [Brooklyn Museum](https://opencollection.brooklynmuseum.org/objects/4504), 00.159.123.*
+
 ## About Wang Yi
 
 Wang Yi (王怡) is a Chinese poet, essayist, legal scholar, and pastor. He taught law in Chengdu and wrote about film and constitutional government. In 2014 he published *The Cathedral*, a collection drawing on twenty years of his poetry. He helped found Early Rain Blessing Church in Chengdu and later pastored Early Rain Covenant Church, a congregation that grew out of it. [Wang Yi Library](https://wangyilibrary.com/en/faq)

@@ -82,5 +82,7 @@ draft: false
 
 ![](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/kovlux2yd.webp)
 
-![](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/ewl5awlno.webp)
+![众人从屋顶放下瘫子，画面左侧的耶稣向他伸出双手。](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/ewl5awlno.webp)
+
+*詹姆斯·蒂索（James Tissot），《从屋顶缒下的瘫子》，1886–1896 年。石墨底稿上施不透明水彩。[布鲁克林博物馆](https://opencollection.brooklynmuseum.org/objects/4504)藏，藏品编号 00.159.123。*
 
