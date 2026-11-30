@@ -62,6 +62,19 @@
           "submittedAt": 1795846686917
         }
       ]
+    },
+    "f39c2969b208c3d9ce886968a88c0787": {
+      "url": "https://reasonforhim.com/zh/larry-sanger-christian-testimony/",
+      "planned": true,
+      "targets": [
+        {
+          "channelId": "6b05aad08541f09ecb8b43c3",
+          "state": "pending",
+          "createdAt": 1796037301892,
+          "updatedAt": 1796037301892,
+          "retryAt": 0
+        }
+      ]
     }
   }
 }
