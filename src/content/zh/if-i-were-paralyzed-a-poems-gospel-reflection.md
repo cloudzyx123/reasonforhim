@@ -80,7 +80,9 @@ draft: false
 而是我们的心。
 
 
-![](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/kovlux2yd.webp)
+![身披蓝袍的基督向半坐半卧的病人伸出手，众人围在两旁。](/images/if-i-were-paralyzed-a-poems-gospel-reflection/pellegrini-christ-healing-the-paralytic.webp)
+
+*乔瓦尼·安东尼奥·佩莱格里尼（Giovanni Antonio Pellegrini），《基督医治瘫子》，1730–1731 年，布面油画。此作为维也纳卡尔教堂祭坛画的习作，现藏[布达佩斯美术博物馆](https://www.mfab.hu/artworks/9774/)。[图像来源：维基共享资源，公有领域](https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Pellegrini_-_Christ_Healing_the_Paralytic_-_WGA17141.jpg)。*
 
 ![众人从屋顶放下瘫子，画面左侧的耶稣向他伸出双手。](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/ewl5awlno.webp)
 
