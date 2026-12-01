@@ -11,3 +11,6 @@
 
 /share/*
   Cache-Control: public, max-age=86400
+
+https://:version.cloudzyx.workers.dev/*
+  X-Robots-Tag: noindex
