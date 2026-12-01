@@ -2,7 +2,7 @@ import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs
 import { lookup } from 'node:dns/promises';
 import { connect } from 'node:tls';
 import { setTimeout as pause } from 'node:timers/promises';
-import { articles, flatSitemap, indexBlocked, inspectHtml, locations, observation, origin, robotsAllows, sitemapIndex, xml } from './seo-inspect.mjs';
+import { aiRobotsPolicy, articles, flatSitemap, indexBlocked, inspectHtml, locations, observation, origin, robotsAllows, sitemapIndex, xml } from './seo-inspect.mjs';
 
 const full = process.argv.includes('--audit');
 const profiles = {
@@ -22,6 +22,7 @@ const counts = new Map();
 const inventory = new Map();
 const stopped = new Map();
 let rateLimited = false;
+let aiPolicy;
 
 async function get(url, profile) {
   const chain = [];
@@ -121,6 +122,14 @@ for (const profile of full ? Object.keys(profiles) : ['browser', 'Baiduspider'])
   await probe(robotsUrl, profile, r => {
     response(r, robotsUrl, /text\/plain/i);
     expect(/^User-agent:/im.test(r.body), 'Invalid robots.txt');
+    if (profile === 'browser') {
+      const paths = ['/zh/', '/en/', '/zh/archive/', '/en/archive/', '/subscribe/',
+        ...[...catalogue].map(url => new URL(url).pathname)];
+      aiPolicy = aiRobotsPolicy(r.body, paths);
+      for (const { purpose, agent, denied } of aiPolicy) {
+        if (purpose === 'search' && denied.length) problems.add(agent + ' Robots disallows ' + denied[0]);
+      }
+    }
     expect(r.body.includes('Sitemap: ' + sitemapIndex), 'Missing sitemap index declaration');
     if (process.env.SEO_STATE_PATH) expect(r.body.includes('Sitemap: ' + flatSitemap), 'Missing direct sitemap declaration');
     for (const url of [sitemapIndex, flatSitemap, origin + '/zh/', ...catalogue])
@@ -201,6 +210,12 @@ const summary = [
   'Cloudflare private logs, mainland-China vantage point and Baidu index data: unconfigured.',
   'Requests checked: ' + output.filter(row => !row.result.startsWith('unmeasured:')).length +
     '. Skipped after challenge/rate limit: ' + output.filter(row => row.result.startsWith('unmeasured:')).length + '.',
+  '### GEO · robots policy on public pages (browser response)',
+  aiPolicy?.map(({ purpose, agent, denied, total }) =>
+    '- ' + agent + ' (' + purpose + '): ' + (total - denied.length) + '/' + total + ' paths allowed' +
+    (denied.length ? ', first disallowed: ' + denied[0] : '')).join('\n') ?? 'unavailable',
+  'Verified AI traffic, referrals, measured citations and brand mentions: unavailable in this probe. ' +
+    '[Monthly sample and definitions](https://github.com/cloudzyx123/reasonforhim/blob/main/docs/geo-benchmark.md).',
   ...[...problems].map(message => '- ' + message),
 ].join('\n\n');
 for (const row of output) console.log(JSON.stringify(row));

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { articles, origin, flatSitemap, sitemapIndex, locations, inspectHtml, observation, robotsAllows, indexBlocked } from './seo-inspect.mjs';
+import { aiRobotsPolicy, articles, origin, flatSitemap, sitemapIndex, locations, inspectHtml, observation, robotsAllows, indexBlocked } from './seo-inspect.mjs';
 
 const read = url => readFileSync('dist' + new URL(url).pathname + (url.endsWith('/') ? 'index.html' : ''), 'utf8');
 const all = articles();
@@ -11,6 +11,19 @@ const children = locations(read(sitemapIndex), true);
 const rows = children.flatMap(({ loc }) => locations(read(loc)));
 const urls = rows.map(row => row.loc);
 const robots = read(origin + '/robots.txt');
+
+test('AI search policy covers public URLs independently of user fetch and training preferences', () => {
+  const paths = urls.map(url => new URL(url).pathname);
+  for (const { purpose, agent, denied } of aiRobotsPolicy(robots, paths)) {
+    if (purpose === 'search') assert.deepEqual(denied, [], agent);
+  }
+  const sample = 'User-agent: *\nAllow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: Claude-SearchBot\nDisallow: /zh/';
+  const result = aiRobotsPolicy(sample, ['/zh/', '/en/']);
+  const denied = agent => result.find(row => row.agent === agent).denied;
+  assert.deepEqual(denied('GPTBot'), ['/zh/', '/en/']);
+  assert.deepEqual(denied('Claude-SearchBot'), ['/zh/']);
+  assert.deepEqual(denied('ChatGPT-User'), []);
+});
 
 test('alert on a repeated fault, a new critical fault and one recovery', () => {
   const faults = ['browser /zh/ Cloudflare challenge'];
@@ -67,6 +80,15 @@ test('indexable pages render unique metadata, real article bodies and the declar
         [url, page.lang, entry.title, entry.description], url);
       assert.equal(schema.datePublished, new Date(entry.pubDate).toISOString(), url);
       assert.equal(schema.dateModified, new Date(entry.updatedDate || entry.pubDate).toISOString(), url);
+      const credit = entry.attribution;
+      for (const role of ['author', 'translator']) {
+        const name = credit?.[role]?.trim();
+        assert.deepEqual(schema[role], name ? { '@type': 'Person', name } : undefined, url + ' ' + role);
+        if (name) assert.ok(page.articleHeader.includes(name), url + ' visible ' + role);
+      }
+      assert.equal(schema.publisher?.['@type'], 'Organization', url);
+      assert.equal(schema.isBasedOn, credit?.sourceUrl || undefined, url);
+      if (schema.isBasedOn) assert.ok(page.links.includes(schema.isBasedOn), url + ' source');
       const translations = published.filter(item => item.lang !== entry.lang && entry.translationId && item.translationId === entry.translationId);
       assert.ok(translations.length <= 1, url);
       paired = translations[0]?.url;

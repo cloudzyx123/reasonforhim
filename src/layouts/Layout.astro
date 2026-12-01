@@ -1,6 +1,7 @@
 ---
 import { AUTHOR_EMAIL, HOME_SCREEN_GUIDE, LABELS, type Lang } from '../lib/i18n';
 import { canonicalUrl } from '../lib/share.mjs';
+import type { CollectionEntry } from 'astro:content';
 import '../styles/global.css';
 
 interface Alternate {
@@ -16,6 +17,7 @@ interface Props {
   path: string;
   /** 由 getAlternateLinks() 算出来的"这篇文章的其他语言版本"，没有就传 [] */
   alternates?: Alternate[];
+  attribution?: CollectionEntry<Lang>['data']['attribution'];
   pubDate?: Date;
   updatedDate?: Date;
   shareImage?: string;
@@ -23,7 +25,7 @@ interface Props {
   noindex?: boolean;
 }
 
-const { title, description, lang, path, alternates = [], pubDate, updatedDate, shareImage = '/share/grace.jpg', shareImageAlt, noindex = false } = Astro.props;
+const { title, description, lang, path, alternates = [], attribution, pubDate, updatedDate, shareImage = '/share/grace.jpg', shareImageAlt, noindex = false } = Astro.props;
 
 // Astro.site 来自 astro.config.mjs 里的 `site` 字段
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? '';
@@ -39,6 +41,9 @@ const jsonLd = pubDate ? {
   inLanguage: lang === 'zh' ? 'zh-Hans' : 'en',
   url: canonical,
   image: imageUrl,
+  author: attribution?.author ? { "@type": "Person", name: attribution.author } : undefined,
+  translator: attribution?.translator ? { "@type": "Person", name: attribution.translator } : undefined,
+  isBasedOn: attribution?.sourceUrl || undefined,
   publisher: {
     "@type": "Organization",
     name: lang === 'zh' ? '为何是祂' : 'Reason for Him',
@@ -101,7 +106,7 @@ const languageHref = (target: Lang) => target === lang ? path : alternates.find(
     )}
 
     <link rel="alternate" type="application/rss+xml" title={`${LABELS[lang].siteName} RSS`} href={`/${lang}/rss.xml`} />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
   </head>
   <body>
     <a class="skip-link" href="#main-content">{isZh ? '跳至正文' : 'Skip to content'}</a>
