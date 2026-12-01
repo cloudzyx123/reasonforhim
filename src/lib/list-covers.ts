@@ -1,6 +1,7 @@
 import { access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { coverImagePattern } from './cover-path.mjs';
 import { EDITORIAL_COVERS, getSection, type SectionId } from './editorial.ts';
 import type { Lang } from './i18n';
 
@@ -164,6 +165,11 @@ export function listCoverResolver(publicDir: URL, lang: Lang) {
       bodyCover && post.body?.includes(bodyCover.src) ? bodyCover : undefined,
       { src: mapped?.src, alt: mapped?.[lang] ?? '' },
     ];
+    // A new translation may share artwork stored under the original article's slug.
+    for (const match of (post.body ?? '').matchAll(/^\s*!\[([^\]\n]*)\]\((\/images\/[^\s)]+)\)\s*$/gm)) {
+      const [, alt, src] = match;
+      if (coverImagePattern.test(src) && !brandImages.has(src)) configured.push({ src, alt });
+    }
     const choices = configured.filter(choice => choice?.src && !brandImages.has(choice.src));
     if (page === 'archive') {
       choices.push(...configured.filter(choice => choice?.src && brandImages.has(choice.src)));
