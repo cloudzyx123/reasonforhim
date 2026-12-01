@@ -9,6 +9,20 @@ export const sitemapIndex = origin + '/sitemap-index.xml';
 export const flatSitemap = origin + '/sitemap-0.xml';
 export const indexBlocked = value => /\b(noindex|none)\b/i.test(value ?? '');
 
+// Product tokens are evaluated against the served file, independently of HTTP identity.
+export const aiAgents = {
+  search: ['OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot'],
+  user: ['ChatGPT-User', 'Claude-User', 'Perplexity-User'],
+  trainingOrOther: ['GPTBot', 'ClaudeBot', 'Google-Extended'],
+};
+
+export function aiRobotsPolicy(text, paths) {
+  return Object.entries(aiAgents).flatMap(([purpose, agents]) => agents.map(agent => {
+    const denied = paths.filter(path => !robotsAllows(text, agent, path));
+    return { purpose, agent, denied, total: paths.length };
+  }));
+}
+
 export function observation(previous, problems, count) {
   const active = [...problems].sort();
   const confirmed = active.filter(issue => previous.active?.includes(issue) ||
@@ -61,7 +75,7 @@ function textOf(node) {
 
 export function inspectHtml(html) {
   const page = { titles: [], descriptions: [], canonical: [], robots: [], h1: [], alternates: [],
-    links: [], schemas: [], lang: '', body: '', missing: false };
+    links: [], schemas: [], articleHeader: '', lang: '', body: '', missing: false };
   function visit(node) {
     const tag = node.tagName;
     const a = Object.fromEntries((node.attrs ?? []).map(attr => [attr.name, attr.value]));
@@ -74,6 +88,7 @@ export function inspectHtml(html) {
     if (tag === 'a' && a.href) page.links.push(a.href);
     if (tag === 'h1') page.h1.push(textOf(node).trim());
     if (tag === 'script' && a.type === 'application/ld+json') page.schemas.push(JSON.parse(textOf(node)));
+    if (tag === 'header' && a.class?.split(/\s+/).includes('article-header')) page.articleHeader = textOf(node);
     if (tag === 'article' && a.class?.split(/\s+/).includes('prose')) page.body = textOf(node).trim();
     if (a.id === 'missing-page') page.missing = true;
     for (const child of node.childNodes ?? []) visit(child);

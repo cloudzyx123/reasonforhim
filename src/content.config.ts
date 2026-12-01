@@ -7,6 +7,11 @@ import { coverImagePattern } from './lib/cover-path.mjs';
 const postSchema = z.object({
   // CMS 的英文文件名输入；不用 Astro 保留的 slug 字段，以免覆盖现有路由。
   urlName: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).optional(),
+  attribution: z.object({
+    author: z.string().trim().nullish(),
+    translator: z.string().trim().nullish(),
+    sourceUrl: z.union([z.literal(''), z.url({ protocol: /^https?$/ })]).nullish(),
+  }).nullish(),
   title: z.string(),
   description: z.string(),
   contentFormat: z.enum(['prose', 'poetry']).default('prose'),

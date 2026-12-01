@@ -1,6 +1,9 @@
 ---
 urlName: larry-sanger-christian-testimony
 section: faith
+attribution:
+  author: 拉里·桑格
+  sourceUrl: https://larrysanger.org/2025/02/how-a-skeptical-philosopher-becomes-a-christian/
 title: "从怀疑论哲学家到基督徒——维基百科创始人拉里·桑格的信主见证"
 description: "曾有三十五年多的时间不信上帝的拉里·桑格，回顾自己如何重新审视上帝存在的论证，又如何在一次从头读起的圣经阅读中走向基督信仰。"
 pubDate: '2026-11-30'

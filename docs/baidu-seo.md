@@ -35,3 +35,40 @@ Pages CMS 保存正式文章后，Astro 会从公开文章生成静态正文、�
 ## 停用与回退
 
 Actions → Production SEO health → 右上菜单 → Disable workflow，可单独停用监测。若需撤回整项变更，在已合并 PR 上用 Revert 建立回退 PR，审阅后走正常部署流程。回退影响监测、SEO 测试、robots 的第二条 Sitemap 声明和新增的两处索引保护；文章、CMS 数据和现有 Sitemap 路径独立于本次变更。
+
+## GEO 增量基线与维护（核验于 2026-12-01）
+
+正式主分支为 `1c0265c`。百度 SEO [PR #26](https://github.com/cloudzyx123/reasonforhim/pull/26) 尚待审阅，本次从其 `583b3c6` 派生。主分支独有的后续插图提交涉及另外两篇诗页。#26 的日常工作流与本次增量都要进入默认分支后才会按计划运行。生产静态资产由 Cloudflare Workers 提供，仓库中的 GitHub Pages 工作流用于热门榜。[基础 SEO PR #2](https://github.com/cloudzyx123/reasonforhim/pull/2) · [#26 的 CI](https://github.com/cloudzyx123/reasonforhim/actions/runs/46548418854)
+
+| 状态 / 功能 | 已有实现与证据 | GEO 需求及处理 |
+|---|---|---|
+| EXISTING — REUSE · 搜索发现、索引与语言 | `astro.config.mjs`、`public/robots.txt`、双语 RSS、`Layout.astro`、#2 和 #26 的 SEO 测试 | 保留 sitemap、canonical、hreflang、noindex 与草稿排除。原有 Googlebot、Bingbot、Baiduspider 检查继续覆盖公开路径。 |
+| EXISTING — REUSE · 正文提取与运维 | `ArticleLayout.astro` 静态输出 H1、article、引文与脚注；`seo.test.mjs`、构建后链接及脚注检查、#26 生产探针 | 复用站内可达性、404、元数据和链接验证；性能及部署无 GEO 专项缺口。 |
+| EXISTING — EXTEND · AI 搜索与检索偏好 | #26 的 `robotsAllows` 与 `seo-health.mjs` 原只检查通用搜索代理 | 复用现有请求，对同一份 robots 响应分代理检查公开路径。搜索抓取被拒时按已有机制告警；用户检索、训练及其他用途记录观测值。 |
+| BLOCKED — OWNER ACTION · 边缘防护与训练取舍 | 线上通配放行；Zone 查询 HTTP 403，分析查询 HTTP 401；#26 留有针对不同请求来源的 Challenge 证据 | 真实身份、WAF 及训练意向待核对。见 [所有者事项](../OWNER_ACTIONS.md)。 |
+| EXISTING — EXTEND · 归因与 CMS | 原有 `BlogPosting` 有发布者、标题、摘要、语言及日期。桑格和童话两篇正文已有署名、原作链接；`.pages.yml` 与 Collection 缺少对应输入 | 一个可选署名组提供个人原作者、个人译者、原作网址；模板一次读取，同时用于页首及标准 JSON-LD。两个样本只补元数据。 |
+| EXISTING — REUSE · 日期、作品及版权 | 原题、原作日期和版权说明已可在相应正文阅读，例如桑格的“原文与延伸阅读”和科学与信仰访谈的“本文原载” | 本站日期继续取现有字段。原作日期、授权与角色复杂时保留编辑说明。没有证据的历史字段留空。 |
+| EXISTING — REUSE · 主题发现 | `docs/content-navigation.md`、`src/lib/editorial.ts`、`ArticleLayout.astro` 已按栏目和标签推荐最多三篇，馆藏可查主题 | “科学与信仰”可串联伦诺克斯、理性背后的信心、五位学者访谈；文学栏目已有路易斯、托尔金、麦克唐纳。保留当前入口；未来专题导言须作者审阅。 |
+| MISSING — IMPLEMENT · 月度引用基线 | #26 报告只观测 HTTP；`article-popularity.yml` 汇总 Web Analytics 页面加载量 | [基准问题及首轮抽样](geo-benchmark.md)列出 30 道自然问题、2 道品牌题、统一记录表和分母。沿用已有报告，不增设调度。 |
+| UNNECESSARY — SKIP · 重新验证、提交与实验协议 | #26 已记录百度提交及未启用的 IndexNow；当前没有新的索引时效需求。Google 未要求 AI 专属文件 | 保留现有接入状态。跳过 llms.txt、全文导出、AI 专属 Markdown、第三方评分及重复专题页。 |
+
+### 爬虫用途与证据
+
+| 服务 | 搜索与索引 | 用户主动访问 | 训练或其他用途 |
+|---|---|---|---|
+| OpenAI | OAI-SearchBot | ChatGPT-User；提供方说明用户触发的请求可能不适用 robots 规则 | GPTBot |
+| Anthropic | Claude-SearchBot | Claude-User；提供方说明这三种代理遵守 robots 偏好 | ClaudeBot |
+| Perplexity | PerplexityBot | Perplexity-User；提供方说明用户触发的读取通常忽略 robots | 上述两个代理均未用于基础模型训练 |
+| Google | Googlebot；搜索的 AI 功能沿用可索引且可展示摘要的基本条件 | — | Google-Extended 是控制标记，没有单独 HTTP UA，涉及部分其他系统的训练和 grounding |
+| Microsoft、百度 | 复用已有 Bingbot、Baiduspider 检查 | — | 不从这些名称推断训练授权 |
+
+用途及 robots 的适用范围按官方文档核对。署名一致性属于有依据的编辑及机器可读性改进。它对本站实际引用率的影响仍待按月观察。目前没有把任何第三方分数作为上线条件。[OpenAI](https://developers.openai.com/api/docs/bots) · [Anthropic](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) · [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) · [Google Search Central](https://developers.google.com/search/docs/appearance/ai-features) · [Google 抓取标记](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers#google-extended) · [Schema.org 译者](https://schema.org/translator) · [作品来源](https://schema.org/isBasedOn)
+
+**生产实测。** 本次普通请求读取到 `User-agent: *` 和 `Allow: /`，只有原有 Sitemap Index 声明。对童话译文分别使用上表六个 AI 搜索与用户访问名称，六次均返回 HTTP 200 且初始 HTML 包含正文，返回的 Ray 均以 SJC 结尾。OAI-SearchBot 样本 Ray 为 `a6319a71eecce16d-SJC`。#26 的 GitHub 出口则曾收到 HTML Challenge。两组观察可同时成立。身份验证、地区差异、边缘规则及第三方作品的训练许可不能从这些 GET 推导。[线上 robots](https://reasonforhim.com/robots.txt) · [样本译文](https://reasonforhim.com/zh/three-objections-to-fairy-tales-and-cs-lewiss-response/) · [#26 生产观测](https://github.com/cloudzyx123/reasonforhim/actions/runs/46548418812)
+
+### 平时怎样查看和处理
+
+- 正常文章继续按现有流程发布。原作者或译者个人姓名、原作链接确有依据时可选填一次；多人、机构、编译、校订及授权限制沿用正文说明。没有确认的信息可留空。桑格的校订方沿用正文署名，童话文的原作者是 Joe Rigney。旧稿无须逐篇补录。原作网址仅接受完整 HTTP(S) 地址。[Astro 内容集合](https://docs.astro.build/en/guides/content-collections/)
+- 在 Actions → **Production SEO health** → 运行 → **Summary** 看每个标记允许的公开路径数；失败行给出首个受影响路径。监测重用普通请求取得的 robots，无新增外部 GET。检索或训练标记的结果可供核对政策；已确认搜索代理被误禁须检查 robots 的具体分组。普通文章缺少可选署名不产生错误。发现真实内容角色不一致时修正相应元数据。
+- 上述 Summary 提供月度抽样入口。Cloudflare Web Analytics 的热门榜只有页面加载量；当前运行未获引荐分解或可验证爬虫记录。Google Search Console 的 Web 搜索表现含 Google AI 搜索流量；它不能给出本站跨平台引用率。Bing Webmaster Tools → **AI Performance** 如有可见数据，可按月记录引用次数和被引 URL。百度后台搜录数据沿用原有流程。当前会话没有这三个站长后台的相应私有报表，账号验证状态未推断。[Google 计量说明](https://developers.google.com/search/docs/appearance/ai-features) · [Bing AI Performance](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) · [Cloudflare 指标](https://developers.cloudflare.com/ai-crawl-control/features/analyze-ai-traffic/)
+- 可随时暂停月度抽样或留空新文章的署名组。要单独撤回 GEO 增量，在 **GEO PR** 上执行 Revert 并按原流程部署。若合并后已有新文章填过署名，保留其源文件里的信息供日后恢复。若只需停用整个生产探针，使用上文的 Disable workflow；这也会暂停原有 SEO 观测。
