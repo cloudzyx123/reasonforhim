@@ -4,7 +4,7 @@ section: literature
 title: 如果我是瘫子｜一首诗的福音默想
 description: "一首以《马可福音》瘫子蒙赦罪故事为灵感的诗歌，默想神赦罪之恩如何临到不能自救的人。"
 pubDate: '2025-08-02'
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-01'
 contentFormat: poetry
 translationId: if-i-am-a-paralytic
 tags:
@@ -80,9 +80,9 @@ draft: false
 而是我们的心。
 
 
-![身披蓝袍的基督向半坐半卧的病人伸出手，众人围在两旁。](/images/if-i-were-paralyzed-a-poems-gospel-reflection/pellegrini-christ-healing-the-paralytic.webp)
+![众人从屋顶将瘫子缒到耶稣面前。](/images/if-i-were-paralyzed-a-poems-gospel-reflection/newton-healing-the-paralytic.webp)
 
-*乔瓦尼·安东尼奥·佩莱格里尼（Giovanni Antonio Pellegrini），《基督医治瘫子》，1730–1731 年，布面油画。此作为维也纳卡尔教堂祭坛画的习作，现藏[布达佩斯美术博物馆](https://www.mfab.hu/artworks/9774/)。[图像来源：维基共享资源，公有领域](https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Pellegrini_-_Christ_Healing_the_Paralytic_-_WGA17141.jpg)。*
+*《瘫子得医治，罪得赦免》。查尔斯·鲁本·赖利绘，詹姆斯·牛顿刻，约1795年。[惠康收藏馆](https://wellcomecollection.org/works/cnz9nrvm)藏，公有领域。*
 
 ![众人从屋顶放下瘫子，画面左侧的耶稣向他伸出双手。](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/ewl5awlno.webp)
 

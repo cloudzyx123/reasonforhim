@@ -3,6 +3,7 @@ urlName: if-i-am-a-paralytic
 title: If I Am a Paralytic
 description: "In Wang Yi’s poem on Mark 2, a man is lowered through a roof in search of healing. The first words he hears from Jesus take him by surprise."
 pubDate: '2026-11-30'
+updatedDate: '2026-12-01'
 section: literature
 contentFormat: poetry
 translationId: if-i-am-a-paralytic
@@ -17,6 +18,10 @@ draft: false
 *By Wang Yi · June 21, 2018*
 
 In Mark 2:1–12, four men open a hole in a roof and lower a paralyzed man to Jesus. What is it like to be the one on the mat? In Wang Yi’s poem, even the rush of air is a wonder to a man who cannot move. He thinks he has come to see a doctor. Then Jesus speaks of forgiveness.
+
+![A man on a mat is lowered through the roof into the crowded room where Jesus is waiting.](/images/if-i-were-paralyzed-a-poems-gospel-reflection/newton-healing-the-paralytic.webp)
+
+*The Sick of the Palsy Healed and His Sins Forgiven. Drawn by Charles Reuben Ryley and engraved by James Newton, c. 1795. [Wellcome Collection](https://wellcomecollection.org/works/cnz9nrvm). Public domain.*
 
 ---
 
@@ -57,6 +62,8 @@ At last I heard him say,
 I rose without willing it.
 Weeping for joy,
 I turned and saw—Golgotha.
+
+![Three crosses on Golgotha.](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/4zx4a4389.webp)
 
 ---
 
