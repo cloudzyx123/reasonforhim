@@ -2,7 +2,7 @@ import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs
 import { lookup } from 'node:dns/promises';
 import { connect } from 'node:tls';
 import { setTimeout as pause } from 'node:timers/promises';
-import { articles, flatSitemap, indexBlocked, inspectHtml, locations, origin, robotsAllows, sitemapIndex, xml } from './seo-inspect.mjs';
+import { articles, flatSitemap, indexBlocked, inspectHtml, locations, observation, origin, robotsAllows, sitemapIndex, xml } from './seo-inspect.mjs';
 
 const full = process.argv.includes('--audit');
 const profiles = {
@@ -50,7 +50,11 @@ async function get(url, profile) {
 }
 
 async function probe(url, profile, validate) {
-  const scope = profile + '/' + new URL(url).host;
+  const target = new URL(url);
+  // Sample HTML and discovery files independently when the edge challenges one class.
+  const kind = target.pathname === '/' ? 'redirect' :
+    /\.(xml|txt)$/.test(target.pathname) ? 'discovery' : 'page';
+  const scope = [profile, target.host, kind].join('/');
   if (rateLimited || (stopped.get(scope) ?? 0) >= 2) {
     output.push({ url, profile, result: 'unmeasured: repeated challenge or rate limit' });
     return;
@@ -118,6 +122,7 @@ for (const profile of full ? Object.keys(profiles) : ['browser', 'Baiduspider'])
     response(r, robotsUrl, /text\/plain/i);
     expect(/^User-agent:/im.test(r.body), 'Invalid robots.txt');
     expect(r.body.includes('Sitemap: ' + sitemapIndex), 'Missing sitemap index declaration');
+    if (process.env.SEO_STATE_PATH) expect(r.body.includes('Sitemap: ' + flatSitemap), 'Missing direct sitemap declaration');
     for (const url of [sitemapIndex, flatSitemap, origin + '/zh/', ...catalogue])
       expect(robotsAllows(r.body, profile, new URL(url).pathname), 'Robots disallows ' + new URL(url).pathname);
     return { directDeclaration: r.body.includes('Sitemap: ' + flatSitemap), bytes: Buffer.byteLength(r.body) };
@@ -127,6 +132,7 @@ for (const profile of full ? Object.keys(profiles) : ['browser', 'Baiduspider'])
     return { children: locations(r.body, true).map(entry => entry.loc) };
   });
   const urls = [];
+  let complete = Boolean(maps);
   for (const child of maps?.children ?? [flatSitemap]) {
     const result = await probe(child, profile, r => {
       response(r, child, /xml/i);
@@ -135,12 +141,16 @@ for (const profile of full ? Object.keys(profiles) : ['browser', 'Baiduspider'])
       return { locations: list };
     });
     if (result) urls.push(...result.locations);
+    else complete = false;
   }
-  if (maps && urls.length) {
+  if (complete && urls.length) {
     const unique = new Set(urls);
     counts.set(profile, urls.filter(url => catalogue.has(url) && url.startsWith(origin + '/zh/')).length);
     if (unique.size !== urls.length || published.some(entry => !unique.has(entry.url)))
       problems.add(profile + ' sitemap duplicate or missing published URL (check deployment lag)');
+    if (urls.some(url => /^\/(zh|en)\/[^/]+\/$/.test(new URL(url).pathname) &&
+        !url.endsWith('/archive/') && !catalogue.has(url)))
+      problems.add(profile + ' unexpected article in sitemap (check deployment lag)');
   }
   const checks = new Map();
   const addPage = (url, canonical = url, article = false, indexable = true) =>
@@ -153,9 +163,9 @@ for (const profile of full ? Object.keys(profiles) : ['browser', 'Baiduspider'])
       return result;
     });
   addPage(origin + '/zh/');
+  if (representative) addPage(representative.url, representative.url, true);
   addPage(origin + '/en/');
   addPage(origin + '/zh/archive/');
-  if (representative) addPage(representative.url, representative.url, true);
   if (full) {
     for (const url of urls) addPage(url, url, catalogue.has(url));
     for (const article of chinese) addPage(article.url, article.url, true);
@@ -181,14 +191,8 @@ for (const profile of full ? Object.keys(profiles) : ['browser', 'Baiduspider'])
 const statePath = process.env.SEO_STATE_PATH;
 const previous = statePath && existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : {};
 const count = counts.get('browser') ?? counts.get('Baiduspider');
-const failed = problems.size > 0;
-const streak = failed ? (previous.streak ?? 0) + 1 : 0;
-const severe = [...problems].some(problem => /Unexpected noindex|Canonical mismatch|Robots disallows/.test(problem));
-const alert = failed && !previous.alerted && (severe || streak >= 2);
-const alerted = failed && (previous.alerted || alert);
-const status = !failed ? (previous.alerted ? 'Recovered' : 'Healthy') :
-  alerted ? 'Confirmed probe failure' : 'First failed observation; confirmation pending';
-if (statePath) writeFileSync(statePath, JSON.stringify({ streak, alerted, count: count ?? previous.count }));
+const { status, alert, state } = observation(previous, problems, count);
+if (statePath) writeFileSync(statePath, JSON.stringify(state));
 const summary = [
   '## Production SEO · ' + status,
   'GET results from this runner. User-agent simulation cannot authenticate a crawler.',

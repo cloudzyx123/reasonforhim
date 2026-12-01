@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { articles, origin, flatSitemap, sitemapIndex, locations, inspectHtml, robotsAllows, indexBlocked } from './seo-inspect.mjs';
+import { articles, origin, flatSitemap, sitemapIndex, locations, inspectHtml, observation, robotsAllows, indexBlocked } from './seo-inspect.mjs';
 
 const read = url => readFileSync('dist' + new URL(url).pathname + (url.endsWith('/') ? 'index.html' : ''), 'utf8');
 const all = articles();
@@ -11,6 +11,20 @@ const children = locations(read(sitemapIndex), true);
 const rows = children.flatMap(({ loc }) => locations(read(loc)));
 const urls = rows.map(row => row.loc);
 const robots = read(origin + '/robots.txt');
+
+test('alert on a repeated fault, a new critical fault and one recovery', () => {
+  const faults = ['browser /zh/ Cloudflare challenge'];
+  const first = observation({}, faults, 30);
+  assert.equal(first.alert, false);
+  const repeated = observation(first.state, faults);
+  assert.equal(repeated.alert, true);
+  assert.equal(observation(repeated.state, faults).alert, false);
+  assert.equal(observation(repeated.state, [...faults, 'Baiduspider /zh/ Unexpected noindex']).alert, true);
+  const recovery = observation(repeated.state, [], 31);
+  assert.equal(recovery.status, 'Recovered');
+  assert.equal(observation(recovery.state, []).status, 'Healthy');
+  assert.equal(repeated.state.count, 30);
+});
 
 test('flat sitemaps inventory public canonical pages and Baidu can discover the direct file', () => {
   assert.ok(children.some(entry => entry.loc === flatSitemap));

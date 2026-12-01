@@ -9,6 +9,18 @@ export const sitemapIndex = origin + '/sitemap-index.xml';
 export const flatSitemap = origin + '/sitemap-0.xml';
 export const indexBlocked = value => /\b(noindex|none)\b/i.test(value ?? '');
 
+export function observation(previous, problems, count) {
+  const active = [...problems].sort();
+  const confirmed = active.filter(issue => previous.active?.includes(issue) ||
+    /Unexpected noindex|Canonical mismatch|Robots disallows/.test(issue));
+  const alert = confirmed.some(issue => !previous.confirmed?.includes(issue));
+  const status = active.length
+    ? (confirmed.length ? 'Confirmed probe failure' : 'First failed observation; confirmation pending')
+    : (previous.incident ? 'Recovered' : 'Healthy');
+  const incident = active.length > 0 && (confirmed.length > 0 || Boolean(previous.incident));
+  return { status, alert, state: { active, confirmed, incident, count: count ?? previous.count } };
+}
+
 export function articles() {
   const entries = [];
   for (const lang of ['zh', 'en']) {
