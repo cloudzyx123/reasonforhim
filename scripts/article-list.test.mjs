@@ -141,6 +141,12 @@ test('article artwork requires an existing original and body picks require a mat
     assert.equal(cover.src, cms.coverImage);
     assert.equal(cover.alt, cms.coverAlt);
   }
+  const translation = { id: 'new-translation', data: {}, body: '![Artwork](/images/missing.webp)\n\n![Afternoon tea](' + body + ')' };
+  for (const placement of ['home', 'archive']) {
+    const cover = await resolve(translation, placement);
+    assert.equal(cover?.src, body);
+    assert.equal(cover.alt, 'Afternoon tea');
+  }
   for (const coverImage of ['/images/missing.webp', '/images/editorial/dialogue.webp', '/images/editorial/grace-600.webp']) {
     const post = { id: 'unknown', data: { section: 'life', coverImage } };
     assert.equal(await resolve(post, 'home'), undefined);
