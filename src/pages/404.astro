@@ -11,7 +11,7 @@ const variants = [
   { kicker: 'LUKE · THE ONE THAT WAS LOST', title: '九十九只都在，这一只走丢了', quote: '你们中间谁有一百只羊失去一只，不把这九十九只撇在旷野、去找那失去的羊，直到找着呢？', citation: '《路加福音》15:4，和合本', source: 'https://www.bible.com/zh-CN/bible/47/LUK.15.CUNPSS-%E4%B8%8A%E5%B8%9D', paragraphs: ['页面走丢了，我们还在找。', '至于人，牧人从不放弃。'], action: '回到羊群（首页）' },
 ];
 ---
-<Layout title="页面未找到" description="这一页暂时不在书架上。返回书房，继续探索。" lang="zh" path="/404.html">
+<Layout title="页面未找到" description="这一页暂时不在书架上。返回书房，继续探索。" lang="zh" path="/404.html" noindex>
   <section class="container missing-page" id="missing-page" data-count={variants.length} aria-label="页面未找到">
     {variants.map((variant, index) => <article class="variant" data-variant={index + 1}>
       <p class="kicker">{variant.kicker}</p>
