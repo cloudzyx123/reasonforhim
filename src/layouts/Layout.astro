@@ -1,5 +1,6 @@
 ---
 import { AUTHOR_EMAIL, HOME_SCREEN_GUIDE, LABELS, type Lang } from '../lib/i18n';
+import { getSubscriptionPath } from '../config/subscriptions';
 import { canonicalUrl } from '../lib/share.mjs';
 import type { CollectionEntry } from 'astro:content';
 import '../styles/global.css';
@@ -55,6 +56,7 @@ const jsonLd = pubDate ? {
 const defaultAlternate = lang === 'en' ? { lang, href: path } : alternates.find((a) => a.lang === 'en') ?? alternates[0];
 const hreflangLinks = alternates.length > 0 ? [{ lang, href: path }, ...alternates] : [];
 const isZh = lang === 'zh';
+const subscriptionPath = getSubscriptionPath(lang);
 const languageHref = (target: Lang) => target === lang ? path : alternates.find((a) => a.lang === target)?.href ?? (path.endsWith('/archive/') ? `/${target}/archive/` : `/${target}/`);
 ---
 
@@ -138,7 +140,7 @@ const languageHref = (target: Lang) => target === lang ? path : alternates.find(
             <a href={`/${lang}/`} aria-current={path === `/${lang}/` ? 'page' : undefined}>{isZh ? '首页' : 'Home'}</a>
             <a href={`/${lang}/archive/`} aria-current={path === `/${lang}/archive/` ? 'page' : undefined}>{isZh ? '文章馆藏' : 'Archive'}</a>
             <a href={`/${lang}/#about`}>{isZh ? '关于' : 'About'}</a>
-            <a href="/subscribe/" aria-current={path === '/subscribe/' ? 'page' : undefined}>{isZh ? '订阅' : 'Subscribe'}</a>
+            <a href={subscriptionPath} aria-current={path === subscriptionPath ? 'page' : undefined}>{isZh ? '订阅' : 'Subscribe'}</a>
           </nav>
           <form class="nav-search" action={`/${lang}/archive/#articles`} role="search" aria-label={isZh ? '全站文章搜索' : 'Site essay search'}>
             <label class="sr-only" for="site-search">{isZh ? '搜索文章' : 'Search essays'}</label>

@@ -4,7 +4,7 @@ import { getEmailFormUrl } from '../config/subscriptions';
 const formUrl = getEmailFormUrl();
 ---
 
-<Layout title="订阅更新" description="通过邮件、RSS 或微信公众号，继续阅读为何是祂的文章。" lang="zh" path="/subscribe/">
+<Layout title="订阅更新" description="通过邮件、RSS 或微信公众号，继续阅读为何是祂的文章。" lang="zh" path="/subscribe/" alternates={[{ lang: 'en', href: '/en/subscribe/' }]}>
   <div class="container subscription-page">
     <header>
       <p class="eyebrow">REASON FOR HIM · 保持联系</p>

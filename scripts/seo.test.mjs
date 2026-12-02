@@ -6,7 +6,8 @@ import { aiRobotsPolicy, articles, origin, flatSitemap, sitemapIndex, locations,
 const read = url => readFileSync('dist' + new URL(url).pathname + (url.endsWith('/') ? 'index.html' : ''), 'utf8');
 const all = articles();
 const published = all.filter(entry => !entry.draft);
-const important = ['/zh/', '/en/', '/zh/archive/', '/en/archive/', '/subscribe/'].map(path => origin + path);
+const subscriptionAlternates = { '/subscribe/': '/en/subscribe/', '/en/subscribe/': '/subscribe/' };
+const important = ['/zh/', '/en/', '/zh/archive/', '/en/archive/', ...Object.keys(subscriptionAlternates)].map(path => origin + path);
 const children = locations(read(sitemapIndex), true);
 const rows = children.flatMap(({ loc }) => locations(read(loc)));
 const urls = rows.map(row => row.loc);
@@ -94,6 +95,8 @@ test('indexable pages render unique metadata, real article bodies and the declar
       paired = translations[0]?.url;
     } else if (/^\/(en|zh)\/(archive\/)?$/.test(path)) {
       paired = origin + path.replace(/^\/(en|zh)\//, path.startsWith('/en/') ? '/zh/' : '/en/');
+    } else if (subscriptionAlternates[path]) {
+      paired = origin + subscriptionAlternates[path];
     }
     const en = page.lang === 'en' ? url : paired;
     const zh = page.lang === 'zh-Hans' ? url : paired;
@@ -110,6 +113,10 @@ test('indexable pages render unique metadata, real article bodies and the declar
 });
 
 test('subscription results and error templates are excluded from indexing', () => {
-  for (const path of ['/subscribe/check-email/', '/subscribe/confirmed/', '/404.html', '/en/404/'])
+  for (const path of [
+    '/subscribe/check-email/', '/subscribe/confirmed/',
+    '/en/subscribe/check-email/', '/en/subscribe/confirmed/',
+    '/404.html', '/en/404/',
+  ])
     assert.ok(inspectHtml(read(origin + path)).robots.some(indexBlocked), path);
 });

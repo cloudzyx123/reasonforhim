@@ -1,11 +1,12 @@
 ---
-import { getEmailFormUrl } from '../config/subscriptions';
+import { getEmailFormUrl, getSubscriptionPath } from '../config/subscriptions';
 import type { Lang } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const zh = lang === 'zh';
-const action = getEmailFormUrl();
+const action = zh ? getEmailFormUrl('zh') : null;
 ---
+{!zh && <a href={getSubscriptionPath(lang)}>Subscribe to new essays ↗</a>}
 {action && <div>
   <a data-signup-fallback href={action}>{zh ? '通过邮件订阅文章' : 'Subscribe by email'}</a>
 <form hidden data-email-signup class="email-signup" method="post" action={action} aria-label={zh ? '邮件订阅' : 'Email subscription'}>
