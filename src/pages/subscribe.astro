@@ -1,16 +1,27 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { getEmailFormUrl } from '../config/subscriptions';
+import { getCollection } from 'astro:content';
+import { publicDir } from 'astro:config/server';
+import { listCoverResolver } from '../lib/list-covers';
+const essays = await getCollection('zh', entry => !entry.data.draft);
+const latest = essays.sort((a,b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())[0];
+const cover = latest && await listCoverResolver(publicDir, 'zh')(latest, 'home');
 const formUrl = getEmailFormUrl();
 ---
 
 <Layout title="订阅更新" description="通过邮件、RSS 或微信公众号，继续阅读为何是祂的文章。" lang="zh" path="/subscribe/" alternates={[{ lang: 'en', href: '/en/subscribe/' }]}>
   <div class="container subscription-page">
     <header>
+      <div>
       <p class="eyebrow">REASON FOR HIM · 保持联系</p>
-      <h1>让下一篇文章，与你相遇。</h1>
+      <h1>让下一篇文章，<br />与你相遇。</h1>
       <p class="intro">选择适合你的阅读方式。关于信仰、理性与生活的思考，我们慢慢读。</p>
+          <nav class="jump" aria-label="选择订阅方式"><a href="#wechat-heading">微信公众号</a><a href="#rss-heading">RSS</a><a href="#email-heading">邮件订阅</a></nav>
+      </div>
+      <img class="bookplate" src="/images/reason-for-him-zh.jpg" width="560" height="560" alt="为何是祂 · Reason for Him" />
     </header>
+    <div class="channels">
 
     <section aria-labelledby="wechat-heading">
       <p class="eyebrow">01 / WECHAT</p>
@@ -27,6 +38,8 @@ const formUrl = getEmailFormUrl();
       <div class="channel-links"><a href="/zh/rss.xml">中文 RSS ↗</a><a href="/en/rss.xml" lang="en">English RSS ↗</a></div>
     </section>
 
+    </div>
+    <div class="reading-room">
     <section aria-labelledby="email-heading">
       <p class="eyebrow">03 / EMAIL</p>
       <h2 id="email-heading">邮件订阅</h2>
@@ -41,6 +54,15 @@ const formUrl = getEmailFormUrl();
         <p class="note">开放后，需通过邮件确认订阅，并可随时退订。</p>
       </>}
     </section>
+
+    {latest && <aside aria-label="最新中文文章">
+      <p class="eyebrow">最新文章</p>
+      {cover && <a href={'/zh/'+latest.id+'/'} aria-label={latest.data.title}><img class="cover" src={cover.src} width={cover.width} height={cover.height} alt={cover.alt} /></a>}
+      <h2><a href={'/zh/'+latest.id+'/'}>{latest.data.title}</a></h2>
+      <p>{latest.data.description}</p>
+      <a class="read" href={'/zh/'+latest.id+'/'}>阅读全文 →</a>
+    </aside>}
+    </div>
 
     <section id="home-screen" aria-labelledby="home-screen-heading">
       <p class="eyebrow" lang="en">04 / QUICK ACCESS</p>
@@ -144,9 +166,26 @@ const formUrl = getEmailFormUrl();
 </script>
 
 <style>
-  .subscription-page { max-width: 800px; padding-block: 64px 80px; }
-  header { margin-bottom: 40px; }
-  h1 { font-size: clamp(28px, 5vw, 40px); margin-bottom: 18px; }
+  .subscription-page { max-width: 1080px; padding-block: 64px 80px; }
+  header, .channels, .reading-room { display:grid; gap:clamp(24px,5vw,64px); }
+  header { grid-template-columns:minmax(0,1fr) minmax(150px,28%); align-items:center; padding-bottom:36px; border-bottom:3px double #aa9976; }
+  .bookplate { width:100%; height:auto; box-shadow:0 8px 24px #192d231a; }
+  .jump { display:flex; flex-wrap:wrap; gap:10px 22px; }
+  .jump a, .read { color:var(--forest); text-decoration:underline; text-underline-offset:5px; padding-block:8px; }
+  .channels { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .channels section, .reading-room section {border-top:0;}
+  .reading-room { grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); border-top:1px solid var(--line); }
+  aside { align-self:start; padding:24px; margin-block:30px; background:#f3efe5; border-top:2px solid #998357; }
+  .cover { width:100%; height:auto; display:block; margin:12px 0 18px; }
+  h1,h2 { color:var(--forest); font-family:var(--serif); }
+  @media(max-width:700px) {
+    header {grid-template-columns:1fr; gap:20px;}
+    .bookplate {grid-row:1; width:120px;}
+    .channels,.reading-room {grid-template-columns:minmax(0,1fr);gap:0;}
+    .channels section + section {border-top:1px solid var(--line);}
+    aside {margin:0 0 28px;}
+  }
+  h1 { font-size: clamp(36px, 5.5vw, 64px); line-height:1.23; margin-bottom: 18px; }
   h2 { font-size: 25px; }
   .intro { color: var(--muted); font-size: 17px; }
   section { border-top: 1px solid var(--line); padding-block: 30px; }

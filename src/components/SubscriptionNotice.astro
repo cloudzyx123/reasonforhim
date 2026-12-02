@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 
 interface Props {
+  lang?: 'en' | 'zh';
   title: string;
   description: string;
   path: string;
@@ -9,12 +10,12 @@ interface Props {
   backLabel: string;
 }
 
-const { title, description, path, backHref, backLabel } = Astro.props;
+const { lang = 'en', title, description, path, backHref, backLabel } = Astro.props;
 ---
 
-<Layout {title} {description} {path} lang="en" noindex={true}>
+<Layout {title} {description} {path} lang={lang} noindex={true}>
   <section class="confirmation-page" aria-labelledby="confirmation-heading">
-    <img src="/images/reason-for-him-en.jpg" width="210" height="140" alt="Reason for Him" />
+    <img src={lang === "zh" ? "/images/reason-for-him-zh.jpg" : "/images/reason-for-him-en.jpg"} width="210" height={lang === "zh" ? 210 : 140} alt={lang === "zh" ? "为何是祂" : "Reason for Him"} />
     <h1 id="confirmation-heading">{title}</h1>
     <p>{description}</p>
     <p class="note"><slot /></p>
