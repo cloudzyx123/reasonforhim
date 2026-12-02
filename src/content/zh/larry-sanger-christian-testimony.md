@@ -7,6 +7,7 @@ attribution:
 title: "从怀疑论哲学家到基督徒——维基百科创始人拉里·桑格的信主见证"
 description: "曾有三十五年多的时间不信上帝的拉里·桑格，回顾自己如何重新审视上帝存在的论证，又如何在一次从头读起的圣经阅读中走向基督信仰。"
 pubDate: '2026-11-30'
+updatedDate: '2026-12-02'
 coverImage: /images/larry-sanger-christian-testimony/larry-sanger.jpg
 coverAlt: 拉里·桑格在办公室
 tags: [信主见证, 宗教哲学, 护教, 圣经]
@@ -19,9 +20,13 @@ draft: false
 
 *拉里·桑格在办公室，2025 年 2 月。图片：[Larry Sanger / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Larry-Sanger-headshot-768x1024.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。*
 
-## 桑格自述
+<aside class="article-author-bio" aria-label="作者简介">
 
 **拉里·桑格（Larry Sanger）**，维基百科联合创始人，2000 年获俄亥俄州立大学哲学博士学位。本文英文原作发表于 2025 年 2 月 5 日。
+
+</aside>
+
+## 桑格自述
 
 我该公开说一说自己是基督徒这件事了，也该把来龙去脉好好讲一遍。常读这个博客的朋友大概早已猜到。可这篇见证，我确实欠大家很久了。我蒙召“往普天下去，传福音给万民听”（《马可福音》16:15）。讲述自己是怎样归信的，正是传福音最有效的方式之一。这就是我的故事。
 

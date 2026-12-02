@@ -238,6 +238,20 @@ const nextChapter = seriesIndex >= 0 ? others.find(entry => entry.id === seriesI
     text-emphasis-position:under;
   }
 
+  .prose :global(.article-author-bio) {
+    margin-block:1.5em;
+    padding:1em clamp(1rem, 3vw, 1.5rem);
+    border:1px solid #e1e3e1;
+    border-radius:6px;
+    background:#f4f5f4;
+    font-size:.94em;
+    line-height:1.8
+  }
+
+  .prose :global(.article-author-bio > p:last-child) {
+    margin:0
+  }
+
   .prose :global(blockquote) {
     border-left:3px solid var(--accent);
     background:var(--paper);
