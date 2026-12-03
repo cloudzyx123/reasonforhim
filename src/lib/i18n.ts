@@ -11,7 +11,7 @@ export const LABELS: Record<Lang, { siteName: string; home: string }> = {
 
 export const HOME_SCREEN_GUIDE = {
   zh: { label: '添加到手机桌面', href: '/subscribe/#home-screen' },
-  en: { label: 'Add to Home Screen', href: '/subscribe/#home-screen-en' },
+  en: { label: 'Add to Home Screen', href: '/en/subscribe/#home-screen-en' },
 } as const;
 
 /**
