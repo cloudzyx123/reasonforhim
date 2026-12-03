@@ -89,13 +89,16 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1796052208407,
-          "updatedAt": 1796052208407,
+          "updatedAt": 1796277773986,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1796052208407,
-          "url": "https://reasonforhim.com/en/if-i-am-a-paralytic/"
+          "url": "https://reasonforhim.com/en/if-i-am-a-paralytic/",
+          "postId": "6b0d95341870f39419b7c54d",
+          "bufferStatus": "sent",
+          "sentAt": "2026-11-30T15:24:37.240Z"
         }
       ]
     }
