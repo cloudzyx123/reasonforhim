@@ -2,7 +2,7 @@ import { appendFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs
 import { lookup } from 'node:dns/promises';
 import { connect } from 'node:tls';
 import { setTimeout as pause } from 'node:timers/promises';
-import { aiRobotsPolicy, articles, flatSitemap, indexBlocked, inspectHtml, locations, observation, origin, robotsAllows, sitemapIndex, xml } from './seo-inspect.mjs';
+import { aiRobotsPolicy, articles, cloudflareChallenge, flatSitemap, indexBlocked, inspectHtml, locations, observation, origin, probeSummary, robotsAllows, sitemapIndex, xml } from './seo-inspect.mjs';
 
 const full = process.argv.includes('--audit');
 const profiles = {
@@ -57,7 +57,8 @@ async function probe(url, profile, validate) {
     /\.(xml|txt)$/.test(target.pathname) ? 'discovery' : 'page';
   const scope = [profile, target.host, kind].join('/');
   if (rateLimited || (stopped.get(scope) ?? 0) >= 2) {
-    output.push({ url, profile, result: 'unmeasured: repeated challenge or rate limit' });
+    const reason = rateLimited ? 'after HTTP 429' : 'after repeated Cloudflare challenges';
+    output.push({ url, profile, result: 'unmeasured: ' + reason });
     return;
   }
   let last = '', detail;
@@ -66,13 +67,13 @@ async function probe(url, profile, validate) {
       const r = await get(url, profile);
       detail = { chain: r.chain, type: r.type, robots: r.robots, ray: r.ray };
       if (r.status === 429) { rateLimited = true; throw Error('HTTP 429'); }
-      if (r.challenge) { stopped.set(scope, (stopped.get(scope) ?? 0) + 1); throw Error('Cloudflare challenge'); }
+      if (r.challenge) { stopped.set(scope, (stopped.get(scope) ?? 0) + 1); throw Error(cloudflareChallenge); }
       const observed = validate(r);
       output.push({ url, profile, ...detail, result: 'ok', attempt, ...observed });
       return observed;
     } catch (error) {
       last = error.cause?.code ?? error.message;
-      if (full || rateLimited || last === 'Cloudflare challenge' || attempt === 2) break;
+      if (full || rateLimited || last === cloudflareChallenge || attempt === 2) break;
       await pause(5000);
     }
   }
@@ -208,15 +209,13 @@ const summary = [
   'Chinese articles found in the sitemap: ' + (count ?? 'unmeasured') +
     ' / ' + chinese.length + ' expected. Previous measured count: ' + (previous.count ?? 'unavailable') + '.',
   'Cloudflare private logs, mainland-China vantage point and Baidu index data: unconfigured.',
-  'Requests checked: ' + output.filter(row => !row.result.startsWith('unmeasured:')).length +
-    '. Skipped after challenge/rate limit: ' + output.filter(row => row.result.startsWith('unmeasured:')).length + '.',
+  ...probeSummary(output, problems),
   '### GEO · robots policy on public pages (browser response)',
   aiPolicy?.map(({ purpose, agent, denied, total }) =>
     '- ' + agent + ' (' + purpose + '): ' + (total - denied.length) + '/' + total + ' paths allowed' +
     (denied.length ? ', first disallowed: ' + denied[0] : '')).join('\n') ?? 'unavailable',
   'Verified AI traffic, referrals, measured citations and brand mentions: unavailable in this probe. ' +
     '[Monthly sample and definitions](https://github.com/cloudzyx123/reasonforhim/blob/main/docs/geo-benchmark.md).',
-  ...[...problems].map(message => '- ' + message),
 ].join('\n\n');
 for (const row of output) console.log(JSON.stringify(row));
 console.log(summary);

@@ -35,6 +35,32 @@ export function observation(previous, problems, count) {
   return { status, alert, state: { active, confirmed, incident, count: count ?? previous.count } };
 }
 
+export const cloudflareChallenge = 'Cloudflare challenge';
+
+export function probeSummary(rows, problems) {
+  const challenged = rows.filter(row => row.result === cloudflareChallenge);
+  const skipped = rows.filter(row => row.result.startsWith('unmeasured:'));
+  const otherFailures = [...problems].filter(problem => !problem.endsWith(' ' + cloudflareChallenge));
+  const describe = ({ url, profile }) => {
+    const { host, pathname, search } = new URL(url);
+    return `- ${profile} \`${host}${pathname}${search}\``;
+  };
+  const summary = [`Requests checked: ${rows.length - skipped.length}. Cloudflare challenges: ${challenged.length}. Skipped: ${skipped.length}.`];
+  if (challenged.length) {
+    summary.push('### Cloudflare challenges · content unmeasured',
+      'Cloudflare returned a challenge page. Look up the Ray ID in Cloudflare Security Events to identify the rule.',
+      challenged.map(row => `${describe(row)} · Ray ID ${/^[\da-f]+(?:-[A-Z]+)?$/i.test(row.ray) ? `\`${row.ray}\`` : 'unavailable'}`).join('\n'));
+  }
+  if (skipped.length) {
+    summary.push('### Requests skipped · content unmeasured',
+      skipped.map(row => `${describe(row)} · ${row.result.slice('unmeasured: '.length)}`).join('\n'));
+  }
+  if (otherFailures.length) {
+    summary.push('### Other check failures', otherFailures.map(problem => '- ' + problem).join('\n'));
+  }
+  return summary;
+}
+
 export function articles() {
   const entries = [];
   for (const lang of ['zh', 'en']) {

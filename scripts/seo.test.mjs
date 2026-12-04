@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { aiRobotsPolicy, articles, origin, flatSitemap, sitemapIndex, locations, inspectHtml, observation, robotsAllows, indexBlocked } from './seo-inspect.mjs';
+import { aiRobotsPolicy, articles, origin, flatSitemap, sitemapIndex, locations, inspectHtml, observation, probeSummary, robotsAllows, indexBlocked } from './seo-inspect.mjs';
 
 const read = url => readFileSync('dist' + new URL(url).pathname + (url.endsWith('/') ? 'index.html' : ''), 'utf8');
 const all = articles();
@@ -38,6 +38,33 @@ test('alert on a repeated fault, a new critical fault and one recovery', () => {
   assert.equal(recovery.status, 'Recovered');
   assert.equal(observation(recovery.state, []).status, 'Healthy');
   assert.equal(repeated.state.count, 30);
+});
+
+test('production summary shows challenge Ray IDs, skipped paths and measured failures', () => {
+  const rows = [
+    { url: sitemapIndex, profile: 'browser', result: 'Cloudflare challenge', ray: 'a6482bb469e7c48c-IAD' },
+    { url: origin + '/zh/', profile: 'Baiduspider', result: 'Cloudflare challenge', ray: '' },
+    { url: flatSitemap, profile: 'browser', result: 'unmeasured: after repeated Cloudflare challenges' },
+    { url: origin + '/zh/archive/', profile: 'browser', result: 'Unexpected noindex' },
+    { url: origin + '/en/', profile: 'browser', result: 'unmeasured: after HTTP 429' },
+  ];
+  const problems = new Set([
+    'browser /sitemap-index.xml Cloudflare challenge',
+    'Baiduspider /zh/ Cloudflare challenge',
+    'browser /zh/archive/ Unexpected noindex',
+  ]);
+  assert.deepEqual(probeSummary(rows, problems), [
+    'Requests checked: 3. Cloudflare challenges: 2. Skipped: 2.',
+    '### Cloudflare challenges · content unmeasured',
+    'Cloudflare returned a challenge page. Look up the Ray ID in Cloudflare Security Events to identify the rule.',
+    '- browser `reasonforhim.com/sitemap-index.xml` · Ray ID `a6482bb469e7c48c-IAD`\n' +
+      '- Baiduspider `reasonforhim.com/zh/` · Ray ID unavailable',
+    '### Requests skipped · content unmeasured',
+    '- browser `reasonforhim.com/sitemap-0.xml` · after repeated Cloudflare challenges\n' +
+      '- browser `reasonforhim.com/en/` · after HTTP 429',
+    '### Other check failures',
+    '- browser /zh/archive/ Unexpected noindex',
+  ]);
 });
 
 test('flat sitemaps inventory public canonical pages and Baidu can discover the direct file', () => {
