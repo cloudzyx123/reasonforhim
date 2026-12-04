@@ -10,7 +10,7 @@ Pages CMS 保存正式文章后，Astro 会从公开文章生成静态正文、�
 
 进入仓库 Actions → **Production SEO health**，打开一次运行的 Summary。定时观察每天 03:43 UTC（北京时间 11:43），GitHub 队列可能延迟。手动选择 **Run workflow** 可重测；勾选 **full_audit** 增加两种爬虫 UA、全部公开中文文章、栏目入口、根域和 www 跳转、双语 RSS、订阅结果、DNS、TLS 和缺页对照。同仓库中修改监测脚本或工作流的 PR 也会执行完整观测，数据来自当时的正式站。站点的生产服务是 Cloudflare Workers 静态资产；现有仓库未验证能可靠报告其生产部署成功的 GitHub deployment 事件。文章热门榜另有独立的 GitHub Pages 发布流程。
 
-探针分开读取 HTTP 状态、跳转链、内容类型、网页或 XML 正文。成功需符合预期页面、canonical 和索引规则。请求串行，间隔至少 600 毫秒，单跳超时 12 秒；日常检查对一般失败至多再试一次。收到 429 即停止余下请求。同类请求反复遇到 Cloudflare Challenge 时，余项记为未测。结果中的 Ray ID 可用于查找安全事件。
+探针分开读取 HTTP 状态、跳转链、内容类型、网页或 XML 正文。成功需符合预期页面、canonical 和索引规则。请求串行，间隔至少 600 毫秒，单跳超时 12 秒。日常检查对一般失败至多再试一次。收到 429 即停止余下请求。同类请求反复遇到 Cloudflare Challenge 时，余项记为未测。在 **Summary** 的 **Cloudflare challenges** 可查看受影响的路径、请求标记和对应 Ray ID，并在 Cloudflare Security Events 追查拦截原因。**Requests skipped** 列出未发出请求的路径及原因。读到正文或 XML 后发现的校验异常会列在 **Other check failures**。
 
 站点监测只需要仓库读取权限。每日首次普通故障记入摘要，同一故障连续两次出现或发现关键索引指令异常时触发一次失败通知；持续故障和恢复状态列在摘要中。绿色作业图标也可能表示已完成观测或已报告既有故障，站点结论请读 Summary。上次故障和最近测得的文章数使用分支隔离的 Actions 缓存保存。缓存遭清理时重新建立基线。没有获取到 XML 时，数量显示为未测。PR 的观测不更新生产基线。监测独立于生产部署。
 
