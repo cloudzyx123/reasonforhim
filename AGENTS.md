@@ -12,6 +12,13 @@ Manage the background server with `astro dev stop`, `astro dev status`, and `ast
 
 Full documentation: https://docs.astro.build
 
+## Web Analytics testing
+
+- Use local development or a preview URL for Codex, Playwright, and other browser automation by default. Keep Cloudflare Web Analytics auto-injection off on preview hosts.
+- For a production browser check after the Cloudflare exclusion rule is active, start at `https://reasonforhim.com/analytics-preferences/` (Codex browser) and choose 「启用排除」 before opening site pages. In Playwright, use a fresh context and call `context.addCookies([{ name: 'rfh_analytics_exclude', value: '1', domain: 'reasonforhim.com', path: '/', secure: true, sameSite: 'Lax' }])` before the first navigation.
+- Until the production rule is verified, use a preview or block both the Cloudflare beacon script and RUM endpoints before loading production HTML. Only use a clean, unexcluded context for an explicit analytics acceptance check. HTTP probes that only read HTML or feeds do not execute the beacon.
+- See [Web Analytics 排除与验收](docs/web-analytics.md) for rule setup, verification, and the reporting cutover log.
+
 ## Content naming
 
 - Use concise English kebab-case for article filenames and URL slugs, including articles written in Chinese.

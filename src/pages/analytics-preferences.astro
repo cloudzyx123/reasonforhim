@@ -1,0 +1,59 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="访问统计设置" description="设置当前浏览器是否计入网站访问统计。" lang="zh" path="/analytics-preferences/" noindex>
+  <section class="container preferences">
+    <h1>访问统计设置</h1>
+    <p>排除设置保存在当前浏览器。换设备、换浏览器或清除网站数据后，请重新设置。</p>
+    <p role="status" id="analytics-status"></p>
+    <div id="analytics-actions" hidden>
+      <button type="button" id="analytics-exclude">启用排除</button>
+      <button type="button" id="analytics-restore">恢复统计</button>
+    </div>
+    <noscript><p>请启用 JavaScript 后再更改设置。</p></noscript>
+    <p><a href="/zh/">返回首页</a></p>
+  </section>
+</Layout>
+
+<script>
+  const cookieName = 'rfh_analytics_exclude';
+  const status = document.querySelector<HTMLElement>('#analytics-status')!;
+  const actions = document.querySelector<HTMLElement>('#analytics-actions')!;
+  const exclude = document.querySelector<HTMLButtonElement>('#analytics-exclude')!;
+  const restore = document.querySelector<HTMLButtonElement>('#analytics-restore')!;
+
+  function updateStatus(expected?: boolean) {
+    const excluded = document.cookie.split(';').some(cookie => cookie.trim() === `${cookieName}=1`);
+    exclude.disabled = excluded;
+    restore.disabled = !excluded;
+    status.textContent = excluded ? '本浏览器已启用排除。' : '本浏览器未启用排除。';
+    if (expected !== undefined && excluded !== expected) {
+      status.textContent += ' 设置未保存，请检查浏览器的网站数据权限。';
+    }
+  }
+
+  function savePreference(excluded: boolean) {
+    const secure = location.protocol === 'https:' ? '; Secure' : '';
+    document.cookie = `${cookieName}=1; Path=/; Max-Age=${excluded ? 31536000 : 0}; SameSite=Lax${secure}`;
+    updateStatus(excluded);
+  }
+
+  exclude.addEventListener('click', () => savePreference(true));
+  restore.addEventListener('click', () => savePreference(false));
+  window.addEventListener('pageshow', () => updateStatus());
+  updateStatus();
+  actions.hidden = false;
+</script>
+
+<style>
+  .preferences {
+    padding-block: 2rem 3rem;
+  }
+
+  button {
+    font: inherit;
+    margin-inline-end: 0.5rem;
+    padding: 0.4rem 0.75rem;
+  }
+</style>
