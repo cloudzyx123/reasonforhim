@@ -12,6 +12,6 @@ test('static output leaves analytics injection to the production edge', () => {
 });
 
 test('analytics preferences stay out of search indexes and the sitemap', () => {
-  assert.match(readBuild('analytics-preferences/index.html'), /<meta name="robots" content="noindex,follow">/);
+  assert.match(readBuild('zh/analytics-preferences/index.html'), /<meta name="robots" content="noindex,follow">/);
   assert.doesNotMatch(readBuild('sitemap-0.xml'), /\/analytics-preferences\//);
 });

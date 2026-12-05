@@ -4,7 +4,7 @@
 
 ## 作者在电脑和手机上使用
 
-发布并验证规则后，用平时阅读博客的浏览器打开 [访问统计设置](https://reasonforhim.com/analytics-preferences/)，点击「启用排除」。看到「本浏览器已启用排除」后，关闭此前已打开的博客标签页，再继续浏览。随时打开同一地址确认状态，或点击「恢复统计」让之后打开的页面恢复常规统计。
+发布并验证规则后，用平时阅读博客的浏览器打开 [访问统计设置](https://reasonforhim.com/zh/analytics-preferences/)，点击「启用排除」。看到「本浏览器已启用排除」后，关闭此前已打开的博客标签页，再继续浏览。随时打开同一地址确认状态，或点击「恢复统计」让之后打开的页面恢复常规统计。
 
 手机可把设置页加入书签。Safari、Chrome、微信内置浏览器、无痕窗口和独立的桌面网页应用可能各自保存网站数据。需要排除的浏览器各设置一次。清理网站数据或 Cookie 过期后，重新启用。
 
@@ -14,14 +14,14 @@
 
    ```text
    (http.host eq "reasonforhim.com" and (
-     http.request.uri.path in {"/analytics-preferences" "/analytics-preferences/"}
+     http.request.uri.path in {"/zh/analytics-preferences" "/zh/analytics-preferences/"}
      or concat(";", http.cookie, ";") contains ";rfh_analytics_exclude=1;"
      or concat(";", http.cookie, ";") contains "; rfh_analytics_exclude=1;"
    ))
    ```
 
 2. 保留现有自动注入与地区排除设置。先启用规则，再从当前会注入 RUM 的网络读取正站页面 HTML。无 Cookie 时应只有一份 beacon，带 `rfh_analytics_exclude=1` 时应为零。测试 Cookie 夹在其他 Cookie 之间；`rfh_analytics_exclude=0` 时应照常注入。只读取 HTML 可以在这一步避免生成访问记录。也可用 Cloudflare Trace 检查请求是否匹配该规则。
-3. 确认上一步通过后，合并 PR。等待 Workers 的生产部署成功，确认 `/analytics-preferences/` 返回设置页。
+3. 确认上一步通过后，合并 PR。等待 Workers 的生产部署成功，确认 `/zh/analytics-preferences/` 返回设置页。
 4. 完成下列生产浏览器验收并记录切换时间。若规则引发异常，先暂停刚添加的规则，确认合资格读者恢复原先的 beacon。若设置页已部署，回退本 PR 的变更，直至规则可用。
 
 ## 测试与生产验收
