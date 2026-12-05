@@ -12,8 +12,6 @@ const sitekey = import.meta.env.DEV ? '1x00000000000000000000AA' : '0x4AAAAAAGdg
   <a data-signup-fallback href={action}>{zh ? '通过邮件订阅文章' : 'Subscribe by email'}</a>
 <form hidden data-email-signup class="email-signup" method="post" action={action} aria-label={zh ? '邮件订阅' : 'Email subscription'}>
   <h3>{zh ? '新文章，寄到你的邮箱' : 'New essays by email'}</h3>
-  <label class="consent"><input type="checkbox" name="OPT_IN" value="1" required />
-    {zh ? '我同意接收文章更新，可随时退订。' : 'Email me new essays. I can unsubscribe anytime.'}</label>
   <div class="controls">
     <label><span class="sr-only">{zh ? '邮箱地址' : 'Email address'}</span>
       <input type="email" name="EMAIL" autocomplete="email" required placeholder={zh ? '邮箱地址' : 'Email address'} /></label>
@@ -22,7 +20,7 @@ const sitekey = import.meta.env.DEV ? '1x00000000000000000000AA' : '0x4AAAAAAGdg
   </div>
   <input class="trap" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" />
   <input type="hidden" name="locale" value="en" />
-  <small>{zh ? '提交后，请到邮箱确认。' : 'Check your inbox to confirm.'} <a href="https://www.brevo.com/en/legal/privacypolicy/">{zh ? 'Brevo 隐私政策' : 'Brevo privacy policy'}</a></small>
+  <small>{zh ? '请查收确认邮件，可随时退订。' : 'Check your inbox to confirm.'} <a href="https://www.brevo.com/en/legal/privacypolicy/">{zh ? 'Brevo 隐私政策' : 'Brevo privacy policy'}</a></small>
   <p role="status" aria-live="polite"></p>
 </form></div>}
 <script>
@@ -71,7 +69,7 @@ const sitekey = import.meta.env.DEV ? '1x00000000000000000000AA' : '0x4AAAAAAGdg
           });
           const result = await response.json();
           if (!response.ok || result.success !== true) {
-            status.textContent = result.errors?.EMAIL || result.errors?.OPT_IN ||
+            status.textContent = result.errors?.EMAIL ||
               (zh ? '未能提交，请检查邮箱或使用上方的订阅链接。' : 'Check your email address or use the subscription link above.');
             fallback.hidden = false;
             return;
@@ -103,8 +101,6 @@ const sitekey = import.meta.env.DEV ? '1x00000000000000000000AA' : '0x4AAAAAAGdg
   [hidden] { display:none !important; }
   [role="status"]:empty { display:none; }
   .email-signup h3 { font:500 19px/1.45 var(--serif); margin:0 0 6px; }
-  .consent { display:flex; gap:7px; align-items:center; min-height:44px; font-size:13px; cursor:pointer; }
-  .consent input { accent-color:var(--forest); flex:none; }
   .controls { display:grid; justify-items:start; gap:6px; }
   .controls label { width:100%; min-width:0; }
   [data-verification] { min-height:1px; }
