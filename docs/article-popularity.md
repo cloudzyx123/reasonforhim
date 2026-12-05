@@ -1,6 +1,6 @@
 # 热门排序接入与维护
 
-线上首页和馆藏由 Cloudflare 自动注入 Web Analytics beacon。统计工作流使用单独的只读令牌查询文章浏览量。[Cloudflare Pages 的 Web Analytics](https://developers.cloudflare.com/pages/how-to/web-analytics/)
+线上首页和馆藏由 Cloudflare 自动注入 Web Analytics beacon。统计工作流使用单独的只读令牌查询文章浏览量。内部访问排除与周报切换日期见 [Web Analytics 排除与验收](web-analytics.md)。
 
 ## 启用步骤
 
