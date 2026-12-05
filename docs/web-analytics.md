@@ -15,8 +15,9 @@
    ```text
    (http.host eq "reasonforhim.com" and (
      http.request.uri.path in {"/zh/analytics-preferences" "/zh/analytics-preferences/"}
-     or concat(";", http.cookie, ";") contains ";rfh_analytics_exclude=1;"
-     or concat(";", http.cookie, ";") contains "; rfh_analytics_exclude=1;"
+     or concat("; ", http.cookie, ";") contains "; rfh_analytics_exclude=1;"
+     or http.cookie contains ";rfh_analytics_exclude=1;"
+     or ends_with(http.cookie, ";rfh_analytics_exclude=1")
    ))
    ```
 
@@ -37,6 +38,7 @@
 | 项目 | 日期与状态 |
 | --- | --- |
 | 核查生产配置 | 2026-12-04（纽约时间）。自动注入与地区排除已开启，规则写入因权限不足返回 403。 |
+| 启用生产规则 | 2026-12-04 21:55 EST（2026-12-05 02:55 UTC）。作者在控制台启用，API 已确认。 |
 | 生产切换 | 待记录。规则、设置页及生产验收全部通过后，记录实际生效时间和验证结果。 |
 
 周报以实际生效时间标注统计口径变化，跨切换的周标明涵盖两种口径。切换前的历史数据仍包含当时已计入的访问。
