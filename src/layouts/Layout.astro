@@ -163,6 +163,7 @@ const languageHref = (target: Lang) => target === lang ? path : alternates.find(
         <nav aria-label={isZh ? '页脚导航' : 'Footer navigation'}>
           <a href={`/${lang}/archive/`}>{isZh ? '全部文章' : 'All essays'}</a>
           <a href={`/${lang}/#about`}>{isZh ? '关于本站' : 'About this blog'}</a>
+          <a href={`/${lang}/lost-and-found/`}>{isZh ? '失落与寻见' : 'Lost and Found'}</a>
           <a href="https://www.youtube.com/@ReasonForHim" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
           <a href="https://space.bilibili.com/53749288" target="_blank" rel="noopener noreferrer">{isZh ? 'B 站 ↗' : 'Bilibili ↗'}</a>
           <a href={`/${lang}/rss.xml`}>{isZh ? 'RSS 订阅 ↗' : 'RSS feed ↗'}</a>

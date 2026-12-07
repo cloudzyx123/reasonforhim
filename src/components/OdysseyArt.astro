@@ -1,0 +1,12 @@
+---
+/* A Greek vase-style boat in the waves, with Ithaca on the horizon. Shared by the 404 page and the exhibition. */
+interface Props { label?: string }
+const { label } = Astro.props;
+---
+<svg viewBox="0 0 720 240" role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'} focusable="false"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(357 18) scale(.5)" stroke-width="2" opacity=".75">
+          <path d="M508 127q13-1 24-8l13-4 18-12 9 2 17-11 8 2 12 9 8-3 14 9 12 3 15 7 28 3m-171 5 36-1m81 1 36-1"/>
+          <path d="m554 118 16-9 10-2m24-6 7 7 14 5" stroke-width=".9"/>
+        </g><path d="M15 195q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0M15 212q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke-width="3"/><g transform="translate(-65 36) scale(.8)"><path d="M173 148h377l-27 43H219q-34-15-46-43Z" stroke-width="5"/><path d="M219 161h304M245 176h244M307 149V42" stroke-width="4"/><path d="M313 46q66 31 117 90H313ZM307 51q-47 31-63 85h63Z" stroke-width="4"/><path d="M215 148q-16-25-39-21M548 148q19-23 38-18M350 153l-9 22m35-22-9 22m35-22-9 22m35-22-9 22m35-22-9 22" stroke-width="2"/></g></g></svg>
+<style>
+  svg { display: block; width: 100%; height: auto; color: var(--accent); }
+</style>

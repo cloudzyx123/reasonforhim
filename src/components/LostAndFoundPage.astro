@@ -1,0 +1,174 @@
+---
+import ExhibitPlate from './ExhibitPlate.astro';
+import Layout from '../layouts/Layout.astro';
+import NotFoundArt from './NotFoundArt.astro';
+import { anchor, exhibition, labels, names, originalHref, rooms } from '../lib/lost-and-found';
+import { titlePhrases, variants } from '../lib/not-found';
+
+interface Props { lang: 'zh' | 'en' }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const other = isZh ? 'en' : 'zh';
+const path = exhibition.path[lang];
+const epigraph = exhibition.epigraph[lang];
+const byId = new Map(variants.map(v => [v.id, v]));
+const number = (id: number) => String(id).padStart(2, '0');
+const quoted = (text: string) => isZh ? `「${text}」` : `“${text}”`;
+// Keep Chinese clauses whole when a line breaks, as the 404 titles do.
+const clauses = (text: string) => isZh ? titlePhrases(text) : [text];
+
+// The three variants whose quotations are set by hand on the 404 page carry their sources here.
+const handSet: Record<number, { citation: string; source: string }[]> = isZh ? {
+  3: [{ citation: '荷马《奥德赛》第九卷（本站意译）', source: 'https://classics.mit.edu/Homer/odyssey.9.ix.html' }],
+  4: [{ citation: '柏拉图《美诺篇》；斯坦福哲学百科「Socrates」词条', source: 'https://classics.mit.edu/Plato/meno.html' }],
+  6: [{ citation: '但丁《神曲·地狱篇》第一歌，第 1–3 行', source: 'https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I' }],
+} : {
+  3: [{ citation: 'After Homer, Odyssey, Book IX', source: 'https://classics.mit.edu/Homer/odyssey.9.ix.html' }],
+  4: [{ citation: 'Plato, Meno; Stanford Encyclopedia of Philosophy, “Socrates”', source: 'https://classics.mit.edu/Plato/meno.html' }],
+  6: [{ citation: 'Dante, Inferno, Canto I, lines 1–3', source: 'https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I' }],
+};
+const sources = variants.flatMap(({ id, ...v }) => {
+  const copy = v[lang];
+  const own = copy.citation && copy.source ? [{ citation: copy.citation, source: copy.source }] : [];
+  return [...own, ...(handSet[id] ?? [])].map(entry => ({ id, ...entry }));
+});
+---
+<Layout title={exhibition.title[lang]} description={exhibition.description[lang]} {lang} {path}
+  alternates={[{ lang: other, href: exhibition.path[other] }]}>
+  <article class="container exhibition">
+    <header class="hero">
+      <p class="eyebrow" lang="en">REASON FOR HIM</p>
+      <h1>{clauses(exhibition.title[lang]).map(part => <span class="phrase">{part}</span>)}</h1>
+      <p class="subtitle" lang="en">{exhibition.subtitle}</p>
+      <div class="emblem"><NotFoundArt motif="tomb" /></div>
+      <p class="dek">{clauses(exhibition.dek[lang]).map(part => <span class="phrase">{part}</span>)}</p>
+    </header>
+
+    <section class="foreword" aria-label={isZh ? '序言' : 'Foreword'}>
+      <blockquote class="epigraph">
+        {clauses(epigraph.text).map(part => <span class="phrase">{part}</span>)}
+        <cite>{isZh ? '——' : '—'}{epigraph.citation} · <a href={epigraph.source}>{isZh ? '查看出处 ↗' : 'Read the source ↗'}</a></cite>
+      </blockquote>
+      {exhibition.foreword[lang].map(paragraph => <p>{paragraph}</p>)}
+    </section>
+
+    <nav class="index" aria-label={isZh ? '展品目录' : 'Index of exhibits'}>
+      <ol>
+        {variants.map(({ id }) => <li><a href={`#${anchor(id)}`}><span class="index-number">{number(id)}</span><span class="index-name">{names[id][lang]}</span></a></li>)}
+      </ol>
+    </nav>
+
+    {rooms.map(room => <section class:list={['room', room.id]} id={room.id} aria-labelledby={`${room.id}-title`}>
+      <header class="room-header">
+        <p class="room-label">{room.label[lang]}</p>
+        <h2 id={`${room.id}-title`}>{room.title[lang]}</h2>
+        <p class="room-intro">{room.intro[lang]}</p>
+      </header>
+      <div class="exhibits">
+        {room.exhibits.map(id => {
+          const variant = byId.get(id)!;
+          const href = originalHref(lang, id);
+          return <article class="exhibit" id={anchor(id)} aria-labelledby={`${anchor(id)}-name`}>
+            <a class="plate-link" href={href} tabindex="-1" aria-hidden="true"><ExhibitPlate {id} /></a>
+            <div class="exhibit-text">
+              <p class="catalogue"><span class="catalogue-number">No. {number(id)}</span> <span lang="en">{variant.kicker}</span></p>
+              <h3 id={`${anchor(id)}-name`}>{names[id][lang]}</h3>
+              <p class="original-title">{quoted(variant[lang].title)}</p>
+              <p class="label">{labels[id][lang]}</p>
+              <a class="view" href={href}>{isZh ? '看原作' : 'See the original'} <span aria-hidden="true">→</span></a>
+            </div>
+          </article>;
+        })}
+      </div>
+    </section>)}
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">{isZh ? '出处与译本' : 'Sources and translations'}</h2>
+      <ol>
+        <li><span class="source-number">{isZh ? '题记' : 'Epigraph'}</span><span>{epigraph.citation} · <a href={epigraph.source}>{isZh ? '查看 ↗' : 'View ↗'}</a></span></li>
+        {sources.map(({ id, citation, source }) => <li><span class="source-number">No. {number(id)}</span><span>{citation} · <a href={source}>{isZh ? '查看 ↗' : 'View ↗'}</a></span></li>)}
+      </ol>
+      <p class="sources-note">{isZh
+        ? '经文引自和合本（神版）与 World English Bible；其余原典标注「本站自译」或「本站意译」者，为本站译文。'
+        : 'Scripture is quoted from the World English Bible. Other passages marked “site translation” or “after” are this site’s own renderings.'}</p>
+    </section>
+
+    <footer class="finale">
+      <p class="closing-line">{clauses(exhibition.closing[lang]).map(part => <span class="phrase">{part}</span>)}</p>
+      <a class="lost-link" href={`/${lang}/404/`}>{isZh ? '随机迷路一次' : 'Get lost at random'} <span aria-hidden="true">→</span></a>
+    </footer>
+  </article>
+</Layout>
+<style>
+  .exhibition { max-width: 990px; padding-block: clamp(48px, 7vw, 96px) clamp(60px, 8vw, 110px); }
+
+  .hero { text-align: center; padding-bottom: clamp(34px, 5vw, 52px); border-bottom: 1px solid var(--line); }
+  .eyebrow { margin: 0 0 18px; font-size: 12px; letter-spacing: .34em; color: var(--muted); }
+  h1 { margin: 0; font: 500 clamp(32px, 5vw, 50px)/1.3 var(--serif); color: var(--forest); }
+  .subtitle { margin: 10px 0 0; font: italic clamp(17px, 2vw, 21px)/1.5 var(--serif); color: var(--forest); }
+  .emblem { width: min(82%, 400px); margin: clamp(26px, 4vw, 40px) auto clamp(20px, 3vw, 28px); color: var(--forest); }
+  .dek { margin: 0; font-size: 15px; line-height: 1.8; color: var(--muted); }
+
+  .foreword { max-width: 640px; margin: clamp(40px, 6vw, 64px) auto 0; }
+  .foreword p { font: 17px/2 var(--serif); color: var(--ink); margin: 0 0 16px; }
+  .epigraph { margin: 0 0 34px; text-align: center; font: 21px/1.7 var(--serif); color: var(--forest); }
+  cite { display: block; margin-top: 8px; font: normal 12px/1.8 var(--sans); color: var(--muted); }
+  cite a { white-space: nowrap; }
+
+  .index { margin: clamp(44px, 6vw, 70px) 0 0; }
+  .index ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(16px, 3vw, 36px); margin: 0; padding: 0; list-style: none; }
+  .index li { border-top: 1px solid var(--line); }
+  .index a { display: flex; align-items: baseline; gap: 12px; min-height: 48px; padding: 12px 0; color: var(--forest); text-decoration: none; }
+  .index a:hover .index-name { text-decoration: underline; text-underline-offset: .25em; }
+  .index-number { flex: none; font: 12px var(--sans); color: var(--accent); font-variant-numeric: tabular-nums; }
+  .index-name { font: 17px/1.4 var(--serif); }
+
+  .room { margin-top: clamp(64px, 9vw, 110px); }
+  .room-header { max-width: 720px; margin-bottom: clamp(26px, 4vw, 40px); }
+  .phrase { display: inline-block; }
+  .room-label { display: flex; align-items: center; gap: 16px; margin: 0 0 10px; font-size: 12px; font-weight: 600; letter-spacing: .16em; color: var(--accent); }
+  .room-label::after { content: ''; flex: 1; height: 1px; background: var(--line); min-width: 40px; }
+  h2 { margin: 0 0 10px; font: 500 clamp(26px, 3.4vw, 34px)/1.35 var(--serif); color: var(--forest); }
+  .room-intro { margin: 0; font-size: 15px; line-height: 1.9; color: var(--muted); }
+
+  .exhibits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(40px, 5vw, 56px) clamp(28px, 4vw, 48px); }
+  .prologue .exhibits { grid-template-columns: minmax(0, 1fr); }
+  .prologue .exhibit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 48px); align-items: center; }
+  .plate-link { display: block; }
+  .plate-link:hover :global(.plate) { border-color: var(--control-line); }
+  .exhibit-text { padding-top: 16px; }
+  .prologue .exhibit-text { padding-top: 0; }
+  .catalogue { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 8px; font-size: 11px; letter-spacing: .1em; color: var(--muted); }
+  .catalogue-number { color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
+  h3 { margin: 0 0 6px; font: 500 22px/1.4 var(--serif); color: var(--forest); }
+  .original-title { margin: 0 0 12px; font: 15px/1.7 var(--serif); color: var(--muted); }
+  .label { margin: 0 0 12px; font-size: 15px; line-height: 1.9; color: var(--ink); }
+  .exhibition:lang(en) .label { line-height: 1.75; }
+  .view { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; color: var(--forest); }
+
+  .sources { margin-top: clamp(72px, 9vw, 110px); padding-top: 28px; border-top: 1px solid var(--line); }
+  .sources h2 { font-size: 22px; margin-bottom: 18px; }
+  .sources ol { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 13px; line-height: 1.75; color: var(--muted); }
+  .sources li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; }
+  .source-number { color: var(--accent); font-variant-numeric: tabular-nums; }
+  .sources a { white-space: nowrap; }
+  .sources-note { margin: 18px 0 0; font-size: 13px; line-height: 1.8; color: var(--muted); }
+
+  .finale { margin-top: clamp(64px, 8vw, 96px); text-align: center; }
+  .closing-line { margin: 0 0 22px; font: 19px/1.8 var(--serif); color: var(--accent); }
+  .lost-link { display: inline-flex; align-items: center; gap: 20px; min-height: 48px; padding: 13px 20px; background: var(--forest); color: var(--page); font-size: 14px; }
+  .lost-link:hover { background: var(--forest-deep); }
+
+  .exhibition a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+  @media (max-width: 760px) {
+    .exhibits, .prologue .exhibit { grid-template-columns: minmax(0, 1fr); }
+    .prologue .exhibit-text { padding-top: 16px; }
+    .exhibition:lang(en) .index ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 420px) {
+    .index-name { font-size: 15px; }
+    .index a { gap: 8px; }
+    .sources li { grid-template-columns: 52px minmax(0, 1fr); }
+  }
+</style>
