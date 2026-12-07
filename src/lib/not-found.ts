@@ -13,7 +13,7 @@ interface Copy {
 interface Variant {
   id: number;
   kicker: string;
-  layout?: 'boat' | 'aporia' | 'dante';
+  layout?: 'boat' | 'aporia' | 'dante' | 'garden' | 'flock';
   art?: Illustration;
   destination?: 'archive';
   original?: string;
@@ -163,6 +163,7 @@ export const variants: Variant[] = [
   },
   {
     id: 7,
+    layout: "garden",
     kicker: "GENESIS · A CALL IN THE GARDEN",
     zh: {
       title: "你在哪里？",
@@ -189,6 +190,7 @@ export const variants: Variant[] = [
   },
   {
     id: 8,
+    layout: "flock",
     kicker: "LUKE · THE ONE THAT WAS LOST",
     zh: {
       title: "九十九只都在，这一只走丢了",

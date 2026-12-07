@@ -1,4 +1,6 @@
 ---
+import DarkWood from './DarkWood.astro';
+import GardenSprig from './GardenSprig.astro';
 import Layout from '../layouts/Layout.astro';
 import NotFoundArt from './NotFoundArt.astro';
 import NotFoundHeading from './NotFoundHeading.astro';
@@ -16,11 +18,22 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   <section class="container missing-page" id="missing-page" aria-label={title}>
     {variants.map(({ id, kicker, layout, art, destination, original, originalLang, ...translations }) => {
       const copy = translations[lang];
-      return <article class:list={['variant', { illustrated: art, absence: art === 'circle' }]} data-variant={id} hidden={id !== 5}>
+      return <article class:list={['variant', { illustrated: art, absence: art === 'circle', inferno: layout === 'dante', garden: layout === 'garden' }]} data-variant={id} hidden={id !== 5}>
         <p class="kicker">{kicker}</p>
+        {layout === 'dante' && <div class="woodcut"><DarkWood /></div>}
         {art ? <NotFoundHeading motif={art} title={copy.title} /> : (
           <div class:list={['variant-heading', { 'socratic-heading': layout === 'aporia' }]}>
             <div><p class:list={['error-number', { 'odyssey-number': layout === 'boat' }]}>404</p></div>
+            {layout === 'garden' && <>
+              <div class="sprig sprig-left"><GardenSprig /></div>
+              <div class="sprig sprig-right"><GardenSprig tip /></div>
+            </>}
+            {layout === 'flock' && <svg class="flock" viewBox="0 0 276 94" role="img"
+              aria-label={isZh ? '九十九个圆点聚在一起，另一个远在一旁' : 'Ninety-nine dots together and one far apart'}>
+              {Array.from({ length: 99 }, (_, i) =>
+                <circle class="group-dot" cx={5 + (i % 11) * 11} cy={5 + Math.floor(i / 11) * 10} r="2.8" />)}
+              <circle cx="258" cy="68" r="2.8" />
+            </svg>}
             <h1>{copy.title}</h1>
           </div>
         )}
@@ -37,7 +50,10 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
         <a class="home-link" href={destination === 'archive' ? archive : home}>{copy.action} <span aria-hidden="true">→</span></a>
         {layout === 'aporia' && (isZh ? <aside class="aporia-note" aria-label="认识 Aporia"><h2>Aporia <span>从困惑开始</span></h2><p>希腊语，常译为“困惑”或“无路可走”。在哲学对话中，它指追问暂时陷入困境、尚未找到答案的状态。</p><p>承认还不知道，也可以是继续思考的起点。</p><a href="https://plato.stanford.edu/archives/fall2017/entries/socrates/supplement.html">了解苏格拉底式追问 ↗</a></aside> : <aside class="aporia-note" aria-label="About aporia"><h2>Aporia <span>A place to begin</span></h2><p>From Greek, often translated as “puzzlement” or “an impasse.” In philosophical dialogue, it names a moment when inquiry has not yet found an answer.</p><p>Admitting we do not know can be the beginning of further thought.</p><a href="https://plato.stanford.edu/archives/fall2017/entries/socrates/supplement.html">Explore Socratic inquiry ↗</a></aside>)}
         {copy.closing && <p class="closing">{copy.closing}</p>}
-        {layout === 'boat' && <svg class="odyssey" viewBox="0 0 720 240" role="img" aria-label={isZh ? '古希腊陶瓶风格的小船在波浪间航行' : 'A small boat sailing through waves in the style of an ancient Greek vase'}><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M15 195q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0M15 212q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke-width="3"/><path d="M173 148h377l-27 43H219q-34-15-46-43Z" stroke-width="5"/><path d="M219 161h304M245 176h244M307 149V42" stroke-width="4"/><path d="M313 46q66 31 117 90H313ZM307 51q-47 31-63 85h63Z" stroke-width="4"/><path d="M215 148q-16-25-39-21M548 148q19-23 38-18M350 153l-9 22m35-22-9 22m35-22-9 22m35-22-9 22m35-22-9 22" stroke-width="2"/></g></svg>}
+        {layout === 'boat' && <svg class="odyssey" viewBox="0 0 720 240" role="img" aria-label={isZh ? '古希腊陶瓶风格的小船在波浪间航行，远处是伊萨卡岛' : 'A Greek vase-style boat sailing through waves, with Ithaca on the distant horizon'}><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><g stroke-width="1.6" opacity=".8">
+          <path d="M508 127q13-1 24-8l13-4 18-12 9 2 17-11 8 2 12 9 8-3 14 9 12 3 15 7 28 3m-171 5 36-1m81 1 36-1"/>
+          <path d="m554 118 16-9 10-2m24-6 7 7 14 5" stroke-width=".9"/>
+        </g><path d="M15 195q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0M15 212q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke-width="3"/><path d="M173 148h377l-27 43H219q-34-15-46-43Z" stroke-width="5"/><path d="M219 161h304M245 176h244M307 149V42" stroke-width="4"/><path d="M313 46q66 31 117 90H313ZM307 51q-47 31-63 85h63Z" stroke-width="4"/><path d="M215 148q-16-25-39-21M548 148q19-23 38-18M350 153l-9 22m35-22-9 22m35-22-9 22m35-22-9 22m35-22-9 22" stroke-width="2"/></g></svg>}
       </article>;
     })}
     <nav class="secondary-links" aria-label={isZh ? '继续浏览' : 'Continue browsing'}>
@@ -116,5 +132,29 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
       margin: 0;
     }
     .absence > .home-link { justify-self: start; }
+  }
+  .flock { display: block; width: min(74%, 285px); margin: 0 0 20px; fill: var(--forest); }
+  .variant-heading:has(.flock) { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 8px 26px; }
+  .variant-heading:has(.flock) h1 { grid-column: 1 / -1; }
+  .garden .variant-heading { position: relative; width: min(100%, 620px); text-align: center; padding: 18px min(16%, 92px) 24px; box-sizing: border-box; }
+  .garden .error-number { font-size: clamp(52px, 6vw, 78px); margin: 0; opacity: .63; }
+  .garden h1 { margin: 0; }
+  .sprig { position: absolute; width: 21%; max-width: 126px; }
+  .sprig-left { inset: auto auto 12px 0; transform: scaleX(-1); }
+  .sprig-right { inset: 0 0 auto auto; transform: rotate(164deg); }
+  .garden .status-copy { margin-top: 6px; }
+  .woodcut { float: right; width: min(43%, 350px); margin: 0 0 12px 16px; }
+  .inferno h1 { clear: both; }
+  @media (min-width: 800px) {
+    .inferno:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(265px, .7fr); column-gap: clamp(30px, 5vw, 74px); }
+    .inferno > * { grid-column: 1; }
+    .inferno .kicker { grid-column: 1 / -1; }
+    .inferno .woodcut { grid-column: 2; grid-row: 2 / span 6; width: 100%; margin: 0; align-self: center; }
+    .inferno .home-link { justify-self: start; }
+  }
+  @media (max-width: 600px) {
+    .garden .variant-heading { padding-inline: 16%; }
+    .variant-heading:has(.flock) { column-gap: 15px; }
+    .flock { width: 100%; }
   }
 </style>

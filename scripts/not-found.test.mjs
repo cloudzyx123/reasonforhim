@@ -32,6 +32,11 @@ for (const lang of ['zh', 'en']) {
       const action = children.find(n => attribute(n, 'class')?.split(' ').includes('home-link'));
       assert.equal(attribute(action, 'href'), index === 14 ? '/' + lang + '/archive/' : '/' + lang + '/');
     });
+    const sheep = [...descendants(variants[7])].filter(node => node.tagName === 'circle');
+    const flock = sheep.filter(node => attribute(node, 'class')?.split(' ').includes('group-dot'));
+    assert.equal(sheep.length, 100);
+    assert.equal(flock.length, 99);
+    assert.equal(new Set(sheep.map(dot => [attribute(dot, 'cx'), attribute(dot, 'cy')].join(','))).size, 100);
     assert.ok(nodes.some(n => attribute(n, 'name') === 'robots' && attribute(n, 'content') === 'noindex,follow'));
     assert.doesNotMatch(html, /迷失的是页面，不是你|The page is lost\. You are not|有一只羊走失了，牧人就去寻找|One sheep was lost, and the shepherd/);
     assert.doesNotMatch(read('sitemap-0.xml'), /\/404(?:\.html|\/)?</);
