@@ -4,11 +4,11 @@ import type { Illustration } from '../lib/not-found';
 
 interface Props { motif: Illustration; title: string }
 const { motif, title } = Astro.props;
-const fused = motif === 'tomb' || motif === 'circle';
+const fused = motif === 'tomb';
 ---
 <header class:list={['art-heading', motif]}>
   <p class={fused ? 'sr-only' : 'number'}>404</p>
-  <div class="plate"><NotFoundArt {motif} /></div>
+  {motif !== 'circle' && <div class="plate"><NotFoundArt {motif} /></div>}
   <h1><span>{title}</span></h1>
 </header>
 <style>
@@ -26,9 +26,9 @@ const fused = motif === 'tomb' || motif === 'circle';
   .number { grid-area: number; margin: 0; font: 400 clamp(70px, 9vw, 110px)/.95 Georgia, serif; letter-spacing: -.055em; }
   h1 { grid-area: title; max-width: 820px; font-size: clamp(29px, 4vw, 45px); line-height: 1.25; text-wrap: balance; margin: 0; }
 
-  .tomb, .circle { grid-template: 'plate' auto 'title' auto / 1fr; }
+  .tomb { grid-template: 'plate' auto 'title' auto / 1fr; }
   .tomb .plate { width: 364px; }
-  .circle .plate { width: 310px; }
+  .circle { grid-template: 'number' auto 'title' auto / 1fr; }
   .footsteps .plate { width: 222px; align-self: start; }
   .footsteps { column-gap: 12px; }
   .key .plate { width: 212px; }
@@ -72,7 +72,6 @@ const fused = motif === 'tomb' || motif === 'circle';
   @media (max-width: 650px) {
     .art-heading { margin-bottom: 20px; row-gap: 8px; }
     .tomb .plate { width: min(76%, 246px); }
-    .circle .plate { width: 207px; }
     .footsteps .plate { width: min(100%, 158px); }
     .key .plate { width: min(100%, 153px); }
     .altar { column-gap: 16px; }

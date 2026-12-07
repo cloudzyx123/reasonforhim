@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import NotFoundArt from './NotFoundArt.astro';
 import NotFoundHeading from './NotFoundHeading.astro';
 import { variants } from '../lib/not-found';
 
@@ -15,7 +16,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   <section class="container missing-page" id="missing-page" aria-label={title}>
     {variants.map(({ id, kicker, layout, art, destination, original, originalLang, ...translations }) => {
       const copy = translations[lang];
-      return <article class:list={['variant', { illustrated: art }]} data-variant={id} hidden={id !== 5}>
+      return <article class:list={['variant', { illustrated: art, absence: art === 'circle' }]} data-variant={id} hidden={id !== 5}>
         <p class="kicker">{kicker}</p>
         {art ? <NotFoundHeading motif={art} title={copy.title} /> : (
           <div class:list={['variant-heading', { 'socratic-heading': layout === 'aporia' }]}>
@@ -24,6 +25,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
           </div>
         )}
         <p class="status-copy">{description}</p>
+        {art === 'circle' && <div class="empty-circle"><NotFoundArt motif="circle" /></div>}
         {layout === 'boat' && (isZh ? <blockquote class="homer-quote">对人而言，没有什么比故乡与双亲更亲切。<cite>——荷马《奥德赛》第九卷，本站意译 · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">阅读原文译本 ↗</a></cite></blockquote> : <blockquote class="homer-quote">There is nothing dearer to a person than home and parents.<cite>—After Homer, <em>Odyssey</em>, Book IX · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">Read the translation ↗</a></cite></blockquote>)}
         {copy.quote && <blockquote>
           {original && <p class="original" lang={originalLang}>{original}</p>}
@@ -96,5 +98,23 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
     .missing-page { padding-block: 36px; }
     .illustrated .kicker { font-size: 11px; letter-spacing: .11em; }
     .illustrated blockquote { padding-left: 15px; }
+  }
+  .empty-circle { width: clamp(180px, 49vw, 230px); margin: 0 auto 22px; }
+  @media (min-width: 860px) {
+    .absence:not([hidden]) {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(380px, 36vw, 460px);
+      column-gap: clamp(28px, 4vw, 60px);
+    }
+    .absence > * { grid-column: 1; }
+    .absence > .kicker { grid-column: 1 / -1; }
+    .absence > .empty-circle {
+      grid-column: 2;
+      grid-row: 2 / span 7;
+      align-self: center;
+      width: 100%;
+      margin: 0;
+    }
+    .absence > .home-link { justify-self: start; }
   }
 </style>
