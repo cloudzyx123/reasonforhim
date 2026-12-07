@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import NotFoundArt from './NotFoundArt.astro';
+import NotFoundHeading from './NotFoundHeading.astro';
 import { variants } from '../lib/not-found';
 
 interface Props { lang: 'zh' | 'en' }
@@ -17,13 +17,12 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
       const copy = translations[lang];
       return <article class:list={['variant', { illustrated: art }]} data-variant={id} hidden={id !== 5}>
         <p class="kicker">{kicker}</p>
-        <div class:list={['variant-heading', { 'socratic-heading': layout === 'aporia' }]}>
-          <div class:list={{ vignette: art }}>
-            {art === 'tomb' ? <span class="sr-only">404</span> : <p class:list={['error-number', { 'odyssey-number': layout === 'boat' }]}>404</p>}
-            {art && <NotFoundArt motif={art} />}
+        {art ? <NotFoundHeading motif={art} title={copy.title} /> : (
+          <div class:list={['variant-heading', { 'socratic-heading': layout === 'aporia' }]}>
+            <div><p class:list={['error-number', { 'odyssey-number': layout === 'boat' }]}>404</p></div>
+            <h1>{copy.title}</h1>
           </div>
-          <h1>{copy.title}</h1>
-        </div>
+        )}
         <p class="status-copy">{description}</p>
         {layout === 'boat' && (isZh ? <blockquote class="homer-quote">对人而言，没有什么比故乡与双亲更亲切。<cite>——荷马《奥德赛》第九卷，本站意译 · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">阅读原文译本 ↗</a></cite></blockquote> : <blockquote class="homer-quote">There is nothing dearer to a person than home and parents.<cite>—After Homer, <em>Odyssey</em>, Book IX · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">Read the translation ↗</a></cite></blockquote>)}
         {copy.quote && <blockquote>
@@ -89,9 +88,6 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .original { font: italic 17px/1.6 Georgia, serif; margin-bottom: 5px; }
   .illustrated .kicker { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
   .illustrated .kicker::after { content: ''; height: 1px; background: var(--line); flex: 1; }
-  .vignette { display: flex; align-items: center; gap: clamp(16px, 5vw, 64px); min-height: 90px; margin-bottom: 16px; }
-  .vignette .error-number { font: 400 clamp(70px, 9vw, 110px)/1 Georgia, serif; opacity: .85; margin: 0; letter-spacing: -.055em; }
-  .illustrated h1 { line-height: 1.25; margin-bottom: 22px; text-wrap: balance; }
   .illustrated blockquote { max-width: 70ch; padding-block: 2px; font-size: clamp(17px, 2vw, 21px); line-height: 1.65; }
   .illustrated .body-copy { max-width: 68ch; }
   .illustrated .home-link { margin-top: 15px; }
