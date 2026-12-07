@@ -159,7 +159,7 @@ for (const profile of full ? Object.keys(profiles) : ['browser', 'Baiduspider'])
     if (unique.size !== urls.length || published.some(entry => !unique.has(entry.url)))
       problems.add(profile + ' sitemap duplicate or missing published URL (check deployment lag)');
     if (urls.some(url => /^\/(zh|en)\/[^/]+\/$/.test(new URL(url).pathname) &&
-        !url.endsWith('/archive/') && !catalogue.has(url)))
+        !url.endsWith('/archive/') && !url.endsWith('/lost-and-found/') && !catalogue.has(url)))
       problems.add(profile + ' unexpected article in sitemap (check deployment lag)');
   }
   const checks = new Map();

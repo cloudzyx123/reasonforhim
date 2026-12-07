@@ -79,12 +79,15 @@ for (const lang of ['zh', 'en']) {
     const script = nodes.find(n => n.tagName === 'script' && content(n).includes('article.dataset.variant'));
     function select(pathname, search, random) {
       const articles = ids.map(variant => ({ dataset: { variant } }));
+      const exhibit = { hash: '' };
       runInNewContext(content(script), {
-        document: { querySelectorAll: () => articles },
+        document: { querySelectorAll: () => articles, querySelector: () => exhibit },
         location: { pathname, search }, URLSearchParams,
         Math: { random: () => random, floor: Math.floor },
       });
-      return articles.filter(a => !a.hidden).map(a => a.dataset.variant);
+      const shown = articles.filter(a => !a.hidden).map(a => a.dataset.variant);
+      assert.equal(exhibit.hash, 'no-' + shown[0].padStart(2, '0'));
+      return shown;
     }
     const previews = lang === 'zh' ? [path, '/404', '/zh/404', '/zh/404/', '/zh/404.html'] : [path, '/en/404', '/en/404.html'];
     for (const id of ids) {

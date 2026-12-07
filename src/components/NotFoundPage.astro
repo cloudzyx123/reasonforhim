@@ -1,10 +1,13 @@
 ---
 import DarkWood from './DarkWood.astro';
+import FlockArt from './FlockArt.astro';
 import GardenSprig from './GardenSprig.astro';
+import OdysseyArt from './OdysseyArt.astro';
 import Layout from '../layouts/Layout.astro';
 import NotFoundArt from './NotFoundArt.astro';
 import NotFoundHeading from './NotFoundHeading.astro';
 import { quoteParts, titlePhrases, variants } from '../lib/not-found';
+import { anchor, exhibition } from '../lib/lost-and-found';
 
 interface Props { lang: 'zh' | 'en' }
 const { lang } = Astro.props;
@@ -30,12 +33,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
               <div class="sprig sprig-left"><GardenSprig /></div>
               <div class="sprig sprig-right"><GardenSprig tip /></div>
             </>}
-            {layout === 'flock' && <svg class="flock" viewBox="0 0 276 94" role="img"
-              aria-label={isZh ? '九十九个圆点聚在一起，另一个远在一旁' : 'Ninety-nine dots together and one far apart'}>
-              {Array.from({ length: 99 }, (_, i) =>
-                <circle class="group-dot" cx={5 + (i % 11) * 11} cy={5 + Math.floor(i / 11) * 10} r="2.8" />)}
-              <circle cx="258" cy="68" r="2.8" />
-            </svg>}
+            {layout === 'flock' && <div class="flock"><FlockArt label={isZh ? '九十九个圆点聚在一起，另一个远在一旁' : 'Ninety-nine dots together and one far apart'} /></div>}
             {(layout === 'flock' || layout === 'dante') && <p class="plate-caption" lang="en">404 · PAGE NOT FOUND</p>}
             <h1>{heading}</h1>
           </div>
@@ -53,15 +51,13 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
         <a class="home-link" href={destination === 'archive' ? archive : home}>{copy.action} <span aria-hidden="true">→</span></a>
         {layout === 'aporia' && (isZh ? <aside class="aporia-note" aria-label="认识 Aporia"><h2>Aporia <span>从困惑开始</span></h2><p>希腊语 <span lang="grc">ἀπορία</span>，源自形容词 <span lang="grc">ἄπορος</span>：否定前缀 <span lang="grc">ἀ-</span> 加上 <span lang="grc">πόρος</span>（通道、出路），字面意思是「无路可走」，常译为「困惑」。在哲学对话中，它指追问暂时陷入困境、尚未找到答案的状态。</p><p>承认还不知道，也可以是继续思考的起点。</p><a href="https://plato.stanford.edu/entries/socrates/#SocStr">了解苏格拉底式追问（SEP）↗</a></aside> : <aside class="aporia-note" aria-label="About aporia"><h2>Aporia <span>A place to begin</span></h2><p>From Greek <span lang="grc">ἀπορία</span>, built on the adjective <span lang="grc">ἄπορος</span>: the negative prefix <span lang="grc">ἀ-</span> plus <span lang="grc">πόρος</span>, “a passage” or “a way through.” Literally, it means having no way through; it is often translated “puzzlement” or “impasse.” In philosophical dialogue, it names a moment when inquiry has not yet found an answer.</p><p>Admitting we do not know can be the beginning of further thought.</p><a href="https://plato.stanford.edu/entries/socrates/#SocStr">Explore Socratic inquiry (SEP) ↗</a></aside>)}
         {copy.closing && <p class="closing">{copy.closing}</p>}
-        {layout === 'boat' && <svg class="odyssey" viewBox="0 0 720 240" role="img" aria-label={isZh ? '古希腊陶瓶风格的小船在波浪间航行，远处是伊萨卡岛' : 'A Greek vase-style boat sailing through waves, with Ithaca on the distant horizon'}><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(357 18) scale(.5)" stroke-width="2" opacity=".75">
-          <path d="M508 127q13-1 24-8l13-4 18-12 9 2 17-11 8 2 12 9 8-3 14 9 12 3 15 7 28 3m-171 5 36-1m81 1 36-1"/>
-          <path d="m554 118 16-9 10-2m24-6 7 7 14 5" stroke-width=".9"/>
-        </g><path d="M15 195q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0M15 212q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke-width="3"/><g transform="translate(-65 36) scale(.8)"><path d="M173 148h377l-27 43H219q-34-15-46-43Z" stroke-width="5"/><path d="M219 161h304M245 176h244M307 149V42" stroke-width="4"/><path d="M313 46q66 31 117 90H313ZM307 51q-47 31-63 85h63Z" stroke-width="4"/><path d="M215 148q-16-25-39-21M548 148q19-23 38-18M350 153l-9 22m35-22-9 22m35-22-9 22m35-22-9 22m35-22-9 22" stroke-width="2"/></g></g></svg>}
+        {layout === 'boat' && <div class="odyssey"><OdysseyArt label={isZh ? '古希腊陶瓶风格的小船在波浪间航行，远处是伊萨卡岛' : 'A Greek vase-style boat sailing through waves, with Ithaca on the distant horizon'} /></div>}
       </article>;
     })}
     <nav class="secondary-links" aria-label={isZh ? '继续浏览' : 'Continue browsing'}>
       <a href={archive}>{isZh ? '浏览文章馆藏' : 'Browse all essays'}</a>
       <a href={isZh ? '/en/' : '/zh/'} lang={isZh ? 'en' : 'zh'}>{isZh ? 'English home' : '中文首页'}</a>
+      <a class="exhibition-link" href={`${exhibition.path[lang]}#${anchor(5)}`} data-exhibition-link>{isZh ? '这是十五页之一 · 失落与寻见' : 'One of fifteen · Lost and Found'}</a>
     </nav>
     <script is:inline>
       {
@@ -71,6 +67,8 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
         const selected = Array.from(articles).find(article => article.dataset.variant === requested)
           ?? articles[Math.floor(Math.random() * articles.length)];
         for (const article of articles) article.hidden = article !== selected;
+        const exhibit = document.querySelector('#missing-page [data-exhibition-link]');
+        if (exhibit) exhibit.hash = 'no-' + selected.dataset.variant.padStart(2, '0');
       }
     </script>
   </section>
@@ -89,7 +87,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .closing { color: var(--accent); font: 18px/1.8 var(--serif); margin-top: 50px; }
   blockquote { border-left: 2px solid var(--accent); margin: 0 0 26px; padding: 10px 0 10px 25px; font: 19px/1.9 var(--serif); color: var(--forest); }
   cite { display: block; font: normal 12px/1.8 var(--sans); color: var(--muted); margin-top: 10px; }
-  .odyssey { display: block; width: min(100%, 680px); height: auto; margin-top: 35px; color: var(--accent); }
+  .odyssey { width: min(100%, 680px); margin-top: 35px; }
   .socratic-heading { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 40px; align-items: center; margin-bottom: 32px; }
   .socratic-heading .error-number { font: 400 clamp(120px, 17vw, 210px)/.95 Georgia, serif; letter-spacing: -.055em; color: var(--forest); opacity: 1; margin: 0; }
   .socratic-heading h1 { font-size: clamp(28px, 3.2vw, 38px); margin: 0; text-wrap: balance; }
@@ -101,6 +99,8 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .homer-quote { margin-bottom: 30px; }
   @media (max-width: 760px) { .socratic-heading { grid-template-columns: minmax(0, 1fr); gap: 24px; } .socratic-heading .error-number { font-size: clamp(120px, 32vw, 170px); } .aporia-note { padding: 20px; } }
   .secondary-links { display: flex; flex-wrap: wrap; gap: 12px 26px; border-top: 1px solid var(--line); margin-top: 65px; padding-top: 20px; font-size: 13px; }
+  .exhibition-link { margin-left: auto; color: var(--muted); }
+  @media (max-width: 600px) { .exhibition-link { margin-left: 0; flex-basis: 100%; } }
   @media (max-width: 760px) { .missing-page { min-height: 510px; } .kicker { margin-bottom: 23px; } .secondary-links { margin-top: 45px; } }
 
   .missing-page:lang(en) { font-family: var(--sans); }
@@ -143,7 +143,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
     }
     .absence > .home-link { justify-self: start; }
   }
-  .flock { display: block; width: 100%; height: auto; margin-block: 0 18px; fill: var(--forest); }
+  .flock { margin-block: 0 18px; }
   .plate-caption { margin: 0 0 8px; color: var(--muted); font: 12px/1.5 system-ui, sans-serif; letter-spacing: .08em; }
   .garden .variant-heading { position: relative; width: min(100%, 620px); text-align: center; padding: 18px min(16%, 92px) 24px; box-sizing: border-box; }
   .garden .error-number { font-size: clamp(52px, 6vw, 78px); margin: 0; opacity: .63; }

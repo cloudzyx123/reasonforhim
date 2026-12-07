@@ -1,0 +1,8 @@
+---
+import LostAndFoundPage from '../../components/LostAndFoundPage.astro';
+export function getStaticPaths() {
+  return (['zh', 'en'] as const).map(lang => ({ params: { lang }, props: { lang } }));
+}
+const { lang } = Astro.props;
+---
+<LostAndFoundPage lang={lang} />

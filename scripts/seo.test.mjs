@@ -7,7 +7,7 @@ const read = url => readFileSync('dist' + new URL(url).pathname + (url.endsWith(
 const all = articles();
 const published = all.filter(entry => !entry.draft);
 const subscriptionAlternates = { '/subscribe/': '/en/subscribe/', '/en/subscribe/': '/subscribe/' };
-const important = ['/zh/', '/en/', '/zh/archive/', '/en/archive/', ...Object.keys(subscriptionAlternates)].map(path => origin + path);
+const important = ['/zh/', '/en/', '/zh/archive/', '/en/archive/', '/zh/lost-and-found/', '/en/lost-and-found/', ...Object.keys(subscriptionAlternates)].map(path => origin + path);
 const children = locations(read(sitemapIndex), true);
 const rows = children.flatMap(({ loc }) => locations(read(loc)));
 const urls = rows.map(row => row.loc);
@@ -120,7 +120,7 @@ test('indexable pages render unique metadata, real article bodies and the declar
       const translations = published.filter(item => item.lang !== entry.lang && entry.translationId && item.translationId === entry.translationId);
       assert.ok(translations.length <= 1, url);
       paired = translations[0]?.url;
-    } else if (/^\/(en|zh)\/(archive\/)?$/.test(path)) {
+    } else if (/^\/(en|zh)\/(archive\/|lost-and-found\/)?$/.test(path)) {
       paired = origin + path.replace(/^\/(en|zh)\//, path.startsWith('/en/') ? '/zh/' : '/en/');
     } else if (subscriptionAlternates[path]) {
       paired = origin + subscriptionAlternates[path];
