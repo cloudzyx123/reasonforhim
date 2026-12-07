@@ -9,12 +9,25 @@
   --paper:#ecebdf;
   --accent:#9c513c;
   --page:#f6f2e9;
-  --serif:Georgia,'Noto Serif SC','Source Han Serif SC','Songti SC',SimSun,serif;
+  --serif-zh:Georgia,'Noto Serif SC','Source Han Serif SC','Songti SC',SimSun,serif;
+  --serif-latin:Georgia,'Noto Serif','Times New Roman',Times,'Noto Serif SC','Source Han Serif SC','Songti SC',SimSun,serif;
+  --serif:var(--serif-zh);
   --sans:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
   font-family:var(--sans);
   color:var(--ink);
   background:var(--page);
   font-synthesis:none
+}
+
+/* Latin-script text puts Latin serif fonts ahead of the CJK ones, so where Georgia is
+   missing its quotes and apostrophes do not fall back to full-width CJK glyphs. The CJK
+   fonts stay at the end for Chinese characters inside English text. */
+:lang(en),:lang(fr),:lang(it),:lang(la) {
+  --serif:var(--serif-latin)
+}
+
+:lang(zh) {
+  --serif:var(--serif-zh)
 }
 
 * {
