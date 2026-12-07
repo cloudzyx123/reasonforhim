@@ -1,0 +1,15 @@
+---
+interface Props { tip?: boolean }
+const { tip = false } = Astro.props;
+const leaves = tip
+  ? [[19,87,-82,.91],[34,68,-10,.83],[47,50,-78,.84],[62,38,-8,.73],[79,23,-49,.65]]
+  : [[12,101,-86,1],[28,78,-12,.94],[43,61,-85,.98],[60,44,-6,.83],[77,27,-67,.76],[91,14,-27,.58]];
+---
+<svg viewBox="0 0 128 126" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <path d={tip ? 'M1 119Q17 85 43 54T90 12' : 'M1 124Q18 89 40 65T96 10'} stroke-width="1.7" />
+  {leaves.map(([x,y,angle,size]) => <g transform={`translate(${x} ${y}) rotate(${angle}) scale(${size})`}>
+    <path d="M0 0Q7-6 12-9M9-7Q13-23 27-22L42-26Q38-8 24-5 15-3 9-7Z" stroke-width="1.4"/>
+    <path d="M10-7Q25-13 39-24m-20 11 2-6m4 3 6-1" stroke-width=".8"/>
+  </g>)}
+</svg>
+<style>svg { display: block; width: 100%; color: var(--forest); }</style>

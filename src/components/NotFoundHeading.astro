@@ -1,0 +1,92 @@
+---
+import NotFoundArt from './NotFoundArt.astro';
+import type { Illustration } from '../lib/not-found';
+
+interface Props { motif: Illustration; title: string }
+const { motif, title } = Astro.props;
+const fused = motif === 'tomb';
+---
+<header class:list={['art-heading', motif]}>
+  <p class={fused ? 'sr-only' : 'number'}>404</p>
+  {motif !== 'circle' && <div class="plate"><NotFoundArt {motif} /></div>}
+  <h1><span>{title}</span></h1>
+</header>
+<style>
+  .art-heading {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    grid-template-areas: 'number plate' 'title title';
+    align-items: center;
+    column-gap: clamp(18px, 3vw, 40px);
+    row-gap: 12px;
+    margin: 0 0 22px;
+    color: var(--forest);
+  }
+  .plate { grid-area: plate; max-width: 100%; }
+  .number { grid-area: number; margin: 0; font: 400 clamp(70px, 9vw, 110px)/.95 Georgia, serif; letter-spacing: -.055em; }
+  h1 { grid-area: title; max-width: 820px; font-size: clamp(29px, 4vw, 45px); line-height: 1.25; text-wrap: balance; margin: 0; }
+
+  .tomb { grid-template: 'plate' auto 'title' auto / 1fr; }
+  .tomb .plate { width: 364px; }
+  .circle { grid-template: 'number' auto 'title' auto / 1fr; }
+  .footsteps .plate { width: 222px; align-self: start; }
+  .footsteps { column-gap: 12px; }
+  .key .plate { width: 212px; }
+  .key { column-gap: 30px; }
+
+  .altar, .door {
+    grid-template-areas: 'plate number' 'plate title';
+    grid-template-rows: 1fr auto;
+    max-width: 910px;
+    row-gap: 9px;
+  }
+  .altar .plate { width: 196px; }
+  .altar .number { align-self: end; font-size: 77px; }
+  .altar h1 { align-self: start; }
+  .door { grid-template-rows: auto auto; align-content: center; column-gap: clamp(20px, 3vw, 44px); }
+  .door .plate { width: 255px; }
+  .door .number, .chair .number { align-self: end; font-size: 50px; }
+  .door h1 { align-self: start; }
+
+  .chair {
+    grid-template: 'number plate' auto 'title plate' auto / minmax(0, 1fr) min(29%, 244px);
+    max-width: 748px;
+    column-gap: clamp(18px, 5vw, 65px);
+    row-gap: 6px;
+  }
+  .chair h1 { align-self: start; }
+  .letters {
+    position: relative;
+    isolation: isolate;
+    grid-template: 'number' auto 'title' auto / 1fr;
+    row-gap: 3px;
+    width: min(100%, 730px);
+    padding-block: 27px 29px;
+    overflow: hidden;
+  }
+  .letters .plate { position: absolute; inset: 0; grid-area: auto; z-index: -1; }
+  .letters .number, .letters h1 { width: fit-content; max-width: 100%; background: #f6f2e9; }
+  .letters .number { font-size: 51px; padding: 2px 16px 3px 0; }
+  .letters h1 { padding: 3px 18px 7px 0; }
+
+  @media (max-width: 650px) {
+    .art-heading { margin-bottom: 20px; row-gap: 8px; }
+    .tomb .plate { width: min(76%, 246px); }
+    .footsteps .plate { width: min(100%, 158px); }
+    .key .plate { width: min(100%, 153px); }
+    .altar { column-gap: 16px; }
+    .altar .plate { width: clamp(116px, 32vw, 157px); }
+    .altar .number { font-size: 48px; }
+    .door { column-gap: 12px; }
+    .door .plate { width: clamp(104px, 31vw, 160px); }
+    .door .number, .chair .number { font-size: 38px; }
+    .chair { column-gap: 12px; grid-template-columns: minmax(0, 1fr) clamp(90px, 27vw, 140px); }
+    .letters { padding-block: 16px; row-gap: 2px; }
+    .letters .number { font-size: 39px; }
+  }
+  @media (max-width: 460px) {
+    .altar, .door { grid-template: 'plate number' auto 'title title' auto / max-content minmax(0, 1fr); column-gap: 22px; }
+    .altar .number, .door .number { align-self: center; }
+    .door .plate { width: 145px; }
+  }
+</style>
