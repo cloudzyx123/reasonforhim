@@ -2,7 +2,7 @@
 import ExhibitPlate from './ExhibitPlate.astro';
 import Layout from '../layouts/Layout.astro';
 import NotFoundArt from './NotFoundArt.astro';
-import { anchor, exhibition, labels, names, originalHref, rooms } from '../lib/lost-and-found';
+import { anchor, exhibition, exhibitNumber, labels, names, originalHref, rooms, tour, wanderHref } from '../lib/lost-and-found';
 import { titlePhrases, variants } from '../lib/not-found';
 
 interface Props { lang: 'zh' | 'en' }
@@ -12,25 +12,35 @@ const other = isZh ? 'en' : 'zh';
 const path = exhibition.path[lang];
 const epigraph = exhibition.epigraph[lang];
 const byId = new Map(variants.map(v => [v.id, v]));
-const number = (id: number) => String(id).padStart(2, '0');
+const number = exhibitNumber;
+const galleries = rooms.filter(room => room.id !== 'epilogue');
+const epilogue = rooms.find(room => room.id === 'epilogue')!;
+const finale = epilogue.exhibits[0];
 const quoted = (text: string) => isZh ? `「${text}」` : `“${text}”`;
 // Keep Chinese clauses whole when a line breaks, as the 404 titles do.
 const clauses = (text: string) => isZh ? titlePhrases(text) : [text];
 
-// The three variants whose quotations are set by hand on the 404 page carry their sources here.
-const handSet: Record<number, { citation: string; source: string }[]> = isZh ? {
+// Sources the 404 data does not carry: quotations set by hand on the 404 page, and works the labels draw on.
+type Source = { citation: string; source?: string };
+const extra: Record<number, Source[]> = isZh ? {
   3: [{ citation: '荷马《奥德赛》第九卷（本站意译）', source: 'https://classics.mit.edu/Homer/odyssey.9.ix.html' }],
   4: [{ citation: '柏拉图《美诺篇》；斯坦福哲学百科「Socrates」词条', source: 'https://classics.mit.edu/Plato/meno.html' }],
   6: [{ citation: '但丁《神曲·地狱篇》第一歌，第 1–3 行', source: 'https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I' }],
+  12: [{ citation: '莱布尼茨《自然与神恩的原则》§8（Jonathan Bennett 英译）', source: 'https://www.earlymoderntexts.com/assets/pdfs/leibniz1714a.pdf' }],
+  13: [{ citation: '奥古斯丁《忏悔录》III.6.11：interior intimo meo et superior summo meo', source: 'https://www.thelatinlibrary.com/augustine/conf3.shtml' }],
+  15: [{ citation: '博尔赫斯《巴别图书馆》（La biblioteca de Babel，1941；后收入《虚构集》，1944）' }],
 } : {
   3: [{ citation: 'After Homer, Odyssey, Book IX', source: 'https://classics.mit.edu/Homer/odyssey.9.ix.html' }],
   4: [{ citation: 'Plato, Meno; Stanford Encyclopedia of Philosophy, “Socrates”', source: 'https://classics.mit.edu/Plato/meno.html' }],
   6: [{ citation: 'Dante, Inferno, Canto I, lines 1–3', source: 'https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I' }],
+  12: [{ citation: 'Leibniz, Principles of Nature and Grace §8 (tr. Jonathan Bennett)', source: 'https://www.earlymoderntexts.com/assets/pdfs/leibniz1714a.pdf' }],
+  13: [{ citation: 'Augustine, Confessions III.6.11: interior intimo meo et superior summo meo', source: 'https://www.thelatinlibrary.com/augustine/conf3.shtml' }],
+  15: [{ citation: 'Borges, “La biblioteca de Babel” (1941; collected in Ficciones, 1944)' }],
 };
-const sources = variants.flatMap(({ id, ...v }) => {
-  const copy = v[lang];
-  const own = copy.citation && copy.source ? [{ citation: copy.citation, source: copy.source }] : [];
-  return [...own, ...(handSet[id] ?? [])].map(entry => ({ id, ...entry }));
+const sources = tour.flatMap(id => {
+  const copy = byId.get(id)![lang];
+  const own: Source[] = copy.citation && copy.source ? [{ citation: copy.citation, source: copy.source }] : [];
+  return [...own, ...(extra[id] ?? [])].map(entry => ({ id, ...entry }));
 });
 ---
 <Layout title={exhibition.title[lang]} description={exhibition.description[lang]} {lang} {path}
@@ -53,12 +63,15 @@ const sources = variants.flatMap(({ id, ...v }) => {
     </section>
 
     <nav class="index" aria-label={isZh ? '展品目录' : 'Index of exhibits'}>
-      <ol>
-        {variants.map(({ id }) => <li><a href={`#${anchor(id)}`}><span class="index-number">{number(id)}</span><span class="index-name">{names[id][lang]}</span></a></li>)}
-      </ol>
+      {rooms.map(room => <div class="index-group">
+        <p class="index-room"><a href={`#${room.id}`}>{room.label[lang]}<span class="index-room-title"> · {room.title[lang]}</span></a></p>
+        <ol>
+          {room.exhibits.map(id => <li><a href={`#${anchor(id)}`}><span class="index-number">{number(id)}</span><span class="index-name">{names[id][lang]}</span></a></li>)}
+        </ol>
+      </div>)}
     </nav>
 
-    {rooms.map(room => <section class:list={['room', room.id]} id={room.id} aria-labelledby={`${room.id}-title`}>
+    {galleries.map(room => <section class:list={['room', room.id]} id={room.id} aria-labelledby={`${room.id}-title`}>
       <header class="room-header">
         <p class="room-label">{room.label[lang]}</p>
         <h2 id={`${room.id}-title`}>{room.title[lang]}</h2>
@@ -75,18 +88,30 @@ const sources = variants.flatMap(({ id, ...v }) => {
               <h3 id={`${anchor(id)}-name`}>{names[id][lang]}</h3>
               <p class="original-title">{quoted(variant[lang].title)}</p>
               <p class="label">{labels[id][lang]}</p>
-              <a class="view" href={href}>{isZh ? '看原作' : 'See the original'} <span aria-hidden="true">→</span></a>
+              <a class="view" href={href}>{isZh ? '走进这一页' : 'Step into this page'} <span aria-hidden="true">→</span></a>
             </div>
           </article>;
         })}
       </div>
     </section>)}
 
+    <section class="epilogue" id={epilogue.id} aria-labelledby={`${anchor(finale)}-name`}>
+      <article class="finale-exhibit" id={anchor(finale)}>
+        <p class="room-label"><span>{epilogue.label[lang]}{isZh && <span lang="en"> · EPILOGUE</span>}</span></p>
+        <a class="tomb-link" href={originalHref(lang, finale)} tabindex="-1" aria-hidden="true"><NotFoundArt motif="tomb" bare /></a>
+        <p class="catalogue"><span class="catalogue-number">No. {number(finale)}</span> <span lang="en">{byId.get(finale)!.kicker}</span></p>
+        <h2 id={`${anchor(finale)}-name`}>{byId.get(finale)![lang].title}</h2>
+        <p class="epilogue-line">{clauses(exhibition.epilogue.line[lang]).map(part => <span class="phrase">{part}</span>)}</p>
+        <p class="label">{labels[finale][lang]}</p>
+        <a class="view" href={originalHref(lang, finale)}>{isZh ? '走进最后一页' : 'Step into the last page'} <span aria-hidden="true">→</span></a>
+      </article>
+    </section>
+
     <section class="sources" aria-labelledby="sources-title">
       <h2 id="sources-title">{isZh ? '出处与译本' : 'Sources and translations'}</h2>
       <ol>
         <li><span class="source-number">{isZh ? '题记' : 'Epigraph'}</span><span>{epigraph.citation} · <a href={epigraph.source}>{isZh ? '查看 ↗' : 'View ↗'}</a></span></li>
-        {sources.map(({ id, citation, source }) => <li><span class="source-number">No. {number(id)}</span><span>{citation} · <a href={source}>{isZh ? '查看 ↗' : 'View ↗'}</a></span></li>)}
+        {sources.map(({ id, citation, source }) => <li><span class="source-number">No. {number(id)}</span><span>{citation}{source && <> · <a href={source}>{isZh ? '查看 ↗' : 'View ↗'}</a></>}</span></li>)}
       </ol>
       <p class="sources-note">{isZh
         ? '经文引自和合本（神版）与 World English Bible；其余原典标注「本站自译」或「本站意译」者，为本站译文。'
@@ -95,7 +120,7 @@ const sources = variants.flatMap(({ id, ...v }) => {
 
     <footer class="finale">
       <p class="closing-line">{clauses(exhibition.closing[lang]).map(part => <span class="phrase">{part}</span>)}</p>
-      <a class="lost-link" href={`/${lang}/404/`}>{isZh ? '随机迷路一次' : 'Get lost at random'} <span aria-hidden="true">→</span></a>
+      <a class="lost-link" href={wanderHref(lang)}>{isZh ? '随机迷路一次' : 'Get lost at random'} <span aria-hidden="true">→</span></a>
     </footer>
   </article>
 </Layout>
@@ -115,11 +140,15 @@ const sources = variants.flatMap(({ id, ...v }) => {
   cite { display: block; margin-top: 8px; font: normal 12px/1.8 var(--sans); color: var(--muted); }
   cite a { white-space: nowrap; }
 
-  .index { margin: clamp(44px, 6vw, 70px) 0 0; }
-  .index ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(16px, 3vw, 36px); margin: 0; padding: 0; list-style: none; }
+  /* The index follows the visit: grouped by room, numbered in walking order. */
+  .index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(26px, 4vw, 40px) clamp(16px, 3vw, 36px); margin: clamp(44px, 6vw, 70px) 0 0; }
+  .index-room { margin: 0 0 4px; font-size: 12px; font-weight: 600; letter-spacing: .14em; }
+  .index-room a { color: var(--accent); text-decoration: none; }
+  .index-room-title { font-weight: 400; letter-spacing: .06em; }
+  .index ol { margin: 0; padding: 0; list-style: none; }
   .index li { border-top: 1px solid var(--line); }
-  .index a { display: flex; align-items: baseline; gap: 12px; min-height: 48px; padding: 12px 0; color: var(--forest); text-decoration: none; }
-  .index a:hover .index-name { text-decoration: underline; text-underline-offset: .25em; }
+  .index li a { display: flex; align-items: baseline; gap: 12px; min-height: 44px; padding: 10px 0; color: var(--forest); text-decoration: none; }
+  .index li a:hover .index-name { text-decoration: underline; text-underline-offset: .25em; }
   .index-number { flex: none; font: 12px var(--sans); color: var(--accent); font-variant-numeric: tabular-nums; }
   .index-name { font: 17px/1.4 var(--serif); }
 
@@ -146,6 +175,17 @@ const sources = variants.flatMap(({ id, ...v }) => {
   .exhibition:lang(en) .label { line-height: 1.75; }
   .view { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; color: var(--forest); }
 
+  /* The epilogue is set apart: one exhibit, centred, the tomb without its 404. */
+  .epilogue { margin-top: clamp(96px, 13vw, 160px); text-align: center; }
+  .finale-exhibit { max-width: 560px; margin: 0 auto; }
+  .epilogue .room-label { justify-content: center; }
+  .epilogue .room-label::before { content: ''; flex: 1; height: 1px; background: var(--line); min-width: 40px; }
+  .tomb-link { display: block; width: min(64%, 300px); margin: clamp(30px, 5vw, 48px) auto clamp(26px, 4vw, 36px); color: var(--forest); }
+  .epilogue .catalogue { justify-content: center; }
+  .epilogue h2 { font-size: clamp(32px, 4.6vw, 44px); margin-bottom: 14px; }
+  .epilogue-line { margin: 0 0 18px; font: 19px/1.8 var(--serif); color: var(--accent); }
+  .epilogue .label { color: var(--muted); }
+
   .sources { margin-top: clamp(72px, 9vw, 110px); padding-top: 28px; border-top: 1px solid var(--line); }
   .sources h2 { font-size: 22px; margin-bottom: 18px; }
   .sources ol { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 13px; line-height: 1.75; color: var(--muted); }
@@ -164,11 +204,12 @@ const sources = variants.flatMap(({ id, ...v }) => {
   @media (max-width: 760px) {
     .exhibits, .prologue .exhibit { grid-template-columns: minmax(0, 1fr); }
     .prologue .exhibit-text { padding-top: 16px; }
-    .exhibition:lang(en) .index ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 420px) {
     .index-name { font-size: 15px; }
-    .index a { gap: 8px; }
+    .index li a { gap: 8px; }
+    .exhibition:lang(en) .index { grid-template-columns: minmax(0, 1fr); }
     .sources li { grid-template-columns: 52px minmax(0, 1fr); }
   }
 </style>
