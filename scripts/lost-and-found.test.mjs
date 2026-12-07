@@ -57,6 +57,13 @@ for (const lang of ['zh', 'en']) {
     assert.equal(attribute(link, 'href'), '/' + lang + '/lost-and-found/#exhibit-15');
   });
 
+  test(lang + ' exhibition shares its own card', () => {
+    const meta = property => attribute(nodes.find(n => n.tagName === 'meta' && attribute(n, 'property') === property), 'content');
+    assert.equal(meta('og:image'), 'https://reasonforhim.com/share/lost-and-found.jpg');
+    assert.match(meta('og:image:alt'), lang === 'zh' ? /失落与寻见/ : /Lost and Found/);
+    assert.ok(existsSync(new URL('../dist/share/lost-and-found.jpg', import.meta.url)));
+  });
+
   test(lang + ' footer links to the exhibition', () => {
     const home = [...descendants(parse(read(lang + '/index.html')))];
     const footer = home.find(n => n.tagName === 'footer');

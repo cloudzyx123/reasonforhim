@@ -44,7 +44,9 @@ const sources = tour.flatMap(id => {
 });
 ---
 <Layout title={exhibition.title[lang]} description={exhibition.description[lang]} {lang} {path}
-  alternates={[{ lang: other, href: exhibition.path[other] }]}>
+  alternates={[{ lang: other, href: exhibition.path[other] }]}
+  shareImage="/share/lost-and-found.jpg"
+  shareImageAlt={isZh ? '敞开的空坟墓与两个「4」组成 404 字样，下写「失落与寻见」' : 'An open empty tomb between two 4s, forming 404, above the words Lost and Found'}>
   <article class="container exhibition">
     <header class="hero">
       <p class="eyebrow" lang="en">REASON FOR HIM</p>
