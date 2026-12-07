@@ -11,7 +11,7 @@ export interface Room {
   label: Text;
   title: Text;
   intro: Text;
-  /** Variant ids in curatorial order. Catalogue numbers stay the 404 ids. */
+  /** Variant ids in curatorial order. */
   exhibits: number[];
 }
 
@@ -20,12 +20,12 @@ export const exhibition = {
   title: { zh: '404：失落与寻见', en: '404: Lost and Found' },
   subtitle: 'The Art of Not Finding',
   dek: {
-    zh: '关于寻找、失落、存在与归家的十五则微型随笔',
-    en: 'Fifteen miniature essays on seeking, losing, existence and coming home',
+    zh: '关于迷失、寻找与归家的十五则微型随笔',
+    en: 'Fifteen miniature essays on losing our way, seeking and coming home',
   },
   description: {
-    zh: '本站十五个 404 页面的小型展览：关于寻找、失落、存在与归家的十五则微型随笔。',
-    en: 'A small exhibition of this site’s fifteen 404 pages: miniature essays on seeking, losing, existence and coming home.',
+    zh: '本站十五个 404 页面的小型展览：关于迷失、寻找与归家的十五则微型随笔。',
+    en: 'A small exhibition of this site’s fifteen 404 pages: miniature essays on losing our way, seeking and coming home.',
   },
   epigraph: {
     zh: { text: '因为我这个儿子是死而复活，失而又得的。', citation: '《路加福音》15:24，和合本（神版）', source: 'https://www.bible.com/bible/48/LUK.15.CUNPSS-%E7%A5%9E' },
@@ -33,15 +33,18 @@ export const exhibition = {
   },
   foreword: {
     zh: [
-      '这十五个页面，原本只在一种时候出现：有人走错了路。链接失效，网址改动，读者落进一页空白。我们在每一页空白里，各放了一段小小的文字。',
-      '它们讲的都是同一件事：寻找。荷马的归途，但丁的迷林，苏格拉底的无路可走，博尔赫斯无尽的书架；也有园中那一声「你在哪里」，撇下九十九只去找的那一只，以及一座找不到人的坟墓。',
-      '这里按寻找的路线，把它们排成四个展厅。每一件都可以点开，在它原本所在的地方，也就是一个找不到的页面里，观看原作。',
+      '我们都曾走错路。有时是一条失效的链接，有时是一段漫长的人生旅程。',
+      '荷马写归途，但丁写迷林；苏格拉底从困惑开始追问，博尔赫斯想象了一座几乎无所不有、却什么也难以找到的图书馆。而圣经讲述了另一个故事：一位寻找人的神，一个寻找失羊的牧人，以及一座找不到死者的坟墓。',
+      '这十五则微型随笔，原本藏在本站的 404 页面里，等待偶然迷路的人。如今我们把它们陈列在这里，沿着寻找的路线，排成四个展厅和一个终章。愿每一次迷路，都不只是迷路。',
     ],
     en: [
-      'These fifteen pages were made to appear at only one moment: when someone has lost their way. A broken link, a changed address, and a reader lands on a blank page. On each blank page we placed a small piece of writing.',
-      'All of them are about the same thing: seeking. Homer’s road home, Dante’s dark wood, Socrates with no way through, Borges’s endless shelves; and also the call in the garden, “Where are you?”, the one sheep the shepherd goes after, and a tomb in which no one could be found.',
-      'Here they are arranged in four rooms, along the path of a search. Each one opens where it lives: on a page that cannot be found.',
+      'We have all taken a wrong turn. Sometimes it is a broken link; sometimes it is a long stretch of a life.',
+      'Homer wrote of the road home, Dante of the dark wood; Socrates began his questions in perplexity, and Borges imagined a library that holds nearly everything and in which almost nothing can be found. The Bible tells another story: a God who searches for people, a shepherd who searches for one lost sheep, and a tomb in which the dead could not be found.',
+      'These fifteen miniature essays were first hidden in this site’s 404 pages, waiting for whoever happened to get lost. Here they are set out in four rooms and an epilogue, along the path of a search. May getting lost never be only getting lost.',
     ],
+  },
+  epilogue: {
+    line: { zh: '那一天，「找不到」成了好消息。', en: 'That day, “not found” became good news.' },
   },
   closing: {
     zh: '有时，迷路正是寻见的开始。',
@@ -49,7 +52,7 @@ export const exhibition = {
   },
 };
 
-/** Short names for the index, by catalogue number. */
+/** Short names for the index, by 404 variant id. */
 export const names: Record<number, Text> = {
   1: { zh: '不在书架上', en: 'Not on the Shelf' },
   2: { zh: '存在的证据', en: 'Evidence of Existence' },
@@ -83,12 +86,12 @@ export const labels: Record<number, Text> = {
     en: 'After Troy, Odysseus wandered ten more years before reaching home. The heading borrows a modern joke, but the quotation is from Book IX, where he tells the Phaeacian king about his homeland.',
   },
   4: {
-    zh: 'ἀπορία 的字面意思是「没有通道」，用在一个找不到的页面上再贴切不过。在《美诺篇》里，苏格拉底说那个陷入困惑的少年反而更好了：知道自己无知，他才会想去补救。',
-    en: 'Aporia means, literally, “no passage”: apt for a page that cannot be found. In the Meno, Socrates says the perplexed boy is better off: knowing his ignorance, he will now wish to remedy it.',
+    zh: 'ἀπορία 的字面意思是「没有通道」，用在一个找不到的页面上再贴切不过。在《美诺篇》里，苏格拉底说那个陷入困惑的少年反而更好了：知道自己无知，他才会想去补救。发现自己无路可走，或许正是真正开始思考的时候。',
+    en: 'Aporia means, literally, “no passage”: apt for a page that cannot be found. In the Meno, Socrates says the perplexed boy is better off: knowing his ignorance, he will now wish to remedy it. To find there is no way through may be the moment real thinking begins.',
   },
   5: {
-    zh: '全展的终章。在别的页面里，找不到是一种失败；在这里，找不到是好消息：「他不在这里，照他所说的，已经复活了。」',
-    en: 'The last exhibit. Elsewhere, not finding is a failure; here it is good news: “He is not here, for he has risen, just like he said.”',
+    zh: '不是每一次缺席都意味着失去。在这座坟墓前，缺席意味着死亡已被战胜。',
+    en: 'Not every absence is a loss. At this tomb, absence means that death has been defeated.',
   },
   6: {
     zh: '《神曲》开篇的迷林。但丁登不上眼前的山，维吉尔只能领他绕远路，先穿过地狱。有时，回去的路比来时更长。',
@@ -119,16 +122,16 @@ export const labels: Record<number, Text> = {
     en: 'Leibniz asked why there is something rather than nothing; this page asks it the other way round. His own answer, in §8 of the same work: that ultimate reason for things is what we call God.',
   },
   13: {
-    zh: '《忏悔录》第十卷：「你在我里面，我却在外面。」奥古斯丁在外面找了半生，才明白所寻的那一位一直在里面。展览在这里转身。',
-    en: 'Confessions X: “You were within, and I was outside.” Augustine searched outside for half a lifetime before he understood that the one he sought was within. Here the exhibition turns.',
+    zh: '「你在我里面，我却在外面」，这句话很容易被读成「神就是内在的自我」。奥古斯丁在第三卷说得更完整：你比我最深的内在更内在，又比我最高之处更高。展览在这里转身。',
+    en: '“You were within, and I was outside” is easily misread as “God is the inner self.” In Book III Augustine says it more fully: you were more inward than my inmost self, and higher than my highest. Here the exhibition turns.',
   },
   14: {
     zh: '帕斯卡说，人的一切不幸都来自不懂得安静地待在房间里。一个找不到的页面，碰巧就是这样一个房间：没有可以再点下去的链接。',
     en: 'Pascal said all human unhappiness comes from not knowing how to remain quietly in a room. A missing page happens to be such a room: there is nothing left to click.',
   },
   15: {
-    zh: '博尔赫斯的图书馆收着一切可能的书，却因此几乎读不出任何意义。这一页的字符纹理只用他设定的 25 个符号：22 个字母、空格、逗号与句点。',
-    en: 'Borges’s library holds every possible book, and for that very reason yields almost no meaning. This page’s texture uses only his 25 symbols: 22 letters, the space, the comma and the period.',
+    zh: '博尔赫斯的图书馆收着一切可能的书，却几乎读不出意义。拥有一切可能的文字，不等于拥有知识；拥有知识，也不等于拥有智慧。这一页的字符纹理只用他设定的 25 个符号：22 个字母、空格、逗号与句点。',
+    en: 'Borges’s library holds every possible book, yet yields almost no meaning. To have every possible text is not to have knowledge; to have knowledge is not yet to have wisdom. This page’s texture uses only his 25 symbols: 22 letters, the space, the comma and the period.',
   },
 };
 
@@ -158,18 +161,56 @@ export const rooms: Room[] = [
     id: 'room-3',
     label: { zh: '第三展厅', en: 'Room III' },
     title: { zh: '转身', en: 'Turning' },
-    intro: { zh: '寻找的方向忽然倒转：所寻的那一位，原来离我们很近。', en: 'The search turns around: the one we were seeking was near all along.' },
+    intro: { zh: '寻找的方向忽然倒转：所寻的那一位，比我们以为的更近，也更高。', en: 'The search turns around: the one we were seeking is nearer than we thought, and higher.' },
     exhibits: [13, 10],
   },
   {
     id: 'room-4',
     label: { zh: '第四展厅', en: 'Room IV' },
     title: { zh: '被寻找', en: 'Being Sought' },
-    intro: { zh: '最后，主动的一方换了：呼唤人的是神，寻找羊的是牧人；有些「找不到」，是因为神已经做了什么。', en: 'In the end the initiative changes hands: God is the one who calls, the shepherd the one who searches; and some things cannot be found because God has already acted.' },
-    exhibits: [7, 8, 9, 5],
+    intro: { zh: '人以为自己在寻找，后来才发现，自己也在被寻找。', en: 'We thought we were the ones searching; then we found that we were being sought.' },
+    exhibits: [7, 8, 9],
+  },
+  {
+    id: 'epilogue',
+    label: { zh: '终章', en: 'Epilogue' },
+    title: { zh: '空坟墓', en: 'The Empty Tomb' },
+    intro: { zh: '', en: '' },
+    exhibits: [5],
   },
 ];
 
+/** The visiting order. Visible exhibit numbers follow it; 404 variant ids and URLs do not change. */
+export const tour = rooms.flatMap(room => room.exhibits);
+export const exhibitNumber = (id: number) => String(tour.indexOf(id) + 1).padStart(2, '0');
+export const anchor = (id: number) => `exhibit-${exhibitNumber(id)}`;
+
+/** Marks a 404 preview opened from the exhibition, so the page offers a way on instead of home. */
+export const fromExhibition = 'lost-and-found';
 /** Where each exhibit lives: its own 404 page, opened on that variant. */
-export const originalHref = (lang: Lang, id: number) => `/${lang}/404/?variant=${id}`;
-export const anchor = (id: number) => `no-${String(id).padStart(2, '0')}`;
+export const originalHref = (lang: Lang, id: number) => `/${lang}/404/?variant=${id}&from=${fromExhibition}`;
+export const wanderHref = (lang: Lang) => `/${lang}/404/?from=${fromExhibition}`;
+
+/** Copy for the 404 page when it is visited from the exhibition. `{n}` is a count. */
+export const visit = {
+  zh: {
+    wander: '这是一次刻意的迷路。',
+    tour: '展品 {n} / 15',
+    count: '已走过 {n} / 15 条路',
+    again: '再迷路一次',
+    done: '十五条路都走过了 · 失而又得',
+    next: '下一件：',
+    end: '回到展厅',
+    back: '回到展厅',
+  },
+  en: {
+    wander: 'This time, you lost your way on purpose.',
+    tour: 'Exhibit {n} of 15',
+    count: '{n} of 15 paths walked',
+    again: 'Get lost again',
+    done: 'All fifteen paths walked · Lost and found',
+    next: 'Next: ',
+    end: 'Back to the exhibition',
+    back: 'Back to the exhibition',
+  },
+};

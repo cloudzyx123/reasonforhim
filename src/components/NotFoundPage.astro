@@ -7,7 +7,7 @@ import Layout from '../layouts/Layout.astro';
 import NotFoundArt from './NotFoundArt.astro';
 import NotFoundHeading from './NotFoundHeading.astro';
 import { quoteParts, titlePhrases, variants } from '../lib/not-found';
-import { anchor, exhibition } from '../lib/lost-and-found';
+import { anchor, exhibition, exhibitNumber, fromExhibition, names, tour, visit } from '../lib/lost-and-found';
 
 interface Props { lang: 'zh' | 'en' }
 const { lang } = Astro.props;
@@ -16,14 +16,17 @@ const home = `/${lang}/`;
 const archive = `${home}archive/`;
 const title = isZh ? '页面未找到' : 'Page not found';
 const description = isZh ? '你访问的页面不存在，或网址已经变更。' : 'The page you requested could not be found. The address may have changed.';
+// Read by the inline script only when a preview was opened from the exhibition.
+const visitData = JSON.stringify({ path: exhibition.path[lang], from: fromExhibition, tour, copy: visit[lang] });
 ---
 <Layout {title} {description} {lang} path={isZh ? '/404.html' : '/en/404/'} noindex>
   <section class="container missing-page" id="missing-page" aria-label={title}>
-    {variants.map(({ id, kicker, layout, art, destination, original, originalLang, ...translations }) => {
+    {variants.map(({ id, kicker, layout, art, quiet, destination, original, originalLang, ...translations }) => {
       const copy = translations[lang];
       const [quoteBefore, quoteEmphasis, quoteAfter] = quoteParts(copy.quote ?? '', copy.quoteEmphasis);
       const heading = isZh ? titlePhrases(copy.title).map(phrase => <span class="phrase">{phrase}</span>) : copy.title;
-      return <article class:list={['variant', { illustrated: art, absence: art === 'circle', inferno: layout === 'dante', garden: layout === 'garden' }]} data-variant={id} hidden={id !== 5}>
+      return <article class:list={['variant', { illustrated: art, absence: art === 'circle', inferno: layout === 'dante', garden: layout === 'garden', quiet }]}
+        data-variant={id} data-exhibit={anchor(id)} data-name={`No. ${exhibitNumber(id)} ${names[id][lang]}`} hidden={id !== 5}>
         <p class="kicker">{kicker}</p>
         {layout === 'dante' && <div class="woodcut"><DarkWood /></div>}
         {art ? <NotFoundHeading motif={art} title={copy.title} {lang} /> : (
@@ -48,7 +51,8 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
         {layout === 'dante' && (isZh ? <div class="dante-verse"><p lang="it">Nel mezzo del cammin di nostra vita<br />mi ritrovai per una selva oscura,<br />ché la diritta via era smarrita.</p><cite>——但丁《神曲·地狱篇》第一歌，第 1–3 行 · <a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I">阅读原文 ↗</a></cite></div> : <div class="dante-verse"><p lang="it">Nel mezzo del cammin di nostra vita<br />mi ritrovai per una selva oscura,<br />ché la diritta via era smarrita.</p><cite>—Dante, <em>Inferno</em>, Canto I, lines 1–3 · <a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I">Read the original ↗</a></cite></div>)}
         {copy.paragraphs.map(paragraph => <p class="body-copy">{paragraph}</p>)}
         <p class="status-copy">{description}</p>
-        <a class="home-link" href={destination === 'archive' ? archive : home}>{copy.action} <span aria-hidden="true">→</span></a>
+        <a class="home-link" href={destination === 'archive' ? archive : home}><span data-action-label>{copy.action}</span> <span aria-hidden="true">→</span></a>
+        <p class="exhibition-trail" data-exhibition-trail hidden><span data-trail-note></span><a data-trail-back href={exhibition.path[lang]}>{visit[lang].back}</a></p>
         {layout === 'aporia' && (isZh ? <aside class="aporia-note" aria-label="认识 Aporia"><h2>Aporia <span>从困惑开始</span></h2><p>希腊语 <span lang="grc">ἀπορία</span>，源自形容词 <span lang="grc">ἄπορος</span>：否定前缀 <span lang="grc">ἀ-</span> 加上 <span lang="grc">πόρος</span>（通道、出路），字面意思是「无路可走」，常译为「困惑」。在哲学对话中，它指追问暂时陷入困境、尚未找到答案的状态。</p><p>承认还不知道，也可以是继续思考的起点。</p><a href="https://plato.stanford.edu/entries/socrates/#SocStr">了解苏格拉底式追问（SEP）↗</a></aside> : <aside class="aporia-note" aria-label="About aporia"><h2>Aporia <span>A place to begin</span></h2><p>From Greek <span lang="grc">ἀπορία</span>, built on the adjective <span lang="grc">ἄπορος</span>: the negative prefix <span lang="grc">ἀ-</span> plus <span lang="grc">πόρος</span>, “a passage” or “a way through.” Literally, it means having no way through; it is often translated “puzzlement” or “impasse.” In philosophical dialogue, it names a moment when inquiry has not yet found an answer.</p><p>Admitting we do not know can be the beginning of further thought.</p><a href="https://plato.stanford.edu/entries/socrates/#SocStr">Explore Socratic inquiry (SEP) ↗</a></aside>)}
         {copy.closing && <p class="closing">{copy.closing}</p>}
         {layout === 'boat' && <div class="odyssey"><OdysseyArt label={isZh ? '古希腊陶瓶风格的小船在波浪间航行，远处是伊萨卡岛' : 'A Greek vase-style boat sailing through waves, with Ithaca on the distant horizon'} /></div>}
@@ -59,16 +63,65 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
       <a href={isZh ? '/en/' : '/zh/'} lang={isZh ? 'en' : 'zh'}>{isZh ? 'English home' : '中文首页'}</a>
       <a class="exhibition-link" href={`${exhibition.path[lang]}#${anchor(5)}`} data-exhibition-link>{isZh ? '这是十五页之一 · 失落与寻见' : 'One of fifteen · Lost and Found'}</a>
     </nav>
+    <script type="application/json" id="exhibition-visit" set:html={visitData}></script>
     <script is:inline>
       {
-        const articles = document.querySelectorAll('#missing-page [data-variant]');
+        const articles = Array.from(document.querySelectorAll('#missing-page [data-variant]'));
+        const params = new URLSearchParams(location.search);
         const previewPath = /^\/(?:(?:zh|en)\/)?404(?:\.html)?\/?$/.test(location.pathname);
-        const requested = previewPath ? new URLSearchParams(location.search).get('variant') : null;
-        const selected = Array.from(articles).find(article => article.dataset.variant === requested)
-          ?? articles[Math.floor(Math.random() * articles.length)];
+        const requested = previewPath ? params.get('variant') : null;
+        // Only a preview opened from the exhibition changes the way out; a real missing page never does.
+        const visit = previewPath && params.get('from') === 'lost-and-found'
+          ? JSON.parse(document.getElementById('exhibition-visit').textContent) : null;
+        const wandering = visit && !requested;
+
+        // Wandering draws without repeats until all fifteen have been seen in this tab.
+        const key = 'rfh-lost-and-found-seen';
+        let seen = [];
+        if (wandering) {
+          try { seen = JSON.parse(sessionStorage.getItem(key) || '[]'); } catch { seen = []; }
+          if (!Array.isArray(seen) || seen.length >= articles.length) seen = [];
+        }
+        const unseen = articles.filter(article => !seen.includes(article.dataset.variant));
+        const pool = unseen.length ? unseen : articles;
+        const selected = articles.find(article => article.dataset.variant === requested)
+          ?? pool[Math.floor(Math.random() * pool.length)];
         for (const article of articles) article.hidden = article !== selected;
         const exhibit = document.querySelector('#missing-page [data-exhibition-link]');
-        if (exhibit) exhibit.hash = 'no-' + selected.dataset.variant.padStart(2, '0');
+        if (exhibit) exhibit.hash = selected.dataset.exhibit;
+
+        if (visit) {
+          const copy = visit.copy;
+          const fill = (text, n) => text.replace('{n}', String(n));
+          const action = selected.querySelector('.home-link');
+          const label = selected.querySelector('[data-action-label]');
+          const status = selected.querySelector('.status-copy');
+          const trail = selected.querySelector('[data-exhibition-trail]');
+          const note = selected.querySelector('[data-trail-note]');
+          const back = selected.querySelector('[data-trail-back]');
+          const here = location.pathname + '?from=' + visit.from;
+          back.href = visit.path + '#' + selected.dataset.exhibit;
+          if (wandering) {
+            seen.push(selected.dataset.variant);
+            try { sessionStorage.setItem(key, JSON.stringify(seen)); } catch { /* counting is a convenience */ }
+            const done = seen.length >= articles.length;
+            status.textContent = copy.wander;
+            note.textContent = fill(copy.count, seen.length) + ' · ';
+            label.textContent = done ? copy.done : copy.again;
+            action.href = done ? visit.path + '#epilogue' : here;
+          } else {
+            const at = visit.tour.indexOf(Number(selected.dataset.variant));
+            const next = visit.tour[at + 1];
+            const nextArticle = articles.find(article => Number(article.dataset.variant) === next);
+            status.textContent = fill(copy.tour, at + 1);
+            note.textContent = '';
+            label.textContent = nextArticle ? copy.next + nextArticle.dataset.name : copy.end;
+            action.href = nextArticle ? location.pathname + '?variant=' + next + '&from=' + visit.from : back.href;
+          }
+          // At the end of the tour the main action itself returns to the exhibition.
+          trail.hidden = !wandering && visit.tour.at(-1) === Number(selected.dataset.variant);
+          if (exhibit) exhibit.hidden = true;
+        }
       }
     </script>
   </section>
@@ -119,6 +172,13 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .illustrated blockquote { max-width: 70ch; padding-block: 2px; font-size: clamp(17px, 2vw, 21px); line-height: 1.65; }
   .illustrated .body-copy { max-width: 68ch; }
   .illustrated .home-link { margin-top: 15px; }
+  /* Pascal’s room: the way out is there, but it does not call for attention. */
+  .quiet .home-link { min-height: 44px; padding: 0; background: none; color: var(--forest); text-decoration: none; }
+  .quiet .home-link [data-action-label] { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .35em; }
+  .quiet .home-link:hover { background: none; }
+  .quiet .home-link:hover [data-action-label] { text-decoration-color: currentColor; }
+  .exhibition-trail { margin: 14px 0 0; font-size: 13px; line-height: 1.7; color: var(--muted); }
+  .exhibition-trail a { color: var(--forest); }
   .variant a:focus-visible, .secondary-links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   @media (max-width: 600px) {
     .missing-page { padding-block: 36px; }

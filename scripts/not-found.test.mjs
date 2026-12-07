@@ -75,18 +75,86 @@ for (const lang of ['zh', 'en']) {
     }
   });
 
+  // Runs the page's inline script against stand-ins built from the real markup.
+  const script = nodes.find(n => n.tagName === 'script' && content(n).includes('article.dataset.variant'));
+  const visitJson = content(nodes.find(n => attribute(n, 'id') === 'exhibition-visit'));
+  const visit = JSON.parse(visitJson);
+  function run(pathname, search, random, storage = new Map()) {
+    const articles = variants.map(node => {
+      const part = hidden => ({ textContent: '', href: '', hidden });
+      const parts = { '.home-link': part(), '[data-action-label]': part(), '.status-copy': part(),
+        '[data-exhibition-trail]': part(true), '[data-trail-note]': part(), '[data-trail-back]': part() };
+      return { dataset: { variant: attribute(node, 'data-variant'), exhibit: attribute(node, 'data-exhibit'), name: attribute(node, 'data-name') },
+        parts, querySelector: selector => parts[selector] };
+    });
+    const exhibit = { hash: '' };
+    runInNewContext(content(script), {
+      document: { querySelectorAll: () => articles, querySelector: () => exhibit, getElementById: () => ({ textContent: visitJson }) },
+      location: { pathname, search }, URLSearchParams, JSON, String, Number,
+      sessionStorage: { getItem: k => storage.get(k) ?? null, setItem: (k, v) => storage.set(k, v) },
+      Math: { random, floor: Math.floor },
+    });
+    const shown = articles.filter(a => !a.hidden).map(a => a.dataset.variant);
+    return { shown, exhibit, articles, article: articles.find(a => a.dataset.variant === shown[0]) };
+  }
+
+  test(lang + ' exhibition tour: each original offers the next exhibit, the tomb returns to the exhibition', () => {
+    const copy = visit.copy;
+    visit.tour.forEach((id, at) => {
+      const { article, exhibit } = run(path, `?variant=${id}&from=lost-and-found`, () => 0);
+      const next = visit.tour[at + 1];
+      const label = article.parts['[data-action-label]'].textContent;
+      const href = article.parts['.home-link'].href;
+      assert.equal(article.parts['.status-copy'].textContent, copy.tour.replace('{n}', at + 1));
+      assert.equal(exhibit.hidden, true);
+      if (next) {
+        const nextName = attribute(variants.find(n => attribute(n, 'data-variant') === String(next)), 'data-name');
+        assert.equal(label, copy.next + nextName);
+        assert.equal(href, `${path}?variant=${next}&from=lost-and-found`);
+        assert.equal(article.parts['[data-exhibition-trail]'].hidden, false);
+      } else {
+        assert.equal(id, 5);
+        assert.equal(label, copy.end);
+        assert.equal(href, visit.path + '#' + article.dataset.exhibit);
+        assert.equal(article.parts['[data-exhibition-trail]'].hidden, true);
+      }
+    });
+    assert.equal(attribute(variants[4], 'data-name'), lang === 'zh' ? 'No. 15 空坟墓' : 'No. 15 The Empty Tomb');
+  });
+
+  test(lang + ' exhibition wander: fifteen draws without repeats, then a way back to the epilogue', () => {
+    const storage = new Map();
+    const seen = [];
+    for (let walk = 1; walk <= 15; walk++) {
+      const { shown, article } = run(path, '?from=lost-and-found', () => .5, storage);
+      assert.ok(!seen.includes(shown[0]), 'repeat on walk ' + walk);
+      seen.push(shown[0]);
+      assert.equal(article.parts['.status-copy'].textContent, visit.copy.wander);
+      assert.equal(article.parts['[data-trail-note]'].textContent, visit.copy.count.replace('{n}', walk) + ' · ');
+      assert.equal(article.parts['[data-action-label]'].textContent, walk < 15 ? visit.copy.again : visit.copy.done);
+      assert.equal(article.parts['.home-link'].href, walk < 15 ? path + '?from=lost-and-found' : visit.path + '#epilogue');
+    }
+    // A sixteenth walk starts the round again.
+    const { article } = run(path, '?from=lost-and-found', () => .5, storage);
+    assert.equal(article.parts['[data-trail-note]'].textContent, visit.copy.count.replace('{n}', 1) + ' · ');
+    // Storage that throws still gives a page.
+    assert.equal(run(path, '?from=lost-and-found', () => 0, { get() { throw new Error(); }, set() { throw new Error(); } }).shown.length, 1);
+  });
+
+  test(lang + ' a real missing page ignores the exhibition marker', () => {
+    const { article, exhibit } = run('/' + lang + '/missing', '?from=lost-and-found&variant=9', () => 0);
+    assert.equal(article.parts['[data-exhibition-trail]'].hidden, true);
+    assert.equal(article.parts['[data-action-label]'].textContent, '');
+    assert.equal(exhibit.hidden, undefined);
+  });
+
   test(lang + ' preview selection and uniform random intervals on missing paths', () => {
-    const script = nodes.find(n => n.tagName === 'script' && content(n).includes('article.dataset.variant'));
     function select(pathname, search, random) {
-      const articles = ids.map(variant => ({ dataset: { variant } }));
-      const exhibit = { hash: '' };
-      runInNewContext(content(script), {
-        document: { querySelectorAll: () => articles, querySelector: () => exhibit },
-        location: { pathname, search }, URLSearchParams,
-        Math: { random: () => random, floor: Math.floor },
-      });
-      const shown = articles.filter(a => !a.hidden).map(a => a.dataset.variant);
-      assert.equal(exhibit.hash, 'no-' + shown[0].padStart(2, '0'));
+      const { shown, exhibit, articles } = run(pathname, search, () => random);
+      const article = articles.find(a => a.dataset.variant === shown[0]);
+      assert.equal(exhibit.hash, article.dataset.exhibit);
+      assert.equal(article.parts['[data-exhibition-trail]'].hidden, true);
+      assert.equal(exhibit.hidden, undefined);
       return shown;
     }
     const previews = lang === 'zh' ? [path, '/404', '/zh/404', '/zh/404/', '/zh/404.html'] : [path, '/en/404', '/en/404.html'];

@@ -17,6 +17,8 @@ interface Variant {
   kicker: string;
   layout?: 'boat' | 'aporia' | 'dante' | 'garden' | 'flock';
   art?: Illustration;
+  /** The way out is a plain link rather than a button, so the page itself stays quiet. */
+  quiet?: boolean;
   destination?: 'archive';
   original?: string;
   originalLang?: 'la' | 'fr';
@@ -71,7 +73,7 @@ export const variants: Variant[] = [
       paragraphs: [
         "我们进行了审慎的调查。",
         "遗憾的是，目前没有找到足以证明它存在的证据。",
-        "找不到，不等于不存在。不过，在本该找到的地方找不到，倒也说明了一些问题。不妨先检查一下网址。"
+        "找不到，不等于不存在。但在本该找到的地方找不到，也算是一种证据。不妨先检查一下网址。"
       ],
       action: "返回首页 · 重新搜索证据"
     },
@@ -80,7 +82,7 @@ export const variants: Variant[] = [
       paragraphs: [
         "We have investigated carefully.",
         "Regrettably, we have found no sufficient evidence that this page exists.",
-        "Not found does not mean nonexistent. Still, when something is missing exactly where it ought to be, that does tell us something. It may be worth checking the address first."
+        "Not found does not mean nonexistent. But failing to find something where it ought to be is a kind of evidence. It may be worth checking the address first."
       ],
       action: "Return home · Search again"
     }
@@ -137,8 +139,7 @@ export const variants: Variant[] = [
       title: "他不在这里。",
       paragraphs: [
         "历史上最有名的一次「找不到」，发生在一座坟墓前。妇女们来得很早，地方也没有找错，却没有找到她们所寻找的那一位。",
-        "那天的「找不到」，成了人类最好的消息。",
-        "今天的404当然没有那么伟大。不过，你可以从这里重新出发。"
+        "有些「找不到」，是因为我们失去了什么。那一天的「找不到」，却是因为死亡失去了它的权势。"
       ],
       action: "去加利利（回首页）",
       quote: "他不在这里，照他所说的，已经复活了……并且在你们以先往加利利去，在那里你们要见他。",
@@ -149,8 +150,7 @@ export const variants: Variant[] = [
       title: "He is not here.",
       paragraphs: [
         "History’s most famous “not found” happened at a tomb. The women arrived early and came to the right place. Yet the one they were looking for was not there.",
-        "That day, “not found” became the best news the world has ever heard.",
-        "This 404 is rather less momentous. But you can begin again here."
+        "Some things cannot be found because we have lost them. That day, he could not be found because death had lost its power."
       ],
       action: "Go to Galilee (Home)",
       quote: "He is not here, for he has risen, just like he said. … he goes before you into Galilee; there you will see him.",
@@ -358,7 +358,7 @@ export const variants: Variant[] = [
     zh: {
       title: "我们在外面找了很久。",
       paragraphs: [
-        "奥古斯丁年轻时四处寻找真理，后来才发现，他所寻找的那一位，比他自己离他更近（参《忏悔录》III.6.11）。",
+        "奥古斯丁年轻时四处寻找真理，后来才发现，他所寻找的那一位，比他最深的内在更内在，又比他最高之处更高（参《忏悔录》III.6.11）。",
         "这一页我们没有找到。但你真正寻找的，也许本来就不在任何一个网址里。"
       ],
       action: "重新寻找（回首页）",
@@ -369,7 +369,7 @@ export const variants: Variant[] = [
     en: {
       title: "We have been looking outside for a long time.",
       paragraphs: [
-        "Augustine spent his youth searching for truth, only to discover that the one he sought was nearer to him than he was to himself (cf. Confessions III.6.11).",
+        "Augustine spent his youth searching for truth, only to discover that the one he sought was more inward than his inmost self, and higher than his highest (cf. Confessions III.6.11).",
         "We could not find this page. But perhaps what you are truly looking for cannot be found at any web address."
       ],
       action: "Begin the search again (Home)",
@@ -382,6 +382,7 @@ export const variants: Variant[] = [
     id: 14,
     kicker: "PASCAL · PENSÉES",
     art: "chair",
+    quiet: true,
     original: "…tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre.",
     originalLang: "fr",
     zh: {
