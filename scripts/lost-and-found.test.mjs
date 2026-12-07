@@ -55,6 +55,8 @@ for (const lang of ['zh', 'en']) {
     const html = read(lang === 'zh' ? '404.html' : 'en/404/index.html');
     const link = [...descendants(parse(html))].find(n => attribute(n, 'data-exhibition-link') !== undefined);
     assert.equal(attribute(link, 'href'), '/' + lang + '/lost-and-found/#exhibit-15');
+    assert.equal(content(link), lang === 'zh' ? '参观 404 展览' : 'Visit the 404 exhibition');
+    assert.equal(attribute(link, 'class'), 'exhibition-link');
   });
 
   test(lang + ' exhibition shares its own card', () => {
@@ -67,7 +69,8 @@ for (const lang of ['zh', 'en']) {
   test(lang + ' footer links to the exhibition', () => {
     const home = [...descendants(parse(read(lang + '/index.html')))];
     const footer = home.find(n => n.tagName === 'footer');
-    assert.ok([...descendants(footer)].some(n => attribute(n, 'href') === '/' + lang + '/lost-and-found/'));
+    const link = [...descendants(footer)].find(n => attribute(n, 'href') === '/' + lang + '/lost-and-found/');
+    assert.equal(content(link), lang === 'zh' ? '404：失落与寻见' : '404: Lost and Found');
   });
 }
 
