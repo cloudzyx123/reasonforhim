@@ -1,17 +1,21 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
-import { copyFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
+// Workers serves the nearest 404.html for a missing path, so each language folder
+// carries its own copy. The Chinese page is also copied to /zh/404/ so that
+// /zh/404/?variant=N previews the same way /en/404/?variant=N does.
 const englishNotFound = {
   name: 'english-not-found',
   hooks: {
     'astro:build:done': ({ dir }) => {
-      copyFileSync(
-        fileURLToPath(new URL('./en/404/index.html', dir)),
-        fileURLToPath(new URL('./en/404.html', dir)),
-      );
+      const at = path => fileURLToPath(new URL(path, dir));
+      copyFileSync(at('./en/404/index.html'), at('./en/404.html'));
+      mkdirSync(at('./zh/404/'), { recursive: true });
+      copyFileSync(at('./404.html'), at('./zh/404/index.html'));
+      copyFileSync(at('./404.html'), at('./zh/404.html'));
     },
   },
 };

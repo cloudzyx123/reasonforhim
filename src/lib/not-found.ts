@@ -5,6 +5,8 @@ interface Copy {
   paragraphs: string[];
   action: string;
   quote?: string;
+  /** A phrase inside `quote` to mark with restrained emphasis; the quoted text itself is unchanged. */
+  quoteEmphasis?: string;
   citation?: string;
   source?: string;
   closing?: string;
@@ -20,6 +22,22 @@ interface Variant {
   originalLang?: 'la' | 'fr';
   zh: Copy;
   en: Copy;
+}
+
+/**
+ * Splits a Chinese title into clauses at its own punctuation, so a line break
+ * falls between clauses rather than inside a word. An optional `|` marks an
+ * extra phrase boundary in a long title that has no punctuation.
+ */
+export function titlePhrases(title: string): string[] {
+  return title.split('|').flatMap(part => part.match(/[^，、；：？！。]+[，、；：？！。]*/g) ?? [part]);
+}
+
+/** Splits a quotation around the phrase it emphasises, without altering the quoted text. */
+export function quoteParts(quote: string, emphasis?: string): [string, string, string] {
+  const at = emphasis ? quote.indexOf(emphasis) : -1;
+  if (!emphasis || at < 0) return [quote, '', ''];
+  return [quote.slice(0, at), emphasis, quote.slice(at + emphasis.length)];
 }
 
 export const variants: Variant[] = [
@@ -53,7 +71,7 @@ export const variants: Variant[] = [
       paragraphs: [
         "我们进行了审慎的调查。",
         "遗憾的是，目前没有找到足以证明它存在的证据。",
-        "当然，缺乏证据不等于不存在。也许只是网址写错了。"
+        "找不到，不等于不存在。不过，在本该找到的地方找不到，倒也说明了一些问题。不妨先检查一下网址。"
       ],
       action: "返回首页 · 重新搜索证据"
     },
@@ -62,7 +80,7 @@ export const variants: Variant[] = [
       paragraphs: [
         "We have investigated carefully.",
         "Regrettably, we have found no sufficient evidence that this page exists.",
-        "Of course, absence of evidence is not evidence of absence. The address may simply be wrong."
+        "Not found does not mean nonexistent. Still, when something is missing exactly where it ought to be, that does tell us something. It may be worth checking the address first."
       ],
       action: "Return home · Search again"
     }
@@ -113,31 +131,31 @@ export const variants: Variant[] = [
   },
   {
     id: 5,
-    kicker: "LUKE 24 · THE EMPTY TOMB",
+    kicker: "MATTHEW 28 · THE EMPTY TOMB",
     art: "tomb",
     zh: {
       title: "他不在这里。",
       paragraphs: [
-        "历史上最有名的一次「找不到」，发生在一座坟墓前。妇女们带着香料，来得很早，地方也没有找错，却没有找到她们所寻找的那一位。",
+        "历史上最有名的一次「找不到」，发生在一座坟墓前。妇女们来得很早，地方也没有找错，却没有找到她们所寻找的那一位。",
         "那天的「找不到」，成了人类最好的消息。",
         "今天的404当然没有那么伟大。不过，你可以从这里重新出发。"
       ],
       action: "去加利利（回首页）",
-      quote: "为什么在死人中找活人呢？他不在这里，已经复活了。",
-      citation: "《路加福音》24:5–6，和合本（神版，节选）",
-      source: "https://www.bible.com/bible/48/LUK.24.CUNPSS-%E7%A5%9E"
+      quote: "他不在这里，照他所说的，已经复活了……并且在你们以先往加利利去，在那里你们要见他。",
+      citation: "《马太福音》28:6–7，和合本（神版，节选）",
+      source: "https://www.bible.com/bible/48/MAT.28.CUNPSS-%E7%A5%9E"
     },
     en: {
       title: "He is not here.",
       paragraphs: [
-        "History’s most famous “not found” happened at a tomb. The women brought spices, arrived early, and came to the right place. Yet the one they were looking for was not there.",
+        "History’s most famous “not found” happened at a tomb. The women arrived early and came to the right place. Yet the one they were looking for was not there.",
         "That day, “not found” became the best news the world has ever heard.",
         "This 404 is rather less momentous. But you can begin again here."
       ],
       action: "Go to Galilee (Home)",
-      quote: "Why do you seek the living among the dead? He isn’t here, but is risen.",
-      citation: "Luke 24:5–6, World English Bible (excerpt)",
-      source: "https://ebible.org/eng-web/LUK24.htm"
+      quote: "He is not here, for he has risen, just like he said. … he goes before you into Galilee; there you will see him.",
+      citation: "Matthew 28:6–7, World English Bible (excerpt)",
+      source: "https://ebible.org/eng-web/MAT28.htm"
     }
   },
   {
@@ -145,7 +163,7 @@ export const variants: Variant[] = [
     kicker: "DANTE · THE DARK WOOD",
     layout: "dante",
     zh: {
-      title: "在人生旅程的中途",
+      title: "在我们人生旅程的中途",
       paragraphs: [
         "但丁发现自己置身于一片幽暗的林中，因为正路已经迷失。",
         "你此刻或许也走到了一个陌生的路口。不过别担心，他后来遇见了向导，你也可以从这里重新找到方向。"
@@ -153,7 +171,7 @@ export const variants: Variant[] = [
       action: "请维吉尔带路（回首页）"
     },
     en: {
-      title: "Midway upon the journey",
+      title: "Midway upon the journey of our life",
       paragraphs: [
         "Dante found himself in a dark wood, having lost the straight way.",
         "Perhaps you have reached an unfamiliar crossroads too. He found a guide; you can find your way from here."
@@ -178,7 +196,7 @@ export const variants: Variant[] = [
     },
     en: {
       title: "Where are you?",
-      quote: "“Where are you?”",
+      quote: "Yahweh God called to the man, and said to him, “Where are you?”",
       citation: "Genesis 3:9, World English Bible",
       source: "https://ebible.org/eng-web/GEN03.htm",
       paragraphs: [
@@ -199,7 +217,7 @@ export const variants: Variant[] = [
       source: "https://www.bible.com/bible/48/LUK.15.CUNPSS-%E7%A5%9E",
       paragraphs: [
         "页面走丢了，我们还在找。",
-        "至于人，牧人从不放弃。"
+        "至于走丢的人，牧人从不放弃。"
       ],
       action: "回到羊群（首页）"
     },
@@ -227,6 +245,7 @@ export const variants: Variant[] = [
       ],
       action: "继续同行（回首页）",
       quote: "以诺因着信，被接去，不至于见死，人也找不着他，因为　神已经把他接去了……",
+      quoteEmphasis: "人也找不着他",
       citation: "《希伯来书》11:5，和合本（神版，节选）",
       source: "https://www.bible.com/bible/48/HEB.11.CUNPSS-%E7%A5%9E"
     },
@@ -238,6 +257,7 @@ export const variants: Variant[] = [
       ],
       action: "Keep walking (Home)",
       quote: "By faith Enoch was taken away, so that he wouldn’t see death, and he was not found, because God translated him.",
+      quoteEmphasis: "he was not found",
       citation: "Hebrews 11:5, World English Bible (excerpt)",
       source: "https://ebible.org/eng-web/HEB11.htm"
     }
@@ -249,7 +269,7 @@ export const variants: Variant[] = [
     zh: {
       title: "有些寻找，才刚刚开始。",
       paragraphs: [
-        "保罗在雅典遇见一座献给「未识之神」的坛。他没有嘲笑这座坛，而是以它为起点，谈起人对神的寻求。",
+        "保罗看见雅典满城都是偶像，心里着急。然而，他却从一座献给「未识之神」的坛谈起，向雅典人讲述他们所不认识的那一位。",
         "他说，神其实离我们各人不远。",
         "这一页你没有找到，但或许还有更值得寻找的东西。"
       ],
@@ -261,7 +281,7 @@ export const variants: Variant[] = [
     en: {
       title: "Some searches are only just beginning.",
       paragraphs: [
-        "In Athens, Paul came across an altar dedicated to an unknown god. He did not ridicule it. Instead, he began there to speak about the human search for God.",
+        "Paul saw that Athens was full of idols, and he was deeply troubled. Yet he began with an altar dedicated “to an unknown god,” and spoke to the Athenians about the one they did not know.",
         "God, he said, is not far from any of us.",
         "You did not find this page. Perhaps there is something more worth seeking."
       ],
@@ -278,7 +298,7 @@ export const variants: Variant[] = [
     zh: {
       title: "钥匙一直在你怀里。",
       paragraphs: [
-        "班扬笔下的基督徒与盼望走了一条看似好走的岔路，结果被关进疑惑寨。过了好几天，基督徒才想起怀中那把名叫「应许」的钥匙。",
+        "班扬笔下的基督徒与盼望走了一条看似好走的岔路，结果被关进疑惑寨，一关就是好几天。他们祷告到天快亮时，基督徒才想起怀中那把名叫「应许」的钥匙。",
         "这里不是疑惑寨。钥匙就在下面。"
       ],
       action: "开门（回首页）",
@@ -287,9 +307,9 @@ export const variants: Variant[] = [
       source: "https://www.gutenberg.org/files/131/131-h/131-h.htm"
     },
     en: {
-      title: "The key was in your pocket all along.",
+      title: "The key was in your bosom all along.",
       paragraphs: [
-        "In Bunyan’s story, Christian and Hopeful take an easier-looking path and end up imprisoned in Doubting Castle. Only after several days does Christian remember the key in his bosom, called Promise.",
+        "In Bunyan’s story, Christian and Hopeful take an easier-looking path and end up imprisoned in Doubting Castle for several days. They pray until almost break of day; only then does Christian remember the key in his bosom, called Promise.",
         "This is not Doubting Castle. The key is just below."
       ],
       action: "Open the door (Home)",
@@ -338,7 +358,7 @@ export const variants: Variant[] = [
     zh: {
       title: "我们在外面找了很久。",
       paragraphs: [
-        "奥古斯丁年轻时四处寻找真理，后来才发现，他所寻找的那一位，比他自己离他更近。",
+        "奥古斯丁年轻时四处寻找真理，后来才发现，他所寻找的那一位，比他自己离他更近（参《忏悔录》III.6.11）。",
         "这一页我们没有找到。但你真正寻找的，也许本来就不在任何一个网址里。"
       ],
       action: "重新寻找（回首页）",
@@ -349,7 +369,7 @@ export const variants: Variant[] = [
     en: {
       title: "We have been looking outside for a long time.",
       paragraphs: [
-        "Augustine spent his youth searching for truth, only to discover that the one he sought was nearer to him than he was to himself.",
+        "Augustine spent his youth searching for truth, only to discover that the one he sought was nearer to him than he was to himself (cf. Confessions III.6.11).",
         "We could not find this page. But perhaps what you are truly looking for cannot be found at any web address."
       ],
       action: "Begin the search again (Home)",
@@ -362,6 +382,8 @@ export const variants: Variant[] = [
     id: 14,
     kicker: "PASCAL · PENSÉES",
     art: "chair",
+    original: "…tout le malheur des hommes vient d’une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre.",
+    originalLang: "fr",
     zh: {
       title: "不妨在这里坐一会儿。",
       paragraphs: [

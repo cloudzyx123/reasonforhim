@@ -1,15 +1,15 @@
 ---
 import NotFoundArt from './NotFoundArt.astro';
-import type { Illustration } from '../lib/not-found';
+import { titlePhrases, type Illustration } from '../lib/not-found';
 
-interface Props { motif: Illustration; title: string }
-const { motif, title } = Astro.props;
+interface Props { motif: Illustration; title: string; lang: 'zh' | 'en' }
+const { motif, title, lang } = Astro.props;
 const fused = motif === 'tomb';
 ---
 <header class:list={['art-heading', motif]}>
   <p class={fused ? 'sr-only' : 'number'}>404</p>
   {motif !== 'circle' && <div class="plate"><NotFoundArt {motif} /></div>}
-  <h1><span>{title}</span></h1>
+  <h1><span>{lang === 'zh' ? titlePhrases(title).map(phrase => <span class="phrase">{phrase}</span>) : title}</span></h1>
 </header>
 <style>
   .art-heading {
@@ -65,7 +65,8 @@ const fused = motif === 'tomb';
     overflow: hidden;
   }
   .letters .plate { position: absolute; inset: 0; grid-area: auto; z-index: -1; }
-  .letters .number, .letters h1 { width: fit-content; max-width: 100%; background: #f6f2e9; }
+  .letters .number, .letters h1 { width: fit-content; max-width: 100%; background: var(--page); }
+  .phrase { display: inline-block; }
   .letters .number { font-size: 51px; padding: 2px 16px 3px 0; }
   .letters h1 { padding: 3px 18px 7px 0; }
 
@@ -84,6 +85,7 @@ const fused = motif === 'tomb';
     .letters { padding-block: 16px; row-gap: 2px; }
     .letters .number { font-size: 39px; }
   }
+  @media (max-width: 360px) { h1 { font-size: 26px; } }
   @media (max-width: 460px) {
     .altar, .door { grid-template: 'plate number' auto 'title title' auto / max-content minmax(0, 1fr); column-gap: 22px; }
     .altar .number, .door .number { align-self: center; }

@@ -41,6 +41,38 @@ for (const lang of ['zh', 'en']) {
     assert.doesNotMatch(html, /迷失的是页面，不是你|The page is lost\. You are not|有一只羊走失了，牧人就去寻找|One sheep was lost, and the shepherd/);
     assert.doesNotMatch(read('sitemap-0.xml'), /\/404(?:\.html|\/)?</);
     if (lang === 'en') assert.equal(read('en/404.html'), html);
+    if (lang === 'zh') {
+      assert.equal(read('zh/404.html'), html);
+      assert.equal(read('zh/404/index.html'), html);
+    }
+  });
+
+  test(lang + ' status note sits directly above the main action', () => {
+    variants.forEach(variant => {
+      const has = name => n => attribute(n, 'class')?.split(' ').includes(name);
+      const status = [...descendants(variant)].filter(has('status-copy'));
+      assert.equal(status.length, 1, 'variant ' + attribute(variant, 'data-variant'));
+      const siblings = status[0].parentNode.childNodes.filter(n => n.tagName);
+      assert.ok(has('home-link')(siblings[siblings.indexOf(status[0]) + 1]), 'variant ' + attribute(variant, 'data-variant'));
+    });
+  });
+
+  test(lang + ' sources and emphasis after the scholarly revision', () => {
+    const text = node => content(node).replace(/\s+/g, ' ');
+    const tomb = text(variants[4]);
+    assert.match(tomb, lang === 'zh' ? /《马太福音》28:6–7/ : /Matthew 28:6–7/);
+    assert.doesNotMatch(tomb, /路加福音|Luke 24|香料|spices/);
+    assert.ok(html.includes('MATTHEW 28 · THE EMPTY TOMB'));
+    const enoch = [...descendants(variants[8])].find(n => attribute(n, 'class')?.split(' ').includes('quote-emphasis'));
+    assert.equal(content(enoch), lang === 'zh' ? '人也找不着他' : 'he was not found');
+    const pascal = [...descendants(variants[13])].find(n => attribute(n, 'lang') === 'fr');
+    assert.match(content(pascal), /ne savoir pas demeurer en repos dans une chambre/);
+    const babel = [...descendants(variants[14])].filter(n => n.tagName === 'text');
+    assert.ok(babel.length > 0);
+    for (const row of babel) {
+      const symbols = [...new Set(content(row))].sort().join('');
+      assert.equal(symbols, [' ', ',', '.', ...'abcdefghilmnopqrstuvxz'].sort().join(''));
+    }
   });
 
   test(lang + ' preview selection and uniform random intervals on missing paths', () => {
@@ -54,8 +86,9 @@ for (const lang of ['zh', 'en']) {
       });
       return articles.filter(a => !a.hidden).map(a => a.dataset.variant);
     }
+    const previews = lang === 'zh' ? [path, '/404', '/zh/404', '/zh/404/', '/zh/404.html'] : [path, '/en/404', '/en/404.html'];
     for (const id of ids) {
-      assert.deepEqual(select(path, '?variant=' + id, 0), [id]);
+      for (const preview of previews) assert.deepEqual(select(preview, '?variant=' + id, 0), [id]);
       assert.deepEqual(select('/' + lang + '/missing', '?variant=5', (Number(id) - .5) / ids.length), [id]);
     }
     for (const invalid of ['', '0', '16', '-1', '1.5', 'text'])
