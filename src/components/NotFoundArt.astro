@@ -15,12 +15,14 @@ const viewBoxes: Record<Illustration, string> = {
 };
 
 // A fixed typesetter’s texture keeps the printed composition identical on every visit.
+// Each row uses Borges’s 25 orthographic symbols exactly once: 22 letters, the space,
+// the comma and the period. Borges does not name the 22 letters; j, k, w and y are omitted here.
 const letterRows = [
-  'qrnzlpdwofxasvmeukhgitbjc', 'jtqwmpaznxvfrbyksdgiheluc',
-  'bpgwkqiazfjrdvtxlosmuhecn', 'xzvfpqhrdyocamwlnutgikbes',
-  'nqysdzjctafxvghupmrbwloei', 'kmupvxbrayqzwtjnghedcsfio',
-  'vlqhdmbacyskpuwzeotinxrfg', 'wtjgrkvyimzndfauxhpoqbces',
-  'pdwfjrynvocaeqhutizlxbgms', 'hqbxmtjneavzcgiukrlsywdpf',
+  'qrnzlpd ofxasvmeu,hgitb.c', ' tq,mpaznxvfrb.osdgiheluc',
+  'bpg ,qiazf.rdvtxlosmuhecn', 'xzvfpqhrd ocam,lnutgi.bes',
+  'nq sdz,ctafxvghupmrb.loei', ' mupvxbra,qz.tlnghedcsfio',
+  'vlqhdmbac s,pu.zeotinxrfg', ' t,gr.vlimzndfauxhpoqbces',
+  'pd f,r.nvocaeqhutizlxbgms', 'hqbxmt neavzcgiu,rls.odpf',
 ];
 ---
 <svg class:list={['illustration', motif]} viewBox={viewBoxes[motif]}
@@ -95,6 +97,6 @@ const letterRows = [
   .tomb-four, .inscription, .letter-field { fill: currentColor; stroke: none; }
   .tomb-four { font: 146px Georgia, serif; }
   .inscription { font: 20px Georgia, serif; text-anchor: middle; letter-spacing: .8px; }
-  .letter-field { font: 14px/1 monospace; letter-spacing: 3px; opacity: .25; }
+  .letter-field { font: 14px/1 monospace; letter-spacing: 3px; opacity: .25; white-space: pre; }
   .letters { height: 100%; }
 </style>

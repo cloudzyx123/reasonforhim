@@ -4,7 +4,7 @@ import GardenSprig from './GardenSprig.astro';
 import Layout from '../layouts/Layout.astro';
 import NotFoundArt from './NotFoundArt.astro';
 import NotFoundHeading from './NotFoundHeading.astro';
-import { variants } from '../lib/not-found';
+import { quoteParts, titlePhrases, variants } from '../lib/not-found';
 
 interface Props { lang: 'zh' | 'en' }
 const { lang } = Astro.props;
@@ -18,10 +18,12 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   <section class="container missing-page" id="missing-page" aria-label={title}>
     {variants.map(({ id, kicker, layout, art, destination, original, originalLang, ...translations }) => {
       const copy = translations[lang];
+      const [quoteBefore, quoteEmphasis, quoteAfter] = quoteParts(copy.quote ?? '', copy.quoteEmphasis);
+      const heading = isZh ? titlePhrases(copy.title).map(phrase => <span class="phrase">{phrase}</span>) : copy.title;
       return <article class:list={['variant', { illustrated: art, absence: art === 'circle', inferno: layout === 'dante', garden: layout === 'garden' }]} data-variant={id} hidden={id !== 5}>
         <p class="kicker">{kicker}</p>
         {layout === 'dante' && <div class="woodcut"><DarkWood /></div>}
-        {art ? <NotFoundHeading motif={art} title={copy.title} /> : (
+        {art ? <NotFoundHeading motif={art} title={copy.title} {lang} /> : (
           <div class:list={['variant-heading', { 'socratic-heading': layout === 'aporia' }]}>
             {layout !== 'flock' && layout !== 'dante' && <div><p class:list={['error-number', { 'odyssey-number': layout === 'boat' }]}>404</p></div>}
             {layout === 'garden' && <>
@@ -35,21 +37,21 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
               <circle cx="258" cy="68" r="2.8" />
             </svg>}
             {(layout === 'flock' || layout === 'dante') && <p class="plate-caption" lang="en">404 · PAGE NOT FOUND</p>}
-            <h1>{copy.title}</h1>
+            <h1>{heading}</h1>
           </div>
         )}
-        <p class="status-copy">{description}</p>
         {art === 'circle' && <div class="empty-circle"><NotFoundArt motif="circle" /></div>}
         {layout === 'boat' && (isZh ? <blockquote class="homer-quote">对人而言，没有什么比故乡与双亲更亲切。<cite>——荷马《奥德赛》第九卷，本站意译 · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">阅读原文译本 ↗</a></cite></blockquote> : <blockquote class="homer-quote">There is nothing dearer to a person than home and parents.<cite>—After Homer, <em>Odyssey</em>, Book IX · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">Read the translation ↗</a></cite></blockquote>)}
         {copy.quote && <blockquote>
           {original && <p class="original" lang={originalLang}>{original}</p>}
-          {copy.quote}
+          {quoteBefore}{quoteEmphasis && <em class="quote-emphasis">{quoteEmphasis}</em>}{quoteAfter}
           <cite>{isZh ? '——' : '—'}{copy.citation} · <a href={copy.source}>{isZh ? '查看出处 ↗' : 'Read the source ↗'}</a></cite>
         </blockquote>}
-        {copy.paragraphs.map(paragraph => <p class="body-copy">{paragraph}</p>)}
         {layout === 'dante' && (isZh ? <div class="dante-verse"><p lang="it">Nel mezzo del cammin di nostra vita<br />mi ritrovai per una selva oscura,<br />ché la diritta via era smarrita.</p><cite>——但丁《神曲·地狱篇》第一歌，第 1–3 行 · <a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I">阅读原文 ↗</a></cite></div> : <div class="dante-verse"><p lang="it">Nel mezzo del cammin di nostra vita<br />mi ritrovai per una selva oscura,<br />ché la diritta via era smarrita.</p><cite>—Dante, <em>Inferno</em>, Canto I, lines 1–3 · <a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I">Read the original ↗</a></cite></div>)}
+        {copy.paragraphs.map(paragraph => <p class="body-copy">{paragraph}</p>)}
+        <p class="status-copy">{description}</p>
         <a class="home-link" href={destination === 'archive' ? archive : home}>{copy.action} <span aria-hidden="true">→</span></a>
-        {layout === 'aporia' && (isZh ? <aside class="aporia-note" aria-label="认识 Aporia"><h2>Aporia <span>从困惑开始</span></h2><p>希腊语，常译为“困惑”或“无路可走”。在哲学对话中，它指追问暂时陷入困境、尚未找到答案的状态。</p><p>承认还不知道，也可以是继续思考的起点。</p><a href="https://plato.stanford.edu/archives/fall2017/entries/socrates/supplement.html">了解苏格拉底式追问 ↗</a></aside> : <aside class="aporia-note" aria-label="About aporia"><h2>Aporia <span>A place to begin</span></h2><p>From Greek, often translated as “puzzlement” or “an impasse.” In philosophical dialogue, it names a moment when inquiry has not yet found an answer.</p><p>Admitting we do not know can be the beginning of further thought.</p><a href="https://plato.stanford.edu/archives/fall2017/entries/socrates/supplement.html">Explore Socratic inquiry ↗</a></aside>)}
+        {layout === 'aporia' && (isZh ? <aside class="aporia-note" aria-label="认识 Aporia"><h2>Aporia <span>从困惑开始</span></h2><p>希腊语 <span lang="grc">ἀπορία</span>，源自形容词 <span lang="grc">ἄπορος</span>：否定前缀 <span lang="grc">ἀ-</span> 加上 <span lang="grc">πόρος</span>（通道、出路），字面意思是「无路可走」，常译为「困惑」。在哲学对话中，它指追问暂时陷入困境、尚未找到答案的状态。</p><p>承认还不知道，也可以是继续思考的起点。</p><a href="https://plato.stanford.edu/entries/socrates/#SocStr">了解苏格拉底式追问（SEP）↗</a></aside> : <aside class="aporia-note" aria-label="About aporia"><h2>Aporia <span>A place to begin</span></h2><p>From Greek <span lang="grc">ἀπορία</span>, built on the adjective <span lang="grc">ἄπορος</span>: the negative prefix <span lang="grc">ἀ-</span> plus <span lang="grc">πόρος</span>, “a passage” or “a way through.” Literally, it means having no way through; it is often translated “puzzlement” or “impasse.” In philosophical dialogue, it names a moment when inquiry has not yet found an answer.</p><p>Admitting we do not know can be the beginning of further thought.</p><a href="https://plato.stanford.edu/entries/socrates/#SocStr">Explore Socratic inquiry (SEP) ↗</a></aside>)}
         {copy.closing && <p class="closing">{copy.closing}</p>}
         {layout === 'boat' && <svg class="odyssey" viewBox="0 0 720 240" role="img" aria-label={isZh ? '古希腊陶瓶风格的小船在波浪间航行，远处是伊萨卡岛' : 'A Greek vase-style boat sailing through waves, with Ithaca on the distant horizon'}><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(357 18) scale(.5)" stroke-width="2" opacity=".75">
           <path d="M508 127q13-1 24-8l13-4 18-12 9 2 17-11 8 2 12 9 8-3 14 9 12 3 15 7 28 3m-171 5 36-1m81 1 36-1"/>
@@ -64,7 +66,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
     <script is:inline>
       {
         const articles = document.querySelectorAll('#missing-page [data-variant]');
-        const previewPath = /^\/(?:en\/)?404(?:\.html)?\/?$/.test(location.pathname);
+        const previewPath = /^\/(?:(?:zh|en)\/)?404(?:\.html)?\/?$/.test(location.pathname);
         const requested = previewPath ? new URLSearchParams(location.search).get('variant') : null;
         const selected = Array.from(articles).find(article => article.dataset.variant === requested)
           ?? articles[Math.floor(Math.random() * articles.length)];
@@ -78,7 +80,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .kicker { color: var(--accent); letter-spacing: .16em; font-size: 12px; font-weight: 600; margin-bottom: 32px; }
   .error-number { font: italic clamp(72px, 12vw, 132px)/1 Georgia, serif; color: var(--forest); opacity: .16; margin-bottom: 14px; }
   .odyssey-number { font-size: clamp(100px, 14vw, 160px); opacity: .65; }
-  .dante-verse { margin-top: 26px; padding-block: 18px; border-block: 1px solid var(--line); max-width: 600px; }
+  .dante-verse { margin: 0 0 26px; padding-block: 18px; border-block: 1px solid var(--line); max-width: 600px; }
   .dante-verse p { font: italic 17px/1.85 Georgia, serif; color: var(--forest); margin-bottom: 10px; }
   h1 { max-width: 820px; color: var(--forest); font-size: clamp(29px, 4vw, 45px); line-height: 1.55; margin-bottom: 30px; }
   .body-copy { color: var(--muted); font-size: clamp(15px, 1.7vw, 18px); line-height: 1.95; margin-bottom: 12px; }
@@ -102,8 +104,17 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   @media (max-width: 760px) { .missing-page { min-height: 510px; } .kicker { margin-bottom: 23px; } .secondary-links { margin-top: 45px; } }
 
   .missing-page:lang(en) { font-family: var(--sans); }
+  /* Latin text must not fall back to a CJK font's full-width quotes and apostrophes when Georgia is absent (Android, Linux). */
+  .missing-page:lang(en) { --serif: Georgia, 'Noto Serif', 'Times New Roman', Times, serif; }
   .body-copy:lang(en) { max-width: 68ch; }
-  .status-copy { font: 14px/1.65 var(--sans); color: var(--muted); margin: -12px 0 24px; }
+  .status-copy { font: 14px/1.65 var(--sans); color: var(--muted); margin: 26px 0 0; }
+  .status-copy + .home-link { margin-top: 12px; }
+  .phrase { display: inline-block; }
+  /* On the narrowest phones a ten-character Chinese clause must still fit on one line. */
+  @media (max-width: 360px) { h1 { font-size: 26px; } }
+  .quote-emphasis { font-style: normal; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .3em; }
+  .quote-emphasis:lang(zh) { text-decoration: none; -webkit-text-emphasis: filled dot var(--accent); text-emphasis: filled dot var(--accent); -webkit-text-emphasis-position: under; text-emphasis-position: under right; }
+  cite a { white-space: nowrap; }
   .original { font: italic 17px/1.6 Georgia, serif; margin-bottom: 5px; }
   .illustrated .kicker { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
   .illustrated .kicker::after { content: ''; height: 1px; background: var(--line); flex: 1; }
@@ -142,9 +153,10 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .sprig { position: absolute; width: 21%; max-width: 126px; }
   .sprig-left { inset: auto auto 12px 0; transform: scaleX(-1); }
   .sprig-right { inset: 0 0 auto auto; transform: rotate(164deg); }
-  .garden .status-copy { margin-top: 6px; }
   .woodcut { width: 100%; margin-bottom: 12px; }
   @media (max-width: 600px) {
     .garden .variant-heading { padding-inline: 16%; }
+    /* Keep each sprig inside its side gutter so it never meets the title. */
+    .sprig { width: 14%; }
   }
 </style>

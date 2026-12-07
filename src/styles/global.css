@@ -8,11 +8,12 @@
   --control-line:#728273;
   --paper:#ecebdf;
   --accent:#9c513c;
+  --page:#f6f2e9;
   --serif:Georgia,'Noto Serif SC','Source Han Serif SC','Songti SC',SimSun,serif;
   --sans:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
   font-family:var(--sans);
   color:var(--ink);
-  background:#f6f2e9;
+  background:var(--page);
   font-synthesis:none
 }
 
