@@ -1,0 +1,50 @@
+---
+import type { Illustration } from '../lib/not-found';
+interface Props { motif: Illustration }
+const { motif } = Astro.props;
+---
+<svg class:list={['illustration', motif]} viewBox={motif === 'tomb' ? '0 0 312 115' : '0 0 220 112'} aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+  {motif === 'tomb' && <>
+    <text x="3" y="98" class="four">4</text><text x="191" y="98" class="four">4</text>
+    <path d="M81 94Q73 81 76 60Q78 40 88 30L100 18Q113 10 128 12L145 16Q162 23 170 43L176 64Q178 83 165 94Z" />
+    <path d="M91 92Q85 77 89 54Q92 31 110 23Q126 16 144 28Q161 43 163 66L161 90" />
+    <path d="M101 92Q97 77 101 57Q105 33 121 32Q143 31 150 60Q155 79 148 92Z" fill="currentColor" opacity=".9" />
+    <g stroke-width=".8"><path d="m77 64 9-5m-6-8 10-6m-4-6 11-4m4-15 3 7m9-12 1 5m22-4-2 6m11-1-2 5m10 5-5 2m11 5-6 1M62 97q64-5 135 0m-91 4 35-1m20 2 30-1" /></g>
+    <path d="M152 90q-7-10-3-24t17-20q12-5 19 5t3 25q-3 13-15 19t-21-5Z" fill="var(--paper)" />
+    <path d="M158 91q-6-11-1-24t15-17q7-2 11 4m-20 32 12-5m-14-1 19-9m-16 2 17-9m-13 1 10-6" stroke-width=".85" />
+  </>}
+  {motif === 'footsteps' && <>
+    {[0, 1, 2, 3, 4, 5, 6].map(step => <g transform={`translate(${18 + step * 28} ${step % 2 ? 52 : 66}) rotate(-10) scale(1 ${step % 2 ? -1 : 1})`} opacity={1 - step * .14}>
+      <path d="M-9 3q-4-1-4-4t4-3l4 1-1 6Zm6-1 1-5q5-1 10-2t7 3q0 5-7 6Q2 6-3 2Z" fill="currentColor" stroke-width=".4"/>
+    </g>)}
+  </>}
+  {motif === 'altar' && <>
+    <path d="m42 27 112-4 23 8-113 5Zm0 0v7l22 9 113-5v-7M64 36v7m4 0v43l-10 4v6l111-4v-6l-11-3V39M68 86l90-3m-100 7 103-4M44 36l8 6v37l-9 5v7l15 5m-6-17 16 7M52 42l16 5"/>
+    <text x="110" y="58" class="inscription">ΑΓΝΩΣΤΩ</text><text x="110" y="76" class="inscription">ΘΕΩ</text>
+    <path d="m49 38 9 4m-3 7 7 3m-7 3 7 3m-7 4 7 3m-7 4 7 3m-8 4 8 4m110 16 15 1m-158 2h23" stroke-width=".7"/>
+  </>}
+  {motif === 'key' && <g transform="rotate(-18 110 55)">
+    <path d="M75 53q-5-15-16-12-7-10-16-5-8 5-5 14-10 6-6 15 4 9 15 6 6 9 15 3 6-4 11-12l87 1v13h9v-6h6v7h8V54H76Z" />
+    <path d="M62 54q-1-6-7-5-4-8-9-4-5 4-1 9-8 4-4 9 3 4 10-1 3 6 7 2 4-4 4-10Zm15 3h102m-100-7v15m4-15v15m74-7v5" />
+  </g>}
+  {motif === 'circle' && <circle cx="110" cy="55" r="35" stroke-width=".8" />}
+  {motif === 'door' && <>
+    <path d="M59 95V46a42 39 0 0 1 84 0v47m-77 0V46a35 32 0 0 1 70 0v48M66 48h70M77 93V48l37-15v65Zm0-45 37-15v65l-37-5m9-40 20-9v43l-20-3Z" />
+    <path d="M59 94h19m35 4 22-5h17m-87 6-29 4m100-7 31 4M68 32l-5-2m14-9-3-5m16 0-2-7m15 6 1-8m12 10 4-6m6 13 5-5m2 14 7-3" stroke-width=".9"/><circle cx="108" cy="69" r="1.5" fill="currentColor" />
+  </>}
+  {motif === 'chair' && <>
+    <path d="m73 16 4-1 9 49 40 6 15-9-42-5-8-43 4-1 8 41m-27-34 16-4m-15 11 16-4m-14 11 15-4m-14 11 15-4M83 63l43 8 16-9v5l-16 10-43-8Zm2 7-4 30 4 1 7-30m29 6 5 28 4 1-3-29m10-8 5 24 3-1-4-25m-36 8-2 17m-18-6 38 8m7-3 12-7" />
+    <path d="m94 61 30 5m-20-7 25 4m-58 40 20 1m29 4 24-1" stroke-width=".75" />
+  </>}
+  {motif === 'letters' && <g class="letter-field">
+    {['QXMAZ FPVKR CTB', 'LEJRD NAQIW VKL', 'HGTUZ BYMXF EPD', 'ZKRPC VWLQA NYT', 'DFQAJ CTOXB SHL'].map((row, i) => <text x={12 + (i % 2) * 6} y={19 + i * 19}>{row}</text>)}
+  </g>}
+</svg>
+<style>
+  .illustration { width: min(28vw, 220px); height: auto; color: var(--forest); flex: none; }
+  .tomb { width: clamp(200px, 37vw, 312px); }
+  .four { fill: currentColor; stroke: none; font: 114px Georgia, serif; }
+  .inscription { fill: currentColor; stroke: none; font: 14px Georgia, serif; letter-spacing: 1px; text-anchor: middle; }
+  .letter-field { fill: currentColor; stroke: none; opacity: .26; font: 14px monospace; letter-spacing: 4px; }
+  @media (max-width: 600px) { .illustration:not(.tomb) { width: 124px; } }
+</style>

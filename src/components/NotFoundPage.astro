@@ -1,0 +1,104 @@
+---
+import Layout from '../layouts/Layout.astro';
+import NotFoundArt from './NotFoundArt.astro';
+import { variants } from '../lib/not-found';
+
+interface Props { lang: 'zh' | 'en' }
+const { lang } = Astro.props;
+const isZh = lang === 'zh';
+const home = `/${lang}/`;
+const archive = `${home}archive/`;
+const title = isZh ? '页面未找到' : 'Page not found';
+const description = isZh ? '你访问的页面不存在，或网址已经变更。' : 'The page you requested could not be found. The address may have changed.';
+---
+<Layout {title} {description} {lang} path={isZh ? '/404.html' : '/en/404/'} noindex>
+  <section class="container missing-page" id="missing-page" aria-label={title}>
+    {variants.map(({ id, kicker, layout, art, destination, original, originalLang, ...translations }) => {
+      const copy = translations[lang];
+      return <article class:list={['variant', { illustrated: art }]} data-variant={id} hidden={id !== 5}>
+        <p class="kicker">{kicker}</p>
+        <div class:list={['variant-heading', { 'socratic-heading': layout === 'aporia' }]}>
+          <div class:list={{ vignette: art }}>
+            {art === 'tomb' ? <span class="sr-only">404</span> : <p class:list={['error-number', { 'odyssey-number': layout === 'boat' }]}>404</p>}
+            {art && <NotFoundArt motif={art} />}
+          </div>
+          <h1>{copy.title}</h1>
+        </div>
+        <p class="status-copy">{description}</p>
+        {layout === 'boat' && (isZh ? <blockquote class="homer-quote">对人而言，没有什么比故乡与双亲更亲切。<cite>——荷马《奥德赛》第九卷，本站意译 · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">阅读原文译本 ↗</a></cite></blockquote> : <blockquote class="homer-quote">There is nothing dearer to a person than home and parents.<cite>—After Homer, <em>Odyssey</em>, Book IX · <a href="https://classics.mit.edu/Homer/odyssey.9.ix.html">Read the translation ↗</a></cite></blockquote>)}
+        {copy.quote && <blockquote>
+          {original && <p class="original" lang={originalLang}>{original}</p>}
+          {copy.quote}
+          <cite>{isZh ? '——' : '—'}{copy.citation} · <a href={copy.source}>{isZh ? '查看出处 ↗' : 'Read the source ↗'}</a></cite>
+        </blockquote>}
+        {copy.paragraphs.map(paragraph => <p class="body-copy">{paragraph}</p>)}
+        {layout === 'dante' && (isZh ? <div class="dante-verse"><p lang="it">Nel mezzo del cammin di nostra vita<br />mi ritrovai per una selva oscura,<br />ché la diritta via era smarrita.</p><cite>——但丁《神曲·地狱篇》第一歌，第 1–3 行 · <a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I">阅读原文 ↗</a></cite></div> : <div class="dante-verse"><p lang="it">Nel mezzo del cammin di nostra vita<br />mi ritrovai per una selva oscura,<br />ché la diritta via era smarrita.</p><cite>—Dante, <em>Inferno</em>, Canto I, lines 1–3 · <a href="https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I">Read the original ↗</a></cite></div>)}
+        <a class="home-link" href={destination === 'archive' ? archive : home}>{copy.action} <span aria-hidden="true">→</span></a>
+        {layout === 'aporia' && (isZh ? <aside class="aporia-note" aria-label="认识 Aporia"><h2>Aporia <span>从困惑开始</span></h2><p>希腊语，常译为“困惑”或“无路可走”。在哲学对话中，它指追问暂时陷入困境、尚未找到答案的状态。</p><p>承认还不知道，也可以是继续思考的起点。</p><a href="https://plato.stanford.edu/archives/fall2017/entries/socrates/supplement.html">了解苏格拉底式追问 ↗</a></aside> : <aside class="aporia-note" aria-label="About aporia"><h2>Aporia <span>A place to begin</span></h2><p>From Greek, often translated as “puzzlement” or “an impasse.” In philosophical dialogue, it names a moment when inquiry has not yet found an answer.</p><p>Admitting we do not know can be the beginning of further thought.</p><a href="https://plato.stanford.edu/archives/fall2017/entries/socrates/supplement.html">Explore Socratic inquiry ↗</a></aside>)}
+        {copy.closing && <p class="closing">{copy.closing}</p>}
+        {layout === 'boat' && <svg class="odyssey" viewBox="0 0 720 240" role="img" aria-label={isZh ? '古希腊陶瓶风格的小船在波浪间航行' : 'A small boat sailing through waves in the style of an ancient Greek vase'}><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M15 195q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0M15 212q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke-width="3"/><path d="M173 148h377l-27 43H219q-34-15-46-43Z" stroke-width="5"/><path d="M219 161h304M245 176h244M307 149V42" stroke-width="4"/><path d="M313 46q66 31 117 90H313ZM307 51q-47 31-63 85h63Z" stroke-width="4"/><path d="M215 148q-16-25-39-21M548 148q19-23 38-18M350 153l-9 22m35-22-9 22m35-22-9 22m35-22-9 22m35-22-9 22" stroke-width="2"/></g></svg>}
+      </article>;
+    })}
+    <nav class="secondary-links" aria-label={isZh ? '继续浏览' : 'Continue browsing'}>
+      <a href={archive}>{isZh ? '浏览文章馆藏' : 'Browse all essays'}</a>
+      <a href={isZh ? '/en/' : '/zh/'} lang={isZh ? 'en' : 'zh'}>{isZh ? 'English home' : '中文首页'}</a>
+    </nav>
+    <script is:inline>
+      {
+        const articles = document.querySelectorAll('#missing-page [data-variant]');
+        const previewPath = /^\/(?:en\/)?404(?:\.html)?\/?$/.test(location.pathname);
+        const requested = previewPath ? new URLSearchParams(location.search).get('variant') : null;
+        const selected = Array.from(articles).find(article => article.dataset.variant === requested)
+          ?? articles[Math.floor(Math.random() * articles.length)];
+        for (const article of articles) article.hidden = article !== selected;
+      }
+    </script>
+  </section>
+</Layout>
+<style>
+  .missing-page { max-width: 990px; min-height: 600px; padding-block: clamp(55px, 8vw, 105px); }
+  .kicker { color: var(--accent); letter-spacing: .16em; font-size: 12px; font-weight: 600; margin-bottom: 32px; }
+  .error-number { font: italic clamp(72px, 12vw, 132px)/1 Georgia, serif; color: var(--forest); opacity: .16; margin-bottom: 14px; }
+  .odyssey-number { font-size: clamp(100px, 14vw, 160px); opacity: .65; }
+  .dante-verse { margin-top: 26px; padding-block: 18px; border-block: 1px solid var(--line); max-width: 600px; }
+  .dante-verse p { font: italic 17px/1.85 Georgia, serif; color: var(--forest); margin-bottom: 10px; }
+  h1 { max-width: 820px; color: var(--forest); font-size: clamp(29px, 4vw, 45px); line-height: 1.55; margin-bottom: 30px; }
+  .body-copy { color: var(--muted); font-size: clamp(15px, 1.7vw, 18px); line-height: 1.95; margin-bottom: 12px; }
+  .home-link { display: inline-flex; align-items: center; gap: 20px; background: var(--forest); color: #f6f2e9; padding: 13px 20px; margin-top: 29px; min-height: 48px; font-size: 14px; }
+  .home-link:hover { background: var(--forest-deep); }
+  .closing { color: var(--accent); font: 18px/1.8 var(--serif); margin-top: 50px; }
+  blockquote { border-left: 2px solid var(--accent); margin: 0 0 26px; padding: 10px 0 10px 25px; font: 19px/1.9 var(--serif); color: var(--forest); }
+  cite { display: block; font: normal 12px/1.8 var(--sans); color: var(--muted); margin-top: 10px; }
+  .odyssey { display: block; width: min(100%, 680px); height: auto; margin-top: 35px; color: var(--accent); }
+  .socratic-heading { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 40px; align-items: center; margin-bottom: 32px; }
+  .socratic-heading .error-number { font: 400 clamp(120px, 17vw, 210px)/.95 Georgia, serif; letter-spacing: -.055em; color: var(--forest); opacity: 1; margin: 0; }
+  .socratic-heading h1 { font-size: clamp(28px, 3.2vw, 38px); margin: 0; text-wrap: balance; }
+  .aporia-note { margin-top: 42px; padding: 24px 28px; border-left: 2px solid var(--accent); background: var(--paper); max-width: 720px; }
+  .aporia-note h2 { font-size: 25px; margin-bottom: 12px; }
+  .aporia-note h2 span { font: 12px var(--sans); color: var(--accent); margin-left: 16px; }
+  .aporia-note p { font-size: 14px; line-height: 1.9; color: var(--muted); margin-bottom: 8px; }
+  .aporia-note > a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; }
+  .homer-quote { margin-bottom: 30px; }
+  @media (max-width: 760px) { .socratic-heading { grid-template-columns: minmax(0, 1fr); gap: 24px; } .socratic-heading .error-number { font-size: clamp(120px, 32vw, 170px); } .aporia-note { padding: 20px; } }
+  .secondary-links { display: flex; flex-wrap: wrap; gap: 12px 26px; border-top: 1px solid var(--line); margin-top: 65px; padding-top: 20px; font-size: 13px; }
+  @media (max-width: 760px) { .missing-page { min-height: 510px; } .kicker { margin-bottom: 23px; } .secondary-links { margin-top: 45px; } }
+
+  .missing-page:lang(en) { font-family: var(--sans); }
+  .body-copy:lang(en) { max-width: 68ch; }
+  .status-copy { font: 14px/1.65 var(--sans); color: var(--muted); margin: -12px 0 24px; }
+  .original { font: italic 17px/1.6 Georgia, serif; margin-bottom: 5px; }
+  .illustrated .kicker { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+  .illustrated .kicker::after { content: ''; height: 1px; background: var(--line); flex: 1; }
+  .vignette { display: flex; align-items: center; gap: clamp(16px, 5vw, 64px); min-height: 90px; margin-bottom: 16px; }
+  .vignette .error-number { font: 400 clamp(70px, 9vw, 110px)/1 Georgia, serif; opacity: .85; margin: 0; letter-spacing: -.055em; }
+  .illustrated h1 { line-height: 1.25; margin-bottom: 22px; text-wrap: balance; }
+  .illustrated blockquote { max-width: 70ch; padding-block: 2px; font-size: clamp(17px, 2vw, 21px); line-height: 1.65; }
+  .illustrated .body-copy { max-width: 68ch; }
+  .illustrated .home-link { margin-top: 15px; }
+  .variant a:focus-visible, .secondary-links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  @media (max-width: 600px) {
+    .missing-page { padding-block: 36px; }
+    .illustrated .kicker { font-size: 11px; letter-spacing: .11em; }
+    .illustrated blockquote { padding-left: 15px; }
+  }
+</style>
