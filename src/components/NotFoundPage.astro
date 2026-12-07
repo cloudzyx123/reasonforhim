@@ -81,7 +81,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .error-number { font: italic clamp(72px, 12vw, 132px)/1 Georgia, serif; color: var(--forest); opacity: .16; margin-bottom: 14px; }
   .odyssey-number { font-size: clamp(100px, 14vw, 160px); opacity: .65; }
   .dante-verse { margin: 0 0 26px; padding-block: 18px; border-block: 1px solid var(--line); max-width: 600px; }
-  .dante-verse p { font: italic 17px/1.85 Georgia, serif; color: var(--forest); margin-bottom: 10px; }
+  .dante-verse p { font: italic 17px/1.85 var(--serif); color: var(--forest); margin-bottom: 10px; }
   h1 { max-width: 820px; color: var(--forest); font-size: clamp(29px, 4vw, 45px); line-height: 1.55; margin-bottom: 30px; }
   .body-copy { color: var(--muted); font-size: clamp(15px, 1.7vw, 18px); line-height: 1.95; margin-bottom: 12px; }
   .home-link { display: inline-flex; align-items: center; gap: 20px; background: var(--forest); color: #f6f2e9; padding: 13px 20px; margin-top: 29px; min-height: 48px; font-size: 14px; }
@@ -104,8 +104,6 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   @media (max-width: 760px) { .missing-page { min-height: 510px; } .kicker { margin-bottom: 23px; } .secondary-links { margin-top: 45px; } }
 
   .missing-page:lang(en) { font-family: var(--sans); }
-  /* Latin text must not fall back to a CJK font's full-width quotes and apostrophes when Georgia is absent (Android, Linux). */
-  .missing-page:lang(en) { --serif: Georgia, 'Noto Serif', 'Times New Roman', Times, serif; }
   .body-copy:lang(en) { max-width: 68ch; }
   .status-copy { font: 14px/1.65 var(--sans); color: var(--muted); margin: 26px 0 0; }
   .status-copy + .home-link { margin-top: 12px; }
@@ -115,7 +113,7 @@ const description = isZh ? '你访问的页面不存在，或网址已经变更�
   .quote-emphasis { font-style: normal; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: .3em; }
   .quote-emphasis:lang(zh) { text-decoration: none; -webkit-text-emphasis: filled dot var(--accent); text-emphasis: filled dot var(--accent); -webkit-text-emphasis-position: under; text-emphasis-position: under right; }
   cite a { white-space: nowrap; }
-  .original { font: italic 17px/1.6 Georgia, serif; margin-bottom: 5px; }
+  .original { font: italic 17px/1.6 var(--serif); margin-bottom: 5px; }
   .illustrated .kicker { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
   .illustrated .kicker::after { content: ''; height: 1px; background: var(--line); flex: 1; }
   .illustrated blockquote { max-width: 70ch; padding-block: 2px; font-size: clamp(17px, 2vw, 21px); line-height: 1.65; }
