@@ -61,7 +61,7 @@ const visitData = JSON.stringify({ path: exhibition.path[lang], from: fromExhibi
     <nav class="secondary-links" aria-label={isZh ? '继续浏览' : 'Continue browsing'}>
       <a href={archive}>{isZh ? '浏览文章馆藏' : 'Browse all essays'}</a>
       <a href={isZh ? '/en/' : '/zh/'} lang={isZh ? 'en' : 'zh'}>{isZh ? 'English home' : '中文首页'}</a>
-      <a class="exhibition-link" href={`${exhibition.path[lang]}#${anchor(5)}`} data-exhibition-link>{isZh ? '这是十五页之一 · 失落与寻见' : 'One of fifteen · Lost and Found'}</a>
+      <a class="exhibition-link" href={`${exhibition.path[lang]}#${anchor(5)}`} data-exhibition-link>{isZh ? '参观 404 展览' : 'Visit the 404 exhibition'}</a>
     </nav>
     <script type="application/json" id="exhibition-visit" set:html={visitData}></script>
     <script is:inline>
@@ -152,8 +152,6 @@ const visitData = JSON.stringify({ path: exhibition.path[lang], from: fromExhibi
   .homer-quote { margin-bottom: 30px; }
   @media (max-width: 760px) { .socratic-heading { grid-template-columns: minmax(0, 1fr); gap: 24px; } .socratic-heading .error-number { font-size: clamp(120px, 32vw, 170px); } .aporia-note { padding: 20px; } }
   .secondary-links { display: flex; flex-wrap: wrap; gap: 12px 26px; border-top: 1px solid var(--line); margin-top: 65px; padding-top: 20px; font-size: 13px; }
-  .exhibition-link { margin-left: auto; color: var(--muted); }
-  @media (max-width: 600px) { .exhibition-link { margin-left: 0; flex-basis: 100%; } }
   @media (max-width: 760px) { .missing-page { min-height: 510px; } .kicker { margin-bottom: 23px; } .secondary-links { margin-top: 45px; } }
 
   .missing-page:lang(en) { font-family: var(--sans); }
