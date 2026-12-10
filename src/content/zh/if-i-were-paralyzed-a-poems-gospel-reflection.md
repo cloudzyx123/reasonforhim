@@ -67,7 +67,7 @@ draft: false
 在痛快和哭泣中
 回头望见了各各他
 
-![](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/4zx4a4389.webp)
+![阴云下山丘上三个十字架的剪影](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/4zx4a4389.webp)
 
 ---
 

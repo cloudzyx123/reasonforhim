@@ -18,7 +18,7 @@ draft: false
 假如耶稣基督未曾来过这个星球，现代世界将截然不同。
 
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/we08ud3l.webp)
+![夕阳下，一群人站在山顶的十字架旁，形成剪影](../../assets/images/six-modern-concepts-created-by-christianity/we08ud3l.webp)
 
 
 
@@ -44,7 +44,7 @@ draft: false
 
 
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/5wz9aloe.webp)
+![耶稣与法利赛人、撒都该人对话的画面，配文“Matthew 16:1-4: The Pharisees and Sadducees Seek a Sign”](../../assets/images/six-modern-concepts-created-by-christianity/5wz9aloe.webp)
 
 
 **二：个人有自由**
@@ -53,7 +53,7 @@ draft: false
 古埃及的法老自称是神，古中国的皇帝自称天子，这些“高贵”的特权者，掌控着普通人的行动和生死。
 即便是古希腊城邦，也缺少个人的自由。比如斯巴达士兵不能自由地看望新娘，音乐家不能自由地改造乐器。
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/kovlu247.webp)
+![雅典卫城脚下的古希腊露天剧场遗址，远处是雅典城区](../../assets/images/six-modern-concepts-created-by-christianity/kovlu247.webp)
 
 唯有基督教，从诞生之初就蕴含了个人自由的基因。
 圣经记载，神仿照自己的形象造人。所以每个人都是高贵的、自由的。人要自我完善，就必须亲近神、模仿神。所以人应该自由地发现、选择和创造。
@@ -70,7 +70,7 @@ draft: false
 
 
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/ewl5almd.webp)
+![耶稣升天的画作：耶稣在云中上升，门徒仰望](../../assets/images/six-modern-concepts-created-by-christianity/ewl5almd.webp)
 
 **正是基于“原罪与恩典”的思想，奥古斯丁、托马斯、洛克、孟德斯鸠、斯密等思想家，才提出了限制权力的政治理论。这一思想构成了西方“有限政治”的基石，成为了现代“分权制衡”的源泉。**
 美国宪法之父麦迪逊的名言：如果人人都是天使，就不需要政府；如果组成政府的人都是天使，也不需要对政府施加法律、制度的限制。已经是现代政治文明的核心。
@@ -78,7 +78,7 @@ draft: false
 
 
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/4zx4a37g.webp)
+![油画：身披红袍的耶稣举手向上指，一群犹太人围着看他手中的钱币](../../assets/images/six-modern-concepts-created-by-christianity/4zx4a37g.webp)
 
 
 **四：社会有道德**
@@ -93,7 +93,7 @@ draft: false
 
 
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/z40dug70.webp)
+![米兰圣玛利亚感恩教堂中达·芬奇的壁画《最后的晚餐》，前面有参观者驻足观看](../../assets/images/six-modern-concepts-created-by-christianity/z40dug70.webp)
 
 
 **五：世俗有价值**
@@ -120,14 +120,14 @@ draft: false
 但是在古代社会，人们普遍相信，历史是循环的、混沌的。比如希腊哲学认为，世界是循环的；佛教认为，生死即转世轮回。所以面对现实世界的好与坏，其他文明常常无动于衷。
 
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/2ngkck7y.webp)
+![卡拉瓦乔《多疑的多马》：多马把手指探入复活的耶稣肋旁的伤口](../../assets/images/six-modern-concepts-created-by-christianity/2ngkck7y.webp)
 
 
 然而基督教的兴起，带来了革命性的史观，正如《基督教与西方文化》一书所说：
 基督教相信，历史偶有相似，但总是持续向前的；世界有一个终极的结局，且与人类的命运紧密相关；基督重临之日，一切罪恶都将被清算，一切善行都将得奖赏。
 所以基督教鼓励人们用科学理解世界，用技术推进历史。比如中世纪的科学研究、大学教育，都是从神学院开始的。基督教认为历史、文明有方向，改造此岸世界的勇气才得以诞生。
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/7g5lhn92.webp)
+![提摩太·凯勒《为何是他：怀疑主义时代的信仰》中文版封面](../../assets/images/six-modern-concepts-created-by-christianity/7g5lhn92.webp)
 
-![](../../assets/images/six-modern-concepts-created-by-christianity/07ywcn4p.webp)
+![C.S. 路易斯《返璞归真》（Mere Christianity）中文版封面](../../assets/images/six-modern-concepts-created-by-christianity/07ywcn4p.webp)
 

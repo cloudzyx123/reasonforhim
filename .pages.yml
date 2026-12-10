@@ -99,6 +99,19 @@ components:
         type: string
         label: 原作网址
         description: 填写原作的完整 http 或 https 链接。
+  article_series:
+    type: object
+    label: 所属系列（可留空）
+    description: 同一系列填写完全相同的系列名，并用序号排顺序；标题写成「系列名｜标题」。系列满两篇时，文末自动列出同系列文章。
+    fields:
+      - name: name
+        type: string
+        label: 系列名
+        description: 例如：答网友问、《子里的选民》、卢梭
+      - name: order
+        type: number
+        label: 序号
+        description: 本篇在系列中的顺序，从 1 开始。
   translation_id:
     type: string
     label: 译文配对编号（通常留空）
@@ -171,6 +184,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: contentFormat
@@ -211,6 +226,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: contentFormat
@@ -255,6 +272,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: contentFormat
@@ -299,6 +318,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: contentFormat
@@ -343,6 +364,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: body
@@ -386,6 +409,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: body
@@ -430,6 +455,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: body
@@ -472,6 +499,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: body
@@ -514,6 +543,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: body
@@ -566,6 +597,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: contentFormat
@@ -606,6 +639,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: body
@@ -648,6 +683,8 @@ content:
         component: article_draft
       - name: attribution
         component: article_attribution
+      - name: series
+        component: article_series
       - name: translationId
         component: translation_id
       - name: body

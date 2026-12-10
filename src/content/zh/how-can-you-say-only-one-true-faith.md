@@ -14,7 +14,7 @@ draft: false
 
 ## 你怎么能说唯有一个真信仰？
 
-![](../../assets/images/how-can-you-say-only-one-true-faith/m8mduzdo.webp)
+![《Confronting Christianity: 12 Hard Questions for the World's Largest Religion》宣传图，下方是红色封面的书](../../assets/images/how-can-you-say-only-one-true-faith/m8mduzdo.webp)
 
 2015年，我遇到了一位来自世界一流大学的伊朗科学教授。我问他是如何成为基督徒的。[^1] 他回答说："通过J.S.巴赫的事工！”我的这位新朋友在一个穆斯林家庭长大。但当1980年伊斯兰革命席卷伊朗时，他放弃了家族信仰。 我的朋友除了进行科学研究外，还是一位半专业的长笛演奏家。新政府禁止古典音乐，所以音乐爱好者为了欣赏非法的奏鸣曲，就纷纷涌入私人住所。在一场秘密音乐会要开始之前，我的朋友和他的音乐导师排练了一首巴赫长笛奏鸣曲，但仅进行了几个小节后就被打断了。“我在你的演奏中听不到基督的十字架”，他的导师抱怨道。我的朋友很困惑：他不明白导师的意思，因为他对基督教知之甚少。但这个挑战在他心里久久挥之不去。渐渐地，他开始理解巴赫作品深刻的基督教内涵；几年后，当他第一次走进教堂时，他再次体会到了这一事实。
 
@@ -130,7 +130,7 @@ draft: false
 
 
 摘自：
-![](../../assets/images/how-can-you-say-only-one-true-faith/nlg3azgo.webp)
+![Rebecca McLaughlin《Confronting Christianity》封面，红底上排列着十二个编号圆点](../../assets/images/how-can-you-say-only-one-true-faith/nlg3azgo.webp)
 
 《Confronting Christianity》第三章
 

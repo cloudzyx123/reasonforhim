@@ -1,7 +1,7 @@
 ---
 urlName: chapter-1-your-kingdom-come
 section: scripture
-title: 《子里的选民》第一章：愿你的国降临
+title: '《子里的选民》第一章｜愿你的国降临'
 description: "《子里的选民》第一章，探讨神的主权如何在动荡时代中托住信徒，历史朝着\"你的国降临\"这一既定终局前行。"
 pubDate: '2025-03-10'
 updatedDate: 2026-11-23
@@ -10,11 +10,14 @@ tags:
   - 神的国
   - 神的主权
 draft: false
+series:
+  name: '《子里的选民》'
+  order: 1
 ---
 
-## 《子里的选民》第一章：愿你的国降临
+## 《子里的选民》第一章｜愿你的国降临
 
-![](../../assets/images/chapter-1-your-kingdom-come/dz8wa4y8n.webp)
+![云海之上的天空，中间写着“Thy Kingdom Come”（愿你的国降临）](../../assets/images/chapter-1-your-kingdom-come/dz8wa4y8n.webp)
 
 第一章
 
@@ -44,7 +47,7 @@ draft: false
 
 诗篇72:19
 
-![](../../assets/images/chapter-1-your-kingdom-come/4zx4a4lw2.webp)
+![Robert Shank《Elect in the Son: A Study of the Doctrine of Election》英文版封面](../../assets/images/chapter-1-your-kingdom-come/4zx4a4lw2.webp)
 
 版权所有：1989 Robert Shank
 
@@ -52,5 +55,5 @@ draft: false
 
 欢迎转发朋友圈。未经许可，请勿转载公号。
 
-![](../../assets/images/chapter-1-your-kingdom-come/3rneukv0g.webp)
+![从高空俯瞰地球的弧线，配文“Thy Kingdom Come, Thy Will Be Done on Earth as It Is in Heaven”（愿你的国降临，愿你的旨意行在地上，如同行在天上）](../../assets/images/chapter-1-your-kingdom-come/3rneukv0g.webp)
 

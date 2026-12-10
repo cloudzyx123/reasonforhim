@@ -1,6 +1,6 @@
 ---
 urlName: rousseau-life-and-legacy
-title: 卢梭（一）：遗弃五个孩子的哲学家，如何成为现代世界的“灵魂之父”？
+title: '卢梭（一）｜遗弃五个孩子的哲学家，如何成为现代世界的“灵魂之父”？'
 description: 彼得·克雷夫特从卢梭的生平、《忏悔录》与《爱弥儿》入手，探讨他的教育理想、感伤主义及其与法国大革命的关系。
 pubDate: 2026-11-25
 section: faith
@@ -15,6 +15,9 @@ coverAlt: 让-雅克·卢梭的肖像
 draft: false
 syndicate: true
 contentFormat: prose
+series:
+  name: '卢梭'
+  order: 1
 ---
 【按】
 

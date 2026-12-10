@@ -15,7 +15,7 @@ contentFormat: prose
 ---
 ## 谁能给背叛成性、吃人虐尸的人以和平？
 
-![](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/7g5lhv6l8.webp)
+![“境界”（Territory）标志](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/7g5lhv6l8.webp)
 
 [ijingjie](https://posts.careerengine.us/author/57cd9c8a41ae9e420adedc92/posts)
 
@@ -25,7 +25,7 @@ contentFormat: prose
 
 文  喻书琴
 
-![](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/2ngkcegle.webp)
+![脸上涂着白色彩绘、头戴羽饰的沙威人黑白照片](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/2ngkcegle.webp)
 
 沙威人崇拜叛徒，他们享受多次款待朋友直到对方丧失防范后突下杀手的背叛所带来的极度快感。杀掉死者后，他们会砍断头颅，挖出脑髓，烧烤肉身，享用“人肉盛宴”……他们认为犹大是大英雄，耶稣是大傻瓜。当失望的年轻宣教士夫妇准备离开时，发生了一件事情。
 
@@ -49,7 +49,7 @@ contentFormat: prose
 
 谁愿意来解救处在这样的生存动荡与死亡阴霾下的沙威人？
 
-![](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/z40dumlr8.webp)
+![高脚茅草屋顶建筑的黑白照片：第一所沙威人的基督教堂](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/z40dumlr8.webp)
 
 第一所沙威人的基督教堂
 
@@ -61,7 +61,7 @@ contentFormat: prose
 
 1962年，在上帝爱的呼召下，美国宣教士唐·理查森（Don Richardson）带着妻子卡罗尔，还有5个月的儿子，义无反顾地来到这样一个猎人头、食人肉、枕人脑的危险地方，并在沙威人一块废弃的老村庄上建起了他们的新家——一间用西米树叶搭盖起来的37平米的“茅草盒子”。夫妇俩与鳄鱼、蟑螂、苍蝇、蟋蟀、老鼠、蚊子以及成千上万喜欢钻入衣袖里的飞蚁为伴，与嗜杀成性的石器部落为邻。
 
-![](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/we08uzv67.webp)
+![唐·理查森与妻子卡罗尔坐在独木舟里，身后是丛林](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/we08uzv67.webp)
 
 理查森夫妇冒险进入沙威世界
 
@@ -87,7 +87,7 @@ contentFormat: prose
 
 亲睹这种古老的仪式，理查森才意识到沙威文化冰山中的另一角。原来它由两根柱石支撑，一根是该文化中的暴力与背叛因素，主要指“为屠杀而暂时喂肥”的理想；另一根则是该文化中的和平和信任因素，主要指“通过和平之子缔结合约”的理想。而这第二根柱石正好可以成为福音的切入点。
 
-![](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/5wz9azvyg.webp)
+![两名沙威男子交接一个婴儿的黑白照片：和平之子的仪式](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/5wz9azvyg.webp)
 
 沙威人的“和平之子”
 
@@ -107,7 +107,7 @@ contentFormat: prose
 
 那一刻，哈托眼中流露出真正的喜乐和平安。
 
-![](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/kovlux0v0.webp)
+![唐·理查森坐在沙威人中间讲话，屋内众人围坐聆听](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/kovlux0v0.webp)
 
 理查森向沙威人宣讲真正的和平之子
 
@@ -133,7 +133,7 @@ contentFormat: prose
 
 如经上所云，祂已经把死废去，藉着福音，将不能坏的生命彰显出来。
 
-![](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/ewl5awxr3.webp)
+![一群沙威信徒坐在一起抬头仰望的黑白照片](../../assets/images/who-can-give-peace-to-betrayers-cannibals-and-murderers/ewl5awxr3.webp)
 
 第一批沙威基督徒欢聚一堂高唱圣诗
 

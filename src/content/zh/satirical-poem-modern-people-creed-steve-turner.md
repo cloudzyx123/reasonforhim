@@ -17,7 +17,7 @@ translationId: satirical-poem-modern-people-creed-steve-turner
 ---
 ## 讽刺诗《（现代人的）信条》 - 史蒂夫·特纳
 
-![](../../assets/images/satirical-poem-modern-people-creed-steve-turner/z40dumldg.webp)
+![达尔文、马克思与弗洛伊德的黑白肖像并列](../../assets/images/satirical-poem-modern-people-creed-steve-turner/z40dumldg.webp)
 
 《信条》  
 by 史蒂夫·特纳  
@@ -120,7 +120,7 @@ by 史蒂夫·特纳
 
 
 
-![](../../assets/images/satirical-poem-modern-people-creed-steve-turner/we08uzv23.webp)
+![拉维·撒迦利亚《如果没有神》（Can Man Live Without God?）中文版封面](../../assets/images/satirical-poem-modern-people-creed-steve-turner/we08uzv23.webp)
 
 ---
 

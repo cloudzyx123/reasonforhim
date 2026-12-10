@@ -52,7 +52,7 @@ C.S.路易斯在《返璞归真》卷三第10章说：
 
 我们诚然也可以嘲笑《创世记》第一章记载关于上帝创造天地的故事，说它语言肤浅，“读上去好像童话故事一般”，或者“不够科学”。 但试想一下，如果上帝用“科学”的语言向人启示祂如何创造宇宙，那么《创世记》第一章就会布满诸如麦克斯韦方程组的量子力学公式、化学方程式、甚至我们现今科学都未探明的原理。这样，真成了一本没人能读懂的“天书”，于我们有何益处呢？
 
-![](../../assets/images/why-the-bible-descriptions-of-heaven-are-superficial/07ywcdegl.webp)
+![黑底白字：“And God said…”，下面是四条麦克斯韦方程，最后写“…and there was light.”](../../assets/images/why-the-bible-descriptions-of-heaven-are-superficial/07ywcdegl.webp)
 
 两千年前，有一位渴慕真理的犹太教师在夜里探访耶稣。于是，耶稣说了下面一段话：
 

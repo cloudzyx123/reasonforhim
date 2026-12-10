@@ -1,7 +1,7 @@
 ---
 urlName: zi-li-xuan-min-chapter-2
 section: scripture
-title: 《子里的选民》第二章：子里的选民
+title: '《子里的选民》第二章｜子里的选民'
 description: "《子里的选民》第二章，翻译罗伯特·香客对拣选与预定论的探讨，呈现神愿万人得救这一立场下的圣经论证。"
 pubDate: '2025-03-10'
 updatedDate: 2026-11-23
@@ -11,9 +11,12 @@ tags:
   - 预定论
   - 在基督里
 draft: false
+series:
+  name: '《子里的选民》'
+  order: 2
 ---
 
-## 《子里的选民》第二章：子里的选民
+## 《子里的选民》第二章｜子里的选民
 
 阅读本章节大约需要：90 分钟
 
@@ -314,7 +317,7 @@ Denney）在其关于救赎教义的经典著作中写道：
 
 （第二章完）
 
-![](../../assets/images/zi-li-xuan-min-chapter-2/4zx4a4lw2.webp)
+![Robert Shank《Elect in the Son: A Study of the Doctrine of Election》英文版封面](../../assets/images/zi-li-xuan-min-chapter-2/4zx4a4lw2.webp)
 
 版权所有：1989 Robert Shank
 
@@ -322,5 +325,5 @@ Denney）在其关于救赎教义的经典著作中写道：
 
 欢迎转发朋友圈。未经许可，请勿转载公号。
 
-![](../../assets/images/zi-li-xuan-min-chapter-2/9nedcm9w6.webp)
+![夜空中的银河，下方是松林的剪影](../../assets/images/zi-li-xuan-min-chapter-2/9nedcm9w6.webp)
 

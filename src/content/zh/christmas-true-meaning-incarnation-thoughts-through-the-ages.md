@@ -1,7 +1,7 @@
 ---
 urlName: christmas-true-meaning-incarnation-thoughts-through-the-ages
 section: scripture
-title: '[圣诞真义] - 关于道成肉身的历代撷思'
+title: '圣诞真义｜关于道成肉身的历代撷思'
 description: "借历代神学家与讲道者的默想文字，重新思考圣诞节的真义——道成肉身的降卑与荣耀。"
 pubDate: '2025-03-10'
 updatedDate: 2026-11-23
@@ -10,11 +10,14 @@ tags:
   - 道成肉身
   - 基督的降卑
 draft: false
+series:
+  name: '圣诞真义'
+  order: 1
 ---
 
-## [圣诞真义] - 关于道成肉身的历代撷思
+## 圣诞真义｜关于道成肉身的历代撷思
 
-![](../../assets/images/christmas-true-meaning-incarnation-thoughts-through-the-ages/87kpc4g5x.webp)
+![基督头戴荆棘冠冕的油画局部，配文“What is the incarnation of Christ and why is the incarnation important?”](../../assets/images/christmas-true-meaning-incarnation-thoughts-through-the-ages/87kpc4g5x.webp)
 
 编者按：
 

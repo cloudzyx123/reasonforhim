@@ -40,14 +40,20 @@ const chineseCharacters = (plain.match(/[\u3400-\u9fff]/g) ?? []).length;
 const englishWords = (plain.match(/[a-zA-Z]+(?:['’-][a-zA-Z]+)*/g) ?? []).length;
 const minutes = Math.max(1,Math.ceil(chineseCharacters/400 + englishWords/220));
 const others = await getCollection(lang, entry => !entry.data.draft && entry.id !== post.id);
+const series = post.data.series;
+const seriesEntries = series
+  ? [post, ...others.filter(entry => entry.data.series?.name === series.name)]
+    .sort((a, b) => a.data.series!.order - b.data.series!.order || a.data.pubDate.valueOf() - b.data.pubDate.valueOf())
+  : [];
+const seriesIndex = seriesEntries.findIndex(entry => entry.id === post.id);
+const previousChapter = seriesEntries.length > 1 && seriesIndex > 0 ? seriesEntries[seriesIndex - 1] : undefined;
+const nextChapter = seriesEntries.length > 1 ? seriesEntries[seriesIndex + 1] : undefined;
+const seriesIds = new Set(seriesEntries.map(entry => entry.id));
 const related = others.map(entry => ({
   entry,
   score: (getSection(entry) === section ? 3 : 0) + entry.data.tags.filter(tag => post.data.tags.includes(tag)).length,
-})).filter(item => item.score > 0).sort((a, b) => b.score - a.score || b.entry.data.pubDate.valueOf() - a.entry.data.pubDate.valueOf() || a.entry.id.localeCompare(b.entry.id)).slice(0, 3);
-const seriesIds = ['chapter-1-your-kingdom-come', 'zi-li-xuan-min-chapter-2', 'chapter-3-price-of-the-masses'];
-const seriesIndex = seriesIds.indexOf(post.id);
-const previousChapter = seriesIndex > 0 ? others.find(entry => entry.id === seriesIds[seriesIndex - 1]) : undefined;
-const nextChapter = seriesIndex >= 0 ? others.find(entry => entry.id === seriesIds[seriesIndex + 1]) : undefined;
+})).filter(item => item.score > 0 && !seriesIds.has(item.entry.id)).sort((a, b) => b.score - a.score || b.entry.data.pubDate.valueOf() - a.entry.data.pubDate.valueOf() || a.entry.id.localeCompare(b.entry.id)).slice(0, 3);
+
 ---
 <Layout title={post.data.title} description={post.data.description} lang={lang} path={`/${lang}/${post.id}/`} alternates={alternates} pubDate={post.data.pubDate} updatedDate={post.data.updatedDate} {shareImage} {shareImageAlt} {attribution}>
   <div class="container article-container">
@@ -73,9 +79,16 @@ const nextChapter = seriesIndex >= 0 ? others.find(entry => entry.id === seriesI
         <ShareModule lang={lang} title={post.data.title} description={post.data.description} url={articleUrl} />
         <div class="mobile-signup"><EmailSignup {lang} /></div>
         <div class="article-end"><a href={getSubscriptionPath(lang)}>{zh ? '订阅后续文章 →' : 'Subscribe to new essays →'}</a><a href={`/${lang}/archive/#articles`}>← {zh ? '返回全部文章' : 'Back to all essays'}</a></div>
-        {(previousChapter || nextChapter) && <nav class="chapter-navigation" aria-label={zh ? '章节导航' : 'Chapter navigation'}>
-          {previousChapter && <a href={`/${lang}/${previousChapter.id}/`}><small>{zh ? '← 上一章' : '← Previous chapter'}</small><span>{previousChapter.data.title}</span></a>}
-          {nextChapter && <a href={`/${lang}/${nextChapter.id}/`}><small>{zh ? '下一章 →' : 'Next chapter →'}</small><span>{nextChapter.data.title}</span></a>}
+        {series && seriesEntries.length > 1 && <section class="series-list" aria-labelledby="series-heading">
+          <p class="eyebrow">{zh ? '同系列文章' : 'In this series'}</p>
+          <h2 id="series-heading">{series.name}</h2>
+          <ol>{seriesEntries.map(entry => <li>{entry.id === post.id
+            ? <span aria-current="page">{entry.data.title}<small>{zh ? '（本篇）' : ' (this article)'}</small></span>
+            : <a href={`/${lang}/${entry.id}/`}>{entry.data.title}</a>}</li>)}</ol>
+        </section>}
+        {(previousChapter || nextChapter) && <nav class="chapter-navigation" aria-label={zh ? '系列导航' : 'Series navigation'}>
+          {previousChapter && <a href={`/${lang}/${previousChapter.id}/`}><small>{zh ? '← 上一篇' : '← Previous'}</small><span>{previousChapter.data.title}</span></a>}
+          {nextChapter && <a href={`/${lang}/${nextChapter.id}/`}><small>{zh ? '下一篇 →' : 'Next →'}</small><span>{nextChapter.data.title}</span></a>}
         </nav>}
         {related.length > 0 && <section class="related-reading" aria-labelledby="related-heading">
           <p class="eyebrow">{zh ? '沿着这个问题，继续阅读' : 'Continue the exploration'}</p>
@@ -464,6 +477,13 @@ const nextChapter = seriesIndex >= 0 ? others.find(entry => entry.id === seriesI
   .chapter-navigation a { display: flex; flex-direction: column; gap: 8px; border: 1px solid var(--line); padding: 18px; }
   .chapter-navigation small { color: var(--muted); font-size: 12px; }
   .chapter-navigation span { font: 18px/1.8 var(--serif); }
+  .series-list { border: 1px solid var(--line); margin-top: 30px; padding: 22px 24px; }
+  .series-list > .eyebrow { color: var(--muted); font-size: 12px; letter-spacing: .03em; margin-bottom: 6px; }
+  .series-list h2 { font-size: 21px; margin-bottom: 14px; }
+  .series-list ol { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; }
+  .series-list li { line-height: 1.8; }
+  .series-list [aria-current] { color: var(--muted); }
+  .series-list small { font-size: 12px; margin-left: 4px; }
   .related-reading { border-top: 1px solid var(--line); margin-top: 38px; padding-top: 30px; }
   .related-reading > .eyebrow { color: var(--muted); font-size: 12px; letter-spacing: .03em; margin-bottom: 8px; }
   .related-reading h2 { font-size: 25px; margin-bottom: 22px; }
@@ -632,7 +652,7 @@ const nextChapter = seriesIndex >= 0 ? others.find(entry => entry.id === seriesI
   }
 
   @media print {
-    .breadcrumbs,.reading-sidebar,.article-end,.chapter-navigation,.related-reading,.mobile-topics {
+    .breadcrumbs,.reading-sidebar,.article-end,.chapter-navigation,.series-list,.related-reading,.mobile-topics {
       display:none
     }
     .reading-layout {

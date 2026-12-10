@@ -1,6 +1,6 @@
 ---
 urlName: rousseau-social-contract-and-general-will
-title: 卢梭（二）：当“自由”成为镣铐——通往现代极权主义的奴役之路
+title: '卢梭（二）｜当“自由”成为镣铐——通往现代极权主义的奴役之路'
 description: 彼得·克雷夫特评析卢梭的自然状态、自由与革命，追问《社会契约论》的公意为何会导向“被迫自由”及现代极权主义。
 pubDate: 2026-11-25
 section: faith
@@ -15,6 +15,9 @@ coverAlt: 让-雅克·卢梭的肖像
 draft: false
 syndicate: true
 contentFormat: prose
+series:
+  name: '卢梭'
+  order: 2
 ---
 ## 写在前面：我们为何仍需警惕卢梭？
 

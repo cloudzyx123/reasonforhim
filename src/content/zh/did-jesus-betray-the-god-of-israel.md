@@ -1,6 +1,6 @@
 ---
 urlName: did-jesus-betray-the-god-of-israel
-title: 答网友问｜耶稣背叛了犹太人的上帝吗？
+title: '答网友问｜耶稣背叛了犹太人的上帝吗？'
 description: 穆斯林与基督徒信的是同一位神吗？犹太人呢？如果不是，耶稣是否成了叛徒？本文从启示的来源、旧约的应许与复活来作答
 pubDate: 2026-11-21
 section: faith
@@ -14,6 +14,9 @@ tags:
 draft: false
 coverAlt: 大祭司质问耶稣，耶稣沉静地站立。烛光将宗教权威与受审者置于鲜明对照中，恰好呼应“究竟是谁背离了上帝”的问题。
 coverImage: /images/mwsm297w-n91hhxfr.jpg
+series:
+  name: '答网友问'
+  order: 1
 ---
 **问：** 如果伊斯兰教与基督教信仰的不是同一位神，那么犹太教与基督教信仰的同样不是同一位神。这意味着耶稣是个实打实的叛徒和骗子，他背叛了犹太人的上帝。不知道我的逻辑是否正确呢？
 

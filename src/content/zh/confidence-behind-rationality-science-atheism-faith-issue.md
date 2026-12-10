@@ -17,7 +17,7 @@ draft: false
 
 文/ 约翰·伦诺克斯 （John Lennox）
 
-![](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/we08uzldw.webp)
+![约翰·伦诺克斯在 Veritas Forum 演讲视频封面《Science & God: Two Mistakes We Make》](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/we08uzldw.webp)
 
 I am often told that the trouble with believers in God is just that: they are believers. That is, they are people of faith. Science is far superior because it doesn’t require faith. It sounds great. The problem is, it could not be more wrong.
 人们常说，信奉上帝的人的问题恰恰在于：他们是信徒。也就是说，他们是有信仰的人。科学远胜宗教，因为它不需要信心。这听起来很棒。问题是，这种说法错得简直离谱。
@@ -26,7 +26,7 @@ Let me tell you about an encounter I had with Peter Singer, a world-famous ethic
 让我给你们讲讲我与彼得·辛格的一次会面，他是美国普林斯顿大学的世界著名伦理学家。他是一位无神论者。在他的家乡澳大利亚墨尔本，我曾与他就“上帝是否存在”的问题进行辩论。在我的开场白中，我告诉了观众我刚才告诉过你们的事情：我在北爱尔兰长大，我的父母是基督徒。
 
 
-![](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/5wz9az4lv.webp)
+![约翰·伦诺克斯与另外两人在讲台上对谈，背景屏幕写着“explain every thing?”](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/5wz9az4lv.webp)
 
 
 Singer’s reaction was to say that this was an example of one of his objections to religion—that people tend to inherit the faith in which they were brought up. For him, religion is simply a matter of heredity and environment, not a matter of truth. I said,
@@ -89,7 +89,7 @@ Albert Einstein famously said: “… science can only be created by those who a
 > 爱因斯坦有句名言：“……科学只能由那些对真理和理解的满怀渴望的人创造。然而，这种情感的源泉来自于宗教的领域。同属此类的还有这样一种信念：即相信那些对实存世界有效的法则都是理性的，也就是说，有被理性所理解的可能。我无法想象，一个真正的科学家会缺乏这种深刻的信念。可以用一个比喻来描绘：没有宗教的科学是瘸腿的，没有科学的宗教是盲目的。” [注]www.nature.com/articles/146605a0.pdf [/注]
 
 
-![](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/kovlux52o.webp)
+![爱因斯坦素描像，配文“The more I study science the more I believe in God.”](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/kovlux52o.webp)
 
 
 Einstein evidently did not suffer from Dawkins’ delusion that all faith is blind faith. Einstein speaks of the “profound faith” of the scientist in the rational intelligibility of the universe. He could not imagine a scientist without it. For instance, scientists believe (= have faith) that electrons exist and that Einstein’s theory of relativity holds because both are supported by evidence based on observation and experimentation.
@@ -126,7 +126,7 @@ Sometimes, when in conversation with my fellow scientists, I ask them “What do
 
 After a pregnant pause they sometimes ask me where I got this argument—they find the answer rather surprising: Charles Darwin. He wrote: “…with me the horrid doubt always arises whether the convictions of man’s mind, which has been developed from the mind of the lower animals, are of any value or at all trustworthy.”[note]Letter to William Graham, 3rd July 1881. The University of Cambridge Darwin Correspondence project.[/note]
 他们有时会深思沉默许久后问我的这个论点是从哪儿来的——他们对答案颇感惊讶：查尔斯·达尔文。达尔文写道：“……我总是产生可怕的怀疑，人类思想中的信念，既然是从低等动物的心智发展而来，是否具有任何价值或可信度。” [注]《致威廉·格雷厄姆的信》，1881年7月3日，剑桥大学达尔文通信项目。[/注]
-![](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/ewl5aw6l2.webp)
+![达尔文的黑白肖像与一只山魈，山魈头顶的思想气泡里画着香蕉，配文“Hmm, I wonder…”](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/ewl5aw6l2.webp)
 
 
 Taking the obvious logic of this statement further, Physicist John Polkinghorne says that if you reduce mental events to physics and chemistry you destroy meaning. How? 
@@ -167,7 +167,7 @@ The point is that when we see anything that involves language-like information, 
 
 关键在于，当我们看到任何涉及类似语言信息的东西时，我们都会假设其中有“心智”的参与。如今我们知道，DNA 是一种承载信息的大分子。人类基因组是用四个字母构成的化学字母表编写的；它由超过 30 亿个字母组成，并携带着遗传密码。从这个意义上说，它是迄今为止发现的最长的“单词”。如果一份承载有意义信息的菜单无法通过无意识的自然过程生成，而必须倚赖某种心智的介入，那么我们又该如何看待人类基因组呢？它不是更有力地指向其起源于某种心智——即上帝的心智吗？
 
-![](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/87kpc4ele.webp)
+![人手与机械手指尖相触，中间是一条 DNA 双螺旋，配文“Faith vs Science or Faith and Science?”](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/87kpc4ele.webp)
 
 Atheist philosophy starts with matter/energy (or, these days, with “nothing”) and claims that natural processes and nature’s laws, wherever they came from, produced from nothing all that there is—the cosmos, the biosphere and the human mind. I find this claim stretches my rationality to breaking point, particularly when it is compared with the biblical view that:
 无神论哲学从物质/能量（或如今的“虚无”）出发，声称是自然过程和自然法则，无论它们从何而来，从虚无中产生出一切——宇宙、生物圈和人类的心灵。我觉得这一主张几乎将理性推至崩溃的边缘，尤其当它与圣经观点进行对比时：
@@ -193,7 +193,7 @@ Not only does science fail to rule out the supernatural—the very doing of scie
 
 张云轩译，熊圣恩校对
 
-![](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/9nedcmke4.webp)
+![约翰·伦诺克斯在讲台前，旁边是他的书《Can Science Explain Everything?》，标题写着“John Lennox vs. Scientism”](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/9nedcmke4.webp)
 
 
 约翰·伦诺克斯（John Lennox）是牛津大学的数学荣休教授，曾在牛津大学、哈佛大学、耶鲁大学等多所知名学府担任讲座嘉宾。

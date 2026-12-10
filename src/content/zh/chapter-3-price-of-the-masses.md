@@ -1,7 +1,7 @@
 ---
 urlName: chapter-3-price-of-the-masses
 section: scripture
-title: 《子里的选民》第三章：万人的赎价
+title: '《子里的选民》第三章｜万人的赎价'
 description: "《子里的选民》第三章，从人的罪与神人间独一中保基督入手，阐述基督为万人舍己作赎价的教义。"
 pubDate: '2025-03-10'
 updatedDate: 2026-11-23
@@ -11,9 +11,12 @@ tags:
   - 基督的中保职分
   - 普世赎罪
 draft: false
+series:
+  name: '《子里的选民》'
+  order: 3
 ---
 
-## 《子里的选民》第三章：万人的赎价
+## 《子里的选民》第三章｜万人的赎价
 
 阅读本章节大约需要：90 分钟
 
@@ -314,7 +317,7 @@ draft: false
 
 * * *
 
-![](../../assets/images/chapter-3-price-of-the-masses/4zx4a4lw2.webp)
+![Robert Shank《Elect in the Son: A Study of the Doctrine of Election》英文版封面](../../assets/images/chapter-3-price-of-the-masses/4zx4a4lw2.webp)
 
 版权所有：1989 Robert Shank
 
@@ -322,5 +325,5 @@ draft: false
 
 欢迎转发朋友圈。未经许可，请勿转载公号。
 
-![](../../assets/images/chapter-3-price-of-the-masses/9nedcm9w6.webp)
+![夜空中的银河，下方是松林的剪影](../../assets/images/chapter-3-price-of-the-masses/9nedcm9w6.webp)
 

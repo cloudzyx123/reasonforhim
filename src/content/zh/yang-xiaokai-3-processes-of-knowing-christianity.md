@@ -17,7 +17,7 @@ draft: false
 
 杨小凯，原名杨曦光，华人经济学家，最突出的贡献是提出新兴古典经济学与超边际分析方法和理论。曾经被两次提名诺贝尔经济学奖。由于其在经济学上的巨大成就，杨小凯被誉为“离诺贝尔奖最近的华人”。2004年在澳大利亚去世，享年56岁。
 
-![](../../assets/images/yang-xiaokai-3-processes-of-knowing-christianity/07ywclk26.webp)
+![经济学家杨小凯站在开满白花的草丛中的黑白照片](../../assets/images/yang-xiaokai-3-processes-of-knowing-christianity/07ywclk26.webp)
 
 接触基督教
 

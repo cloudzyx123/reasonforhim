@@ -21,7 +21,7 @@ draft: false
 
 劳伦斯（Lawrence 或作 Laurence）是早期罗马教会的七位执事之一，负责管理教会的财产。当时的罗马皇帝瓦勒良（Valerian）认为教会有值得没收的宝贵东西，就命令劳伦斯交出 "教会的宝物"（treasures of the Church）。劳伦斯向罗马皇帝请求三天的期限，答应他三天后一定宣告教会的财产在那里。第三天到了，劳伦斯把那些因基督的爱而生命被改变的穷人、瘸子、盲人和受苦之人带到皇帝面前，并说：“在这些人身上，我将向您展示我所承诺的财富，她们就是教会的冠冕。”
 
-![](../../assets/images/laurence-a-martyr-died-from-telling-jokes/65w8ck3r8.webp)
+![Fra Angelico 壁画局部：执事劳伦斯被带到皇帝瓦勒良面前受审](../../assets/images/laurence-a-martyr-died-from-telling-jokes/65w8ck3r8.webp)
 
 Lawrence before Valerian, detail from a fresco by Bl. Fra Angelico, c. 1447–50, Pinacoteca Vaticana 《瓦勒里安面前的劳伦斯》，来自弗拉-安吉利科的壁画细节，约1447-50，梵蒂冈博物馆
 
