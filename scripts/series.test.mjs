@@ -23,3 +23,10 @@ test('a series with one published article shows no series block', () => {
 test('a heading identical to the title is not shown twice', () => {
   assert.match(page('christmas-true-meaning-incarnation-thoughts-through-the-ages'), /has-duplicate-title/);
 });
+
+test('attributed author is appended to the SEO title but not the page heading', () => {
+  const html = page('augustine-confessions-astrology-confusion-three-modern-versions');
+  assert.match(html, /<title>奥古斯丁《忏悔录》之随想｜占星术之惑，及其三种现代版本（彼得·克里夫特） · /);
+  assert.doesNotMatch(html.match(/<h1[^>]*>[\s\S]*?<\/h1>/)[0], /克里夫特/);
+  assert.doesNotMatch(page('larry-sanger-christian-testimony').match(/<title>.*<\/title>/)[0], /（拉里·桑格）/);
+});

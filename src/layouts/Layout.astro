@@ -32,6 +32,9 @@ const { title, description, lang, path, alternates = [], attribution, pubDate, u
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const canonical = canonicalUrl(Astro.site, path);
 const imageUrl = `${siteUrl}${shareImage}`;
+// 署名作者若未出现在标题中，则接在 <title> 与分享卡标题后，便于搜索匹配；页面大标题不变。
+const authorName = attribution?.author?.split(/[（(]/)[0].trim();
+const seoTitle = authorName && !title.includes(authorName) ? `${title}（${authorName}）` : title;
 const jsonLd = pubDate ? {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
@@ -65,11 +68,11 @@ const languageHref = (target: Lang) => target === lang ? path : alternates.find(
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{title} · {LABELS[lang].siteName}</title>
+    <title>{seoTitle} · {LABELS[lang].siteName}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex,follow" />}
     <meta name="theme-color" content="#25483f" />
-    <meta property="og:title" content={`${title} · ${LABELS[lang].siteName}`} />
+    <meta property="og:title" content={`${seoTitle} · ${LABELS[lang].siteName}`} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={pubDate ? 'article' : 'website'} />
     <meta property="og:url" content={canonical} />
@@ -81,7 +84,7 @@ const languageHref = (target: Lang) => target === lang ? path : alternates.find(
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:alt" content={shareImageAlt ?? (lang === 'zh' ? '为何是祂：墨绿与米白色的书房版画' : 'Reason for Him: a forest-green reading-room engraving')} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={`${title} · ${LABELS[lang].siteName}`} />
+    <meta name="twitter:title" content={`${seoTitle} · ${LABELS[lang].siteName}`} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
     <meta name="twitter:image:alt" content={shareImageAlt ?? (lang === 'zh' ? '为何是祂书房版画' : 'Reason for Him reading-room engraving')} />
