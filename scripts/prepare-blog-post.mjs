@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { load, dump, JSON_SCHEMA } from 'js-yaml';
+import { findSplitBlockquotes } from '../src/lib/blockquotes.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const previewInputs = ['src', 'public', 'astro.config.mjs', 'tsconfig.json', 'package.json', 'package-lock.json'];
@@ -61,6 +62,8 @@ export function inspect(slug, lang = 'zh', workspace = root) {
   if (typeof data.description === 'string' && [...data.description].length > 80) warnings.push('摘要超过 80 字，建议精简');
   const body = source.slice(front[0].length);
   if (!body.trim()) errors.push('正文为空');
+  const splitQuotes = findSplitBlockquotes(body);
+  if (splitQuotes.length) warnings.push(`相邻引用块只隔空行（正文第 ${splitQuotes.join('、')} 行附近），网站会自动合并为一个引用框；若需分开，请在两段之间加一行 <!-- 分开引用 -->`);
   if (/编者附注|TODO|待补充/.test(body)) warnings.push('正文可能含内部编辑备注，请人工检查');
   const images = [];
   for (const m of body.matchAll(/!\[([^\]]*)\]\(\s*(?:<([^>]+)>|([^\s)]+))(?:\s+['"][^\n]*?['"])?\s*\)|<img\b[^>]*>/gi)) {

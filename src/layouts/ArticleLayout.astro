@@ -265,6 +265,12 @@ const nextChapter = seriesIndex >= 0 ? others.find(entry => entry.id === seriesI
     margin-bottom:0
   }
 
+  .prose :global(blockquote>p.quote-source) {
+    text-align:right;
+    font-size:.92em;
+    opacity:.85
+  }
+
   .prose :global(.article-callout) {
     background:var(--paper);
     border:1px solid var(--control-line);

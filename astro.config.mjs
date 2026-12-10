@@ -1,6 +1,8 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { satteri } from '@astrojs/markdown-satteri';
+import { mergeBlockquotesPlugin, quoteSourcePlugin } from './src/lib/blockquotes.mjs';
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -28,6 +30,11 @@ export default defineConfig({
     integrations: [sitemap({
       filter: (page) => !page.includes('/subscribe/confirmed/') && !page.includes('/subscribe/check-email/') && !page.endsWith('/404/') && !page.endsWith('/analytics-preferences/'),
     }), englishNotFound],
+
+  // 相邻引用块（中间只隔空行）合并为一个，避免引文与出处被拆成两个框
+  markdown: {
+    processor: satteri({ mdastPlugins: [mergeBlockquotesPlugin], hastPlugins: [quoteSourcePlugin] }),
+  },
 
   i18n: {
     locales: ['zh', 'en'],

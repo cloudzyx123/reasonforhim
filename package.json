@@ -12,11 +12,12 @@
     "test": "npm run build && node --test scripts/*.test.mjs",
     "dev": "astro dev",
     "build": "astro build",
-    "postbuild": "node scripts/position-built-footnotes.mjs && node scripts/enhance-public-images.mjs && node scripts/check-built-links.mjs && node --test scripts/footnotes.test.mjs scripts/share.test.mjs scripts/share-interaction.test.mjs",
+    "postbuild": "node scripts/position-built-footnotes.mjs && node scripts/enhance-public-images.mjs && node scripts/check-built-links.mjs && node --test scripts/footnotes.test.mjs scripts/share.test.mjs scripts/share-interaction.test.mjs scripts/blockquotes.test.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "^0.4.10",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "3.7.5",
     "astro": "7.4.12"
