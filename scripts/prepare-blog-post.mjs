@@ -92,7 +92,11 @@ export function inspect(slug, lang = 'zh', workspace = root) {
   }
   // Common internal article links. External link availability/rights need separate review.
   for (const m of body.matchAll(/(?:href=["']|\]\()\/(zh|en)\/([a-z0-9-]+)\/?(?:[?#][^\s"')>]*)?["')]/g)) {
-    if (m[2] !== 'archive' && !['md', 'mdx'].some(ext => fs.existsSync(path.join(workspace, 'src/content', m[1], `${m[2]}.${ext}`)))) errors.push(`站内文章链接不存在：/${m[1]}/${m[2]}/`);
+    // Besides articles, a link may point at a site page (archive, the exhibition) or a 404 preview,
+    // which the build copies to /<lang>/404/.
+    const sitePage = m[2] === '404' || [`src/pages/[lang]/${m[2]}.astro`, `src/pages/${m[1]}/${m[2]}.astro`]
+      .some(route => fs.existsSync(path.join(workspace, route)));
+    if (!sitePage && !['md', 'mdx'].some(ext => fs.existsSync(path.join(workspace, 'src/content', m[1], `${m[2]}.${ext}`)))) errors.push(`站内文章链接不存在：/${m[1]}/${m[2]}/`);
   }
   if (errors.length) throw new Error(errors.join('\n'));
   return { article, source, data, images, assets: [...assets], warnings, frontmatter: front[0] };
