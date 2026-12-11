@@ -30,15 +30,17 @@ draft: true
 
 我并不是第一个认真对待 404 页面的人。
 
-2017 年，艺术媒体 Hyperallergic 整理过三十个博物馆的 404 页面。[^museums]据当时的报道，纽约新美术馆曾把毛里齐奥·卡特兰（Maurizio Cattelan）那匹头部没入墙中的马放在 404 页上：一件关于「不在场」的作品，正好守着一个不存在的页面。[^npq]
+旅居伦敦的数字艺术家 Shinji Toya 曾策划一场名为《Ways of Going 404》的线上展览，从修辞、短暂性与空间感的角度重新思考 404。他邀请观众不仅观看精心设计的错误页面，也去访问那些早已失效、再也打不开的网址。[^toya]
 
-艺术家 Shinji Toya 走得更远。他为网络艺术双年展 The Wrong Biennale 策划过一场名为 *Ways of Going 404* 的线上导览，从修辞、短暂与地点感的角度重新思考 404。导览的前半程，看的是被精心设计过的 404 页面；后半程，看的却是那些早已失效、再也打不开的网址。他还预言，终有一天，这场导览自己的页面也会失效，变成真正的 404 之地。[^toya]
+2021 年，David Schmudde 的《Gallery 404》则展示了因技术淘汰、链接断裂而逐渐损毁的网络艺术作品。[^schmudde]那些原本属于未来的艺术，如今竟也成了需要保存的遗迹。古老的文明有它的废墟，数字文明也不例外。
 
-这些尝试让我看到，技术上的失败，并不必然是审美上的失败。一个错误页面，也可以是一次意外的相遇。
+还有一个名为 NotFound 的公益项目，将网站的 404 页面变成寻找失踪儿童的窗口。[^notfound]访客没有找到一个网页，却可能因此帮助别人找回一个孩子。
 
-但它们也让我生出一个问题：
+这些尝试让我看到，一个错误页面不仅可以令人会心一笑，也可以成为思考存在、时间与人的价值的契机。
 
-如果一个 404 页面可以是一件作品，那么十五个 404 页面，能不能一起讲一个故事？
+艺术可以使一个令人沮丧的时刻变得轻松，也可以使一个原本无足轻重的时刻变得意味深长。我更想尝试的是后者。
+
+如果一个 404 页面可以是一件艺术作品，那么十五个 404 页面，能不能一起讲述一个故事？
 
 ## 二、从一个页面到十五则微型随笔
 
@@ -122,11 +124,11 @@ draft: true
 
 愿每一次迷路，都不只是迷路。
 
-[^museums]: Allison Meier, 「[When Wrong Goes Right: 30 Creative Museum 404 Error Pages](https://hyperallergic.com/380372/30-great-museum-404-error-pages/)」, *Hyperallergic*, 2017 年 5 月 19 日。
+[^toya]: 「[Websiteseeing: Shinji Toya – Ways of Going 404](https://aos.arebyte.com/contents/websiteseeing-shinji-toya-ways-of-going-404/)」, arebyte On Screen。这是为网络艺术双年展 The Wrong Biennale 策划的一场线上导览：前半程看设计过的 404 页面，后半程看艺术家遇到的失效网址。原文：“this tour reconsiders it in terms of rhetoric, transience, and senses of location”；“Ultimately, all the tour pages may go out of link one day, and become the genuine 404 locations.”
 
-[^npq]: Ruth McCambridge, 「[Nonprofits: Are You Branding Your 404 Page?](https://nonprofitquarterly.org/nonprofits-branding-404-page/)」, *Nonprofit Quarterly*, 2017 年 5 月 22 日。原文：“the New Museum’s 404 page, for instance, features a Maurizio Cattelan horse with its head implanted in a wall.” 该页面今天多半已经更换。
+[^schmudde]: David Schmudde, 「[Gallery 404](https://2021.xcoax.org/dsc)」, xCoAx 2021（第九届「计算、传播、美学与 X」会议）展出作品。原文：“Digital artifacts are trivial to copy but very difficult to preserve.”
 
-[^toya]: 「[Websiteseeing: Shinji Toya – Ways of Going 404](https://aos.arebyte.com/contents/websiteseeing-shinji-toya-ways-of-going-404/)」, arebyte On Screen。原文：“this tour reconsiders it in terms of rhetoric, transience, and senses of location”；“Ultimately, all the tour pages may go out of link one day, and become the genuine 404 locations.”
+[^notfound]: NotFound 由比利时儿童保护组织 Child Focus 与 Missing Children Europe 于 2012 年在布鲁塞尔发起：网站只需加入一个文件，其 404 页面便会随机显示失踪儿童的寻人信息。见 Euronews, 「[Missing children images on website error pages](https://www.euronews.com/2012/10/01/missing-children-images-on-website-error-pages)」, 2012 年 10 月 1 日。
 
 [^meno]: 柏拉图《美诺篇》84a–c。此处为转述。
 
