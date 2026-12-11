@@ -30,9 +30,9 @@ draft: true
 
 我并不是第一个认真对待 404 页面的人。
 
-旅居伦敦的数字艺术家 Shinji Toya 曾策划一场名为《Ways of Going 404》的线上展览，从修辞、短暂性与空间感的角度重新思考 404。他邀请观众不仅观看精心设计的错误页面，也去访问那些早已失效、再也打不开的网址。[^toya]
+旅居伦敦的数字艺术家 Shinji Toya 曾策划一场名为《Ways of Going 404》的线上导览，从修辞、短暂性与空间感的角度重新思考 404。他邀请观众不仅观看精心设计的错误页面，也去访问那些早已失效、再也打不开的网址。他还预言，终有一天，这场导览自己的页面也会失效，它将成为一次对「互联网被遗忘之地」的巡礼。[^toya]
 
-2021 年，David Schmudde 的《Gallery 404》则展示了因技术淘汰、链接断裂而逐渐损毁的网络艺术作品。[^schmudde]那些原本属于未来的艺术，如今竟也成了需要保存的遗迹。古老的文明有它的废墟，数字文明也不例外。
+2021 年，David Schmudde 的《Gallery 404》则展示了二十多年来的网络艺术作品今天在网上的真实模样：插件缺失，链接断裂，网址失效。他没有修复它们，而是让损毁本身被看见。他说，数字作品复制起来轻而易举，保存却极其困难。[^schmudde]那些原本属于未来的艺术，如今竟也成了需要保存的遗迹。古老的文明有它的废墟，数字文明也不例外。
 
 还有一个名为 NotFound 的公益项目，将网站的 404 页面变成寻找失踪儿童的窗口。[^notfound]访客没有找到一个网页，却可能因此帮助别人找回一个孩子。
 
@@ -124,9 +124,9 @@ draft: true
 
 愿每一次迷路，都不只是迷路。
 
-[^toya]: 「[Websiteseeing: Shinji Toya – Ways of Going 404](https://aos.arebyte.com/contents/websiteseeing-shinji-toya-ways-of-going-404/)」, arebyte On Screen。这是为网络艺术双年展 The Wrong Biennale 策划的一场线上导览：前半程看设计过的 404 页面，后半程看艺术家遇到的失效网址。原文：“this tour reconsiders it in terms of rhetoric, transience, and senses of location”；“Ultimately, all the tour pages may go out of link one day, and become the genuine 404 locations.”
+[^toya]: 「[Websiteseeing: Shinji Toya – Ways of Going 404](https://aos.arebyte.com/contents/websiteseeing-shinji-toya-ways-of-going-404/)」, arebyte On Screen。这是为网络艺术双年展 The Wrong Biennale 策划的一场线上导览：前半程看设计过的 404 页面，后半程看艺术家遇到的失效网址。原文：“this tour reconsiders it in terms of rhetoric, transience, and senses of location”；“Ultimately, all the tour pages may go out of link one day, and become the genuine 404 locations.” 同页另有一句：“Then, this websiteseeing will have become a tour of forgotten lands of the Internet.”
 
-[^schmudde]: David Schmudde, 「[Gallery 404](https://2021.xcoax.org/dsc)」, xCoAx 2021（第九届「计算、传播、美学与 X」会议）展出作品。原文：“Digital artifacts are trivial to copy but very difficult to preserve.”
+[^schmudde]: David Schmudde, 「[Gallery 404](https://2021.xcoax.org/dsc)」, xCoAx 2021（第九届「计算、传播、美学与 X」会议）展出作品。原文：“Digital artifacts are trivial to copy but very difficult to preserve”；作品“showing the work as it naturally appears on today’s world wide web”，并列出 “missing plugins, broken links, fatal errors, mismanaged URLs”。
 
 [^notfound]: NotFound 由比利时儿童保护组织 Child Focus 与 Missing Children Europe 于 2012 年在布鲁塞尔发起：网站只需加入一个文件，其 404 页面便会随机显示失踪儿童的寻人信息。见 Euronews, 「[Missing children images on website error pages](https://www.euronews.com/2012/10/01/missing-children-images-on-website-error-pages)」, 2012 年 10 月 1 日。
 
