@@ -128,13 +128,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797089189733,
           "updatedAt": 1797089189733,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797089189733,
-          "url": "https://reasonforhim.com/zh/chesterton-a-defence-of-baby-worship/"
+          "url": "https://reasonforhim.com/zh/chesterton-a-defence-of-baby-worship/",
+          "postId": "6b1d67e5669944ad5fdfdeea",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-12T15:27:34.253Z",
+          "submittedAt": 1797089189733
         }
       ]
     }
