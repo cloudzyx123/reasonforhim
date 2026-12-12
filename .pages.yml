@@ -149,7 +149,7 @@ content:
     filename:
       template: "{fields.urlName}.md"
       field: false
-    exclude: [ai-faith-john-lennox.md, sam-kamaleson-street-testimony.md, how-can-you-say-only-one-true-faith.md, tea-at-four.md, israeli-stamps-isaiah-hope.md, satirical-poem-modern-people-creed-steve-turner.md, science-faith-dialogue.md, larry-sanger-christian-testimony.md, how-404-pages-became-an-exhibition.md]
+    exclude: [chesterton-a-defence-of-baby-worship.md, ai-faith-john-lennox.md, sam-kamaleson-street-testimony.md, how-can-you-say-only-one-true-faith.md, tea-at-four.md, israeli-stamps-isaiah-hope.md, satirical-poem-modern-people-creed-steve-turner.md, science-faith-dialogue.md, larry-sanger-christian-testimony.md, how-404-pages-became-an-exhibition.md]
     operations:
       rename: false
       delete: false
@@ -374,6 +374,51 @@ content:
         type: code
         label: 正文（Markdown，保留诗行）
         description: 同一诗节内每行直接换行，诗节之间空一行。请保留图片链接和包住文末散文说明的 div 标记。
+        options:
+          format: markdown
+
+  - name: chesterton_baby_article
+    label: 切斯特顿：为婴孩崇拜一辩（精排保护）
+    type: file
+    path: src/content/zh/chesterton-a-defence-of-baby-worship.md
+    format: yaml-frontmatter
+    operations:
+      create: false
+      rename: false
+      delete: false
+    fields:
+      - name: urlName
+        component: url_name
+        readonly: true
+      - name: title
+        component: article_title
+      - name: description
+        component: article_description
+      - name: coverImage
+        component: article_cover
+      - name: coverAlt
+        component: article_cover_alt
+      - name: pubDate
+        component: publication_date
+      - name: updatedDate
+        component: updated_date
+      - name: section
+        component: article_section
+      - name: tags
+        component: article_tags
+      - name: draft
+        component: article_draft
+      - name: attribution
+        component: article_attribution
+      - name: series
+        component: article_series
+      - name: translationId
+        component: translation_id
+      - name: body
+        type: code
+        label: 正文（精排保护）
+        description: 此文含自定义图注排版，正文在此只读。需修订正文时请交给桌面博文发布助手；本页可调整摘要、标签及草稿状态。
+        readonly: true
         options:
           format: markdown
 
