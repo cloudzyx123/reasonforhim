@@ -108,10 +108,13 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "pending",
+          "state": "unknown",
           "createdAt": 1797041497055,
           "updatedAt": 1797041497055,
-          "retryAt": 0
+          "retryAt": 0,
+          "code": "MUTATION_IN_FLIGHT",
+          "attemptAt": 1797041497055,
+          "url": "https://reasonforhim.com/zh/how-404-pages-became-an-exhibition/"
         }
       ]
     }
