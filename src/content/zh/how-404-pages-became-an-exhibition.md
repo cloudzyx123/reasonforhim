@@ -1,8 +1,8 @@
 ---
-urlName: how-fifteen-404-pages-became-an-exhibition
+urlName: how-404-pages-became-an-exhibition
 title: 十五个 404 页面，怎样成了一场展览：「失落与寻见」创作手记
 description: 一组随机出现的 404 页面，为什么又排成一场有次序的展览？谈偶然与秩序，也谈从寻找到被寻找。
-coverImage: /images/how-fifteen-404-pages-became-an-exhibition/cover.webp
+coverImage: /images/how-404-pages-became-an-exhibition/cover.webp
 coverAlt: 空坟墓夹在两个「4」之间组成 404，旁边写着「十五种『找不到』」
 pubDate: 2026-12-11
 section: literature
@@ -12,9 +12,9 @@ tags:
   - 寻找
   - 帕斯卡
   - C. S. 路易斯
-draft: true
+draft: false
 ---
-![空坟墓夹在两个「4」之间组成 404，旁边写着「十五种『找不到』」](/images/how-fifteen-404-pages-became-an-exhibition/cover.webp)
+![空坟墓夹在两个「4」之间组成 404，旁边写着「十五种『找不到』」](/images/how-404-pages-became-an-exhibition/cover.webp)
 
 一个网站最不希望读者抵达的地方，或许恰恰是最值得设计的地方之一。
 
@@ -56,7 +56,7 @@ draft: true
 
 帕斯卡被放在一个不催你离开的房间里。
 
-![一把空着的木椅](/images/how-fifteen-404-pages-became-an-exhibition/quiet-room.webp)
+![一把空着的木椅](/images/how-404-pages-became-an-exhibition/quiet-room.webp)
 
 *图：No. 08 安静的房间。[走进这一页 →](/zh/404/?variant=14&from=lost-and-found)*
 
@@ -72,7 +72,7 @@ draft: true
 
 另一种是有秩序的。在[展览](/zh/lost-and-found/)里，同样十五页被排成一个序厅、四个展厅和一个终章，从书房出发，走过「找不到」「迷途与归途」「转身」「被寻找」，最后停在一座空坟墓前。
 
-![空坟墓与两个「4」组成 404，下方写着「404：失落与寻见」](/images/how-fifteen-404-pages-became-an-exhibition/lost-and-found.webp)
+![空坟墓与两个「4」组成 404，下方写着「404：失落与寻见」](/images/how-404-pages-became-an-exhibition/lost-and-found.webp)
 
 为了让这两种遇见方式都成立，从展览走进 404 页时，页面会悄悄改变它的出口。顺着展签进来的人，看到的是「展品 8 / 15」和「下一件」，可以一件一件往下走；点「随机迷路一次」进来的人，看到的是「再迷路一次」，十五条路不会重复，直到「十五条路都走过了」。真正迷路的读者，则什么也不会察觉。
 
@@ -102,7 +102,7 @@ draft: true
 
 人以为自己在寻找，后来才发现，自己也在被寻找。而被找到的人，仍然要自己跪下来。
 
-![一座敞开的空坟墓，封口的圆石已经滚开](/images/how-fifteen-404-pages-became-an-exhibition/empty-tomb.webp)
+![一座敞开的空坟墓，封口的圆石已经滚开](/images/how-404-pages-became-an-exhibition/empty-tomb.webp)
 
 *图：No. 15 空坟墓。[走进最后一页 →](/zh/404/?variant=5&from=lost-and-found)*
 
