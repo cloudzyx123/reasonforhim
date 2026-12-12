@@ -108,13 +108,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797041497055,
           "updatedAt": 1797041497055,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797041497055,
-          "url": "https://reasonforhim.com/zh/how-404-pages-became-an-exhibition/"
+          "url": "https://reasonforhim.com/zh/how-404-pages-became-an-exhibition/",
+          "postId": "6b1cadd56424bceeb2f12b78",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-12T02:13:41.935Z",
+          "submittedAt": 1797041497055
         }
       ]
     }
