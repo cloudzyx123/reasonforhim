@@ -168,13 +168,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797251026489,
           "updatedAt": 1797251026489,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797251026489,
-          "url": "https://reasonforhim.com/zh/george-macdonald-baby-poem/"
+          "url": "https://reasonforhim.com/zh/george-macdonald-baby-poem/",
+          "postId": "6b1fe02c9ed4ec8b39769543",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-14T12:25:17.303Z",
+          "submittedAt": 1797251026489
         }
       ]
     }
