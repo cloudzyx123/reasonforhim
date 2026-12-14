@@ -1,8 +1,6 @@
 name: Production SEO health
 
 on:
-  schedule:
-    - cron: '43 3 * * *'
   workflow_dispatch:
     inputs:
       full_audit:
