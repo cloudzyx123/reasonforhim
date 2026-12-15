@@ -37,7 +37,9 @@ Of course, the first people who did receive him, the apostles and the earliest d
 
 With Islam the situation is different. We should say in all fairness that Muslims sincerely believe they are worshiping the God of Abraham. But whether a person sincerely means to worship God is one question, and whether what he believes about God is true is another.
 
-Do Muslims and Christians believe in the same God, then? My answer is this. If you are asking whom Muslims mean to worship, it is the one God who made heaven and earth, and I would not say that they believe in another God simply because they understand him differently. But if you are asking what this God is like, the difference goes to the very root, for what the Qur’an denies is precisely what God has revealed of himself in his Son, Jesus Christ.
+Do Muslims and Christians believe in the same God, then? On the surface, it seems so. Both say that they worship the one true God who made heaven and earth, the God of Abraham. But if we ask who this God actually is, the answer is no. The God revealed in the Bible is the Father of our Lord Jesus Christ, who so loved the world that he gave his only Son. The God described in the Qur’an has no Son, and did not become man in Christ and lay down his life for sinners. **These are not two descriptions of the same God. They are two utterly different portraits, and they cannot be reconciled. The God the Qur’an proclaims is not the God revealed in the Bible.**
+
+Someone may ask: do not the Jews who reject Jesus also deny the Son of God? They do, and their denial is no less serious. But the Old Testament in their hands really is the word of this God, and it promises the coming of Christ. The Qur’an denies him at the root. The one is a misreading of true revelation; the other sets up a rival revelation against it.
 
 So there is a further question to ask: can we trust the revelation on which that belief rests?
 
