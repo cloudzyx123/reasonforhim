@@ -38,12 +38,12 @@ translationId: israeli-stamps-isaiah-hope
 
 细看每枚票的图案旁边，竖排着一行小小的希伯来文：<bdi dir="rtl" lang="he">מועדים לשמחה תשכ״ג</bdi>。前半句“Moadim le-simcha”是犹太人节期里互道的祝福，意思是“愿节期带来喜乐”；后面的 <bdi dir="rtl" lang="he">תשכ״ג</bdi> 是犹太历5723年。犹太历的新年在秋天，所以这套票其实是一张寄给全国的新年贺卡。
 
-这个系列在那几年有一条很清楚的主线，就是圣经人物与圣经故事：
+这个系列在那几年有一条很清楚的主线，就是圣经与犹太历史：
 
 | 犹太历年份 | 公历 | 主题 |
 | --- | --- | --- |
 | 5721 | 1960 | 以色列最早的三位君王：扫罗、大卫、所罗门 |
-| 5722 | 1961 | 以色列历史上的英雄，首枚为参孙 |
+| 5722 | 1961 | 以色列的英雄：参孙、犹大·马加比、巴尔·科赫巴 |
 | 5723 | 1962 | 以赛亚的异象（本套） |
 | 5724 | 1963 | 先知约拿 |
 
@@ -85,7 +85,7 @@ translationId: israeli-stamps-isaiah-hope
 
 11章笔锋一转，镜头落在另一截树桩上：亚述的森林倒下就不再复起，耶西的树桩却要发芽。“耶西的本”就是耶西的树桩。耶西是大卫王的父亲，一个伯利恒的普通人。先知不说“大卫的后裔”，偏说“耶西的本”，仿佛王朝已经被砍回到它最卑微的起点，连王室的名号都不剩了。就在这截看似死去的树桩上，冒出了一根嫩芽。
 
-这段关于树桩与嫩枝的预言，后来成为基督教艺术中反复出现的“耶西之树”（Tree of Jesse）。法国沙特尔大教堂12世纪的彩绘玻璃，就把耶西置于树的根部，枝干向上连接大卫王系，最终指向基督。这幅图像描绘的不是动物的和平，而是基督教传统对整段异象更根本问题的回答：**那位将要施行公义、带来和平的君王是谁？**
+这段关于树桩与嫩枝的预言，后来成为基督教艺术中反复出现的“耶西之树”（Tree of Jesse）。法国沙特尔大教堂12世纪的彩绘玻璃，就把耶西置于树的根部，枝干向上经过犹大诸王与马利亚，最终指向基督。这幅图像描绘的不是动物的和平，而是基督教传统对整段异象更根本问题的回答：**那位将要施行公义、带来和平的君王是谁？**
 
 ![法国沙特尔大教堂12世纪《耶西之树》彩绘玻璃：由耶西伸展的枝干指向大卫王系及基督](/images/israeli-stamps-isaiah-hope/chartres-tree-of-jesse.webp)
 
@@ -105,7 +105,7 @@ translationId: israeli-stamps-isaiah-hope
 
 同一段经文，犹太传统与基督教传统都珍视，但读法并不一样。把两种读法并排放着，反而能看得更清楚。
 
-**犹太传统：弥赛亚时代与“比喻说”。** 犹太人普遍把以赛亚书11章读为弥赛亚的预言：大卫家将兴起一位受膏的君王，带来公义与和平。至于狼与羊羔，中世纪最有影响力的犹太学者迈蒙尼德在《密释纳托拉》的《列王律》（12:1）里主张，这是一个比喻：不要以为弥赛亚来时世界的自然秩序会改变；豺狼和豹子指的是欺压以色列的列国，到那时以色列将与它们安然同处。但这并非犹太传统的定论。早在拉比文献《西弗拉》（Sifra）里，两位拉比就为利未记26:6“我要叫恶兽从你们的地上息灭”争论过：一位认为恶兽将被除去，另一位认为它们会被驯服、不再伤人，并引以赛亚书11:6为证。与迈蒙尼德同时代的拉阿瓦德（Raavad）也在批注里引利未记这节经文反驳他，认为这样的应许不能只当作比喻。
+**犹太传统：弥赛亚时代与“比喻说”。** 犹太人普遍把以赛亚书11章读为弥赛亚的预言：大卫家将兴起一位受膏的君王，带来公义与和平。至于狼与羊羔，中世纪最有影响力的犹太学者迈蒙尼德在《密释纳托拉》的《列王律》（12:1）里主张，这是一个比喻：不要以为弥赛亚来时世界的自然秩序会改变；豺狼和豹子比喻那些恶待以色列的外邦人；到那时，他们都要归向真道，不再抢夺毁坏，以色列将与他们安然同处。但这并非犹太传统的定论。早在拉比文献《西弗拉》（Sifra）里，两位拉比就为利未记26:6“我要叫恶兽从你们的地上息灭”争论过：一位认为恶兽将被除去，另一位认为它们会被驯服、不再伤人，并引以赛亚书11:6为证。与迈蒙尼德同时代的拉阿瓦德（Raavad）在批注里只用一句话反问：律法书上不是写着，“我要叫恶兽从你们的地上息灭”吗？他没有进一步解释。后人一般理解为：律法书的应许必须照字面读，说的就是真实的野兽，不能化为比喻；也有学者由此推断，他相信野兽的本性真会改变。
 
 **基督教传统：已经来了的“枝子”。** 新约作者把这根从耶西树桩里长出的嫩枝认定为耶稣。几个线索：
 
@@ -115,9 +115,9 @@ translationId: israeli-stamps-isaiah-hope
 
 至于动物之间的和平，基督教内部大致有三种读法。John Oswalt、Alec Motyer 等现代《以赛亚书》注释家，对这场讨论提出了颇有代表性的见解。
 
-**第一种：属灵寓意。** 这是宗教改革以后许多改革宗与清教徒解经家的主流读法。加尔文承认先知说到了野兽与家畜的和睦，但认为先知主要的意思是：基督的子民将不再有伤人的性情，从前像狮子豹子，如今要像绵羊羊羔。清教徒解经家 Matthew Poole 说得更直接：照字面理解只是一些犹太人的空想，这里应当属灵地理解为福音使凶暴的人变得温柔，扫罗变成保罗就是例证。
+**第一种：属灵寓意。** 这是宗教改革以后许多改革宗与清教徒解经家的主流读法。加尔文的看法其实比这个标签丰富：他先肯定，野兽的凶残源于人犯罪带来的混乱，基督既来除去咒诅，恢复起初的和睦便在情理之中；只是他认为，先知主要的意思在于人：基督的子民将不再有伤人的性情，从前像狮子豹子，如今要像绵羊羊羔。清教徒解经家 Matthew Poole 说得更直接：照字面理解不过是一些犹太人粗陋虚妄的想法，这里应当属灵地、比喻地理解为福音使凶暴的人变得温柔，扫罗变成保罗、使徒行传16章那个禁卒，都是例证。
 
-这种寓意性的读法，不只存在于解经书里。16世纪法国新教作家 Georgette de Montenay 在《基督教寓意图集》（*Emblemes ou devises chrestiennes*）中，创作了一幅名为《盟约完成》（*Foedere perfecto*）的版画。画中，狮子、狼与羊羔围着一捆草料安然同食，远处还有雨中的人物；画下的法文诗则从这些原本不可能和平共处的动物，转向犹太人、希腊人和其他不同的人，宣告神借着基督将他们召聚在一起。这种解释更着重**犹太人与外邦人因福音而和好**，而不单是凶暴的人变得温柔。
+这种寓意性的读法，不只存在于解经书里。16世纪法国新教作家 Georgette de Montenay 在《基督教寓意图集》（*Emblemes ou devises chrestiennes*）中，收入了一幅名为《盟约完成》（*Foedere perfecto*）的版画。画中，狮子、狼与羊羔围着一捆草料安然同食，远处山脚下，一朵落雨的云旁还站着几个人。画下的法文诗从这些原本不可能和平共处的动物，转向“犹太人、希腊人，温和的、凶恶的”，宣告神借着基督把他们都召聚到真正的筵席上。凶暴的人变得温柔，在这里仍有一席之地，但画面更大：**犹太人与外邦人因福音重生，合而为一。**
 
 ![Georgette de Montenay 1571年《盟约完成》版画原书页：狮子、狼与羊羔共同进食，下方为法文诗歌](/images/israeli-stamps-isaiah-hope/montenay-foedere-perfecto-1571.webp)
 
@@ -125,7 +125,7 @@ translationId: israeli-stamps-isaiah-hope
 
 这幅图像让人想起保罗所说，基督“使我们和睦”，拆毁了人与人之间隔断的墙（以弗所书2:14–16）。不过，**一幅16世纪的基督教寓意画，可以展示后人如何应用以赛亚的异象，却不能单凭自身确定先知在主前八世纪的原意。**
 
-现代福音派注释家对这种读法大多有保留。Oswalt 的批评很有代表性：把每种动物对应成人的某种属灵状态，文本本身并没有给出任何“对照钥匙”，解释就只能取决于解经者的巧思。他拿以赛亚书5章的葡萄园之歌作对比：那里先知明说“万军之耶和华的葡萄园就是以色列家”，11章却没有任何这样的提示。
+现代福音派注释家中，不少人对这种读法有保留。Oswalt 的批评很有代表性：把每种动物对应成人的某种属灵状态，文本本身并没有给出任何“对照钥匙”，解释就只能取决于解经者的巧思。他拿以赛亚书5章的葡萄园之歌作对比：那里先知明说“万军之耶和华的葡萄园就是以色列家”，11章却没有任何这样的提示。
 
 **第二种：受造界真实的更新。** Motyer 代表这一端。他认为以赛亚的思想里有一个“伊甸”的元素，自然界本身将被改变，并把6到8节读成更新之受造界的三个面向：
 
@@ -137,14 +137,14 @@ translationId: israeli-stamps-isaiah-hope
 
 **第三种：意象性的，但范围是整个世界。** Oswalt 本人走的是中间道路。他承认字面应验“有可能”，但指出食肉是狮子之为狮子的根本，字面应验就意味着从根本上改变狮子的本性，所以他认为先知更可能是用一个延伸的比喻表达一个总的意思：在弥赛亚的统治下，与不安、危险和邪恶相连的恐惧都将被除去。值得注意的是，他特别强调这不只是个人内心的事，也关乎整个世界，并引罗马书8:19–21 为证。Paul House（Mentor Commentary）立场相近：这段经文的目的不是告诉我们末世动物吃什么，而是给主前八世纪的听众，也给今天的读者，一组能带来安慰与挑战的图像。
 
-**批判学界的另一种声音。** 2018年《圣经文学期刊》（JBL）一篇题为〈作为夸张式祝福的狼与羊羔〉的论文，从另一个方向质疑“伊甸复原”的解释。作者认为，野兽在经文中不仅是“和平”，更像是被驯服，重心在于人的安全；而经文本身没有说人类恢复素食，古代近东与旧约中也缺乏足以确认“乐园动物和平”暗指的文本。因而，这幅图景或许不是伊甸的重现，而是以夸张的诗意宣告：野兽伤人这一咒诅被彻底解除（参利未记26:22）。这也与犹太拉比围绕利未记26章的争论相呼应。
+**学界的另一种声音。** 2018年，威斯敏斯特神学院（加州）的旧约学者 Joshua Van Ee 在《圣经文学期刊》（JBL）发表〈作为夸张式祝福的狼与羊羔〉一文，从另一个方向质疑“伊甸复原”的解释。他认为，野兽在经文中不仅是“和平”，更像是被驯服，重心在于人的安全；而经文本身没有说人类恢复素食，古代近东与旧约中也缺乏足以确认“乐园动物和平”暗指的文本。因而，这幅图景或许不是伊甸的重现，而是以夸张的诗意宣告：野兽伤人这一咒诅被彻底解除（参利未记26:22）。这也与犹太拉比围绕利未记26章的争论相呼应。
 
 **怎样评估？** 把这些意见放在一起，有几点可以说得比较肯定：
 
-- **纯属灵寓意的读法已少有人坚持。** 主流注释家的理由正如 Oswalt 所说：文本没有给出寓意的钥匙。福音确实使仇敌和好（以弗所书2:14–16），但这是新约的应用，不能代替以赛亚的原意。
+- **纯属灵寓意的读法，理由并不充分。** 正如 Oswalt 所说：文本没有给出寓意的钥匙。福音确实使仇敌和好（以弗所书2:14–16），但这是新约的应用，不能代替以赛亚的原意。
 - **基督教各派解经家共享同一个前提。** 和平源于那位公义君王的统治（3–5节），根基是“认识耶和华的知识要充满遍地”（9节）。分歧不在和平从哪里来，而在和平的范围与样式。
-- **真正的分歧在于动物细节要按字面推到多远。** Motyer 一派看重以赛亚书自身的框架：65:17–25 的“新天新地”几乎原样重述了11章的异象，65:25 还加上了对创世记3章的回应。Brevard Childs 在他的《旧约文库》注释中也指出，65章的新创造是有意与11章的弥赛亚盼望相对应的。Oswalt 一派则提醒，这毕竟是诗，不宜读成一份末世动物学的说明书。
-- **多数福音派注释家都看到“已然”与“未然”两个层次。** 这盼望在基督第一次降临、福音拆毁隔断的墙时已经开始，要到新天新地才完全实现。
+- **真正的分歧在于动物细节要按字面推到多远。** Motyer 一派看重以赛亚书自身的框架：65:17 起描写“新天新地”，到了65:25，又把11章的异象浓缩成一节重述，并加上了对创世记3章的回应。Brevard Childs 在他的《旧约文库》注释中也指出，65章的新创造是有意与11章的弥赛亚盼望相对应的。Oswalt 一派则提醒，这毕竟是诗，不宜读成一份末世动物学的说明书。
+- **这盼望有“已然”与“未然”两个层次。** 按新约的眼光，它在基督第一次降临、福音拆毁隔断的墙时已经开始，要到新天新地才完全实现。
 
 综合来看，比较稳妥的结论或许是：狼与羊羔是诗的语言，但它所指向的不只是人内心的平安，而是一个包括受造界在内的真实更新，罗马书8章正是新约对此的确认。至于将来的狮子究竟吃什么，以赛亚没有给我们一份菜单，我们也不必替他写。
 
@@ -174,11 +174,11 @@ translationId: israeli-stamps-isaiah-hope
 
 **一句“不存在”的经文。** 英语世界常说“狮子与羊羔同卧”（the lion shall lie down with the lamb），很多人以为出自圣经。其实以赛亚书11:6说的是“豺狼与绵羊羔同居”；“狮子与羊羔”是后人把不同画面融合在一起的说法。这枚邮票反倒比流行的记忆更贴近原文。
 
-**一位画了六十多遍的画家。** 19世纪美国的贵格会画家、传道人 Edward Hicks（爱德华·希克斯）以这段经文为题，反复画了一系列题为《和平的国度》（The Peaceable Kingdom）的作品，据统计有六十余幅。画面前景是狮、豹、狼、牛与孩子同在，背景常常是贵格会领袖威廉·佩恩（William Penn）与原住民莱纳佩人立约的场景。对希克斯来说，以赛亚的异象不是遥远的未来，而是信徒在今天就应当操练的和好。有意思的是，他晚年的版本里动物的神情越来越疲惫紧张，许多评论者认为这反映了他目睹贵格会内部分裂时的痛苦。
+**一位画了六十多遍的画家。** 19世纪美国的贵格会画家、传道人 Edward Hicks（爱德华·希克斯）以这段经文为题，反复画了一系列题为《和平的国度》（The Peaceable Kingdom）的作品，据统计有六十余幅。画面前景是狮、豹、狼、牛与孩子同在，背景常常是贵格会领袖威廉·佩恩（William Penn）与原住民莱纳佩人立约的场景。对希克斯来说，以赛亚的异象不是遥远的未来，而是信徒在今天就应当操练的和好。有意思的是，动物的姿态在不同版本里不断变化。1840年代中期的画作里常有两头豹子：一头温顺地伏卧，另一头却弓着背低吼。有学者认为，这反映了弥合贵格会的分裂、使教友彼此和睦是何等艰难。
 
 ![Edward Hicks约1834年的油画《和平的国度》：儿童与猛兽和平共处，背景中威廉·佩恩与原住民会面](/images/israeli-stamps-isaiah-hope/hicks-peaceable-kingdom-1834.webp)
 
-*图：Edward Hicks，《和平的国度》（The Peaceable Kingdom），约1834年。美国国家美术馆（National Gallery of Art）藏；[馆藏及开放获取说明](https://www.nga.gov/artworks/59908-peaceable-kingdom)，公共领域；本站将馆藏图缩小并转为 WebP。此幅为较早期的版本，并非文中提到的晚期画作。*
+*图：Edward Hicks，《和平的国度》（The Peaceable Kingdom），约1834年。美国国家美术馆（National Gallery of Art）藏；[馆藏及开放获取说明](https://www.nga.gov/artworks/59908-peaceable-kingdom)，公共领域；本站将馆藏图缩小并转为 WebP。此幅早于文中提到的1840年代画作。*
 
 ## 结语：一个没有过时的问题
 
@@ -196,15 +196,20 @@ translationId: israeli-stamps-isaiah-hope
 ## 资料来源
 
 - [The Bible Odyssey on Israeli Stamps](https://www.juliantrubin.com/biblestamps.html)：1962年节期邮票的设计者、发行日期与铭文，以及1960—1963年系列主题
+- [Israel 1961（StampWorld）](https://stampworld.com/en/stamps/Israel/Postage%20stamps/1960-1969?year=1961)：1961年“以色列的英雄”三枚邮票
 - [Postage stamps and postal history of Israel（Wikipedia）](https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Israel)：以色列首套邮票与边纸传统
 - [The Interpretation of Isaiah 11:6-9（Brian Collins）](https://exegesisandtheology.com/2024/02/26/the-interpretation-of-isaiah-116-9/)：Oswalt（NICOT 1:283）、House、Motyer 的相关论述与资料整理
 - [The Carnivorous Nature and Suffering of Animals（Creation.com）](https://creation.com/en/articles/the-carnivorous-nature-and-suffering-of-animals)：Motyer 论以赛亚书的“伊甸”元素
 - [The Significance of Creation in the Book of Isaiah（JETS 59/3, 2016）](https://etsjets.org/wp-content/uploads/2016/09/files_JETS-PDFs_59_59-3_JETS_59-3_449-471_Wardlaw.pdf)：Childs 论65章与11章的对应
-- [Wolf and Lamb as Hyperbolic Blessing（JBL 137/2, 2018）](https://scholarlypublishingcollective.org/sblpress/jbl/article/137/2/319/179075/Wolf-and-Lamb-as-Hyperbolic-Blessing-Reassessing)：反对“伊甸复原”读法的论文摘要
-- [The wolf shall lay down with the lamb（Puritan Board）](https://puritanboard.com/threads/the-wolf-shall-lay-down-with-the-lamb.19956/)：加尔文以赛亚书注释相关段落的英译引文
+- [Wolf and Lamb as Hyperbolic Blessing（JBL 137/2, 2018）](https://scholarlypublishingcollective.org/sblpress/jbl/article/137/2/319/179075/Wolf-and-Lamb-as-Hyperbolic-Blessing-Reassessing)：Joshua Van Ee 论文；[摘要见 Project MUSE](https://muse.jhu.edu/article/699577/summary)
+- [The wolf shall lay down with the lamb（Puritan Board）](https://puritanboard.com/threads/the-wolf-shall-lay-down-with-the-lamb.19956/)：加尔文相关段落的英译引文
+- [Calvin, Commentary on Isaiah 11（CCEL）](https://www.ccel.org/ccel/calvin/comment3/comm_vol13/htm/xviii.htm)：加尔文论受造界的恢复与先知的主要意思
+- [Matthew Poole’s Commentary, Isaiah 11（Bible Hub）](https://biblehub.com/commentaries/poole/isaiah/11.htm)：Poole 的属灵读法
 - [Nature and Miracles（Yeshivat Har Etzion）](https://etzion.org.il/en/philosophy/great-thinkers/rambam/nature-and-miracles)：迈蒙尼德《列王律》12:1 与拉阿瓦德的反驳
-- [The Nature of the World in Future Times（OU Torah）](https://outorah.org/p/84848)：《西弗拉》中两位拉比关于利未记26:6 的争论
-- [Chartres Cathedral: Romanesque Stained Glass](https://www.chartres-csm.org/en/the-cathedral/the-romanesque-cathedral/the-romanesque-stained-glass-windows/)：《耶西之树》彩绘玻璃的年代、地点与图像传统
+- [The Nature of the World in Future Times（OU Torah）](https://outorah.org/p/84848)：《西弗拉》中两位拉比关于利未记26:6 的争论，以及拉阿瓦德批注的解释
+- [Chartres Cathedral: Romanesque Stained Glass](https://www.chartres-csm.org/en/the-cathedral/the-romanesque-cathedral/the-romanesque-stained-glass-windows/)：《耶西之树》彩绘玻璃的位置与色彩
+- [Stained glass windows of Chartres Cathedral（Wikipedia）](https://en.wikipedia.org/wiki/Stained_glass_windows_of_Chartres_Cathedral)：《耶西之树》彩绘玻璃的年代与图像内容
 - [Getty Research Institute 藏《基督教寓意图集》1571年版扫描本](https://commons.wikimedia.org/wiki/File:Emblemes,_ov,_Devises_chrestiennes_%28IA_emblemesovdevise00mont%29.pdf)：Montenay 第48幅《盟约完成》原书页
 - [Foedere perfecto 法文诗歌原文（DBNL）](https://www.dbnl.org/tekst/mont022cent01_01/mont022cent01_01_0051.php)：核对基督召聚犹太人与希腊人等诗句
+- [The Peaceable Kingdom（Colonial Williamsburg）](https://emuseum.colonialwilliamsburg.org/objects/58478/the-peaceable-kingdom)：希克斯1840年代画作中的两头豹子与贵格会分裂
 - 经文引自和合本；希伯来文据邮票边纸原文

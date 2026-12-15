@@ -5,7 +5,7 @@ description: "Isaiah’s vision of peace on three Israeli stamps from 1962: the 
 pubDate: 2026-12-16
 section: scripture
 tags: ["Isaiah", "Messianic Prophecy", "Bible and Art", "Israeli Stamps", "History and Culture"]
-draft: true
+draft: false
 translationId: israeli-stamps-isaiah-hope
 ---
 
@@ -37,12 +37,12 @@ The set was issued on September 5, 1962, and designed by C. Menusy and Ch. Ornan
 
 Look closely and you will see a tiny line of Hebrew running vertically beside each picture: <bdi dir="rtl" lang="he">מועדים לשמחה תשכ״ג</bdi>. The first two words, *Moadim le-simcha*, are a greeting that Jews exchange at festival time: “May the festivals bring you joy.” The last, <bdi dir="rtl" lang="he">תשכ״ג</bdi>, is the Jewish year 5723. Since the Jewish year begins in the autumn, these stamps were really a New Year’s card addressed to the whole nation.
 
-In those years the series drew mostly on the people and stories of the Bible:
+In those years the series kept to a clear theme, the Bible and the history of the Jewish people:
 
 | Jewish year | Issued | Theme |
 | --- | --- | --- |
 | 5721 | 1960 | The first three kings of Israel: Saul, David, and Solomon |
-| 5722 | 1961 | Heroes of Israel, beginning with Samson |
+| 5722 | 1961 | Heroes of Israel: Samson, Judah Maccabee, and Bar Kokhba |
 | 5723 | 1962 | Isaiah’s vision (this set) |
 | 5724 | 1963 | The prophet Jonah |
 
@@ -84,7 +84,7 @@ If we had only the stamps, we might easily take this passage for a pastoral poem
 
 Then chapter 11 turns our eyes to a different stump. Assyria’s forest will fall and not rise again, but the stump of Jesse is going to sprout. Jesse was the father of King David, an ordinary man of Bethlehem. The prophet might have said “a descendant of David.” He says “the stock of Jesse” instead, as though the dynasty had been cut back to its humble beginnings and had not even its royal name left. And out of this stump, which looks quite dead, comes a tender shoot.
 
-This prophecy of stump and shoot became a favorite subject of Christian art, known as the Tree of Jesse. In the twelfth-century stained glass at Chartres Cathedral in France, Jesse lies at the root, and the branches climb through the royal line of David until they come to Christ. There are no peaceful animals in this picture. It gives the Christian answer to the deeper question behind the whole vision: **Who is the King who will do justice and bring peace?**
+This prophecy of stump and shoot became a favorite subject of Christian art, known as the Tree of Jesse. In the twelfth-century stained glass at Chartres Cathedral in France, Jesse lies at the root, and the branches climb through the kings of Judah and the Virgin Mary until they come to Christ. There are no peaceful animals in this picture. It gives the Christian answer to the deeper question behind the whole vision: **Who is the King who will do justice and bring peace?**
 
 ![The twelfth-century Tree of Jesse window at Chartres Cathedral: branches rising from Jesse lead through the royal line of David to Christ](/images/israeli-stamps-isaiah-hope/chartres-tree-of-jesse.webp)
 
@@ -104,9 +104,9 @@ That little word “for” tells us where the peace comes from. The beasts have 
 
 Jews and Christians both treasure this passage, but they do not read it in the same way. Put the two readings side by side, and each becomes clearer.
 
-**The Jewish tradition: the messianic age, and the question of metaphor.** Jews have generally read Isaiah 11 as a prophecy of the Messiah. An anointed king will arise from the house of David and bring justice and peace. As for the wolf and the lamb, Maimonides, the most influential Jewish scholar of the Middle Ages, argued in his *Mishneh Torah* (Laws of Kings 12:1) that they are a figure of speech. We are not to suppose that the order of nature will change when the Messiah comes. The wolf and the leopard stand for the nations that have oppressed Israel, and Israel will then live among them in safety.
+**The Jewish tradition: the messianic age, and the question of metaphor.** Jews have generally read Isaiah 11 as a prophecy of the Messiah. An anointed king will arise from the house of David and bring justice and peace. As for the wolf and the lamb, Maimonides, the most influential Jewish scholar of the Middle Ages, argued in his *Mishneh Torah* (Laws of Kings 12:1) that they are a figure of speech. We are not to suppose that the order of nature will change when the Messiah comes. The wolf and the leopard stand for the wicked among the Gentiles who have preyed on Israel. In that day they will turn to the true faith and rob and destroy no more, and Israel will live among them in safety.
 
-But this was never the last word in Judaism. Long before, in the rabbinic work called the *Sifra*, two rabbis had debated God’s promise in Leviticus 26:6, “I will remove evil animals out of the land.” One said that the dangerous beasts would be taken away. The other said that they would be tamed and do no more harm, and he cited Isaiah 11:6 in support. Maimonides’s own contemporary, the Raavad, quoted the same verse of Leviticus against him in his critical notes, objecting that such a promise could not be treated as mere metaphor.
+But this was never the last word in Judaism. Long before, in the rabbinic work called the *Sifra*, two rabbis had debated God’s promise in Leviticus 26:6, “I will remove evil animals out of the land.” One said that the dangerous beasts would be taken away. The other said that they would be tamed and do no more harm, and he cited Isaiah 11:6 in support. Maimonides’s own contemporary, the Raavad, answered him in his critical notes with a single question: is it not written in the Torah, “I will remove evil animals out of the land”? He did not stop to explain. He is usually taken to mean that a promise in the Torah must be read literally, as speaking of real beasts, and cannot be turned into a figure of speech. Some have gone further and concluded that he expected the very nature of the animals to change.
 
 **The Christian tradition: the Branch who has already come.** The New Testament writers identify the shoot from Jesse’s stump as Jesus. There are several clues:
 
@@ -116,9 +116,9 @@ But this was never the last word in Judaism. Long before, in the rabbinic work c
 
 When it comes to the peace among the animals, Christians have read the passage in roughly three ways. Among modern commentators on Isaiah, John Oswalt and Alec Motyer are good representatives of the discussion.
 
-**The first reading: a spiritual allegory.** This was the prevailing view among many Reformed and Puritan interpreters after the Reformation. Calvin granted that the prophet speaks of peace between wild and tame animals, but he held that Isaiah “chiefly means” that “the people of Christ will have no disposition to do injury, no fierceness or cruelty.” Once they were like lions and leopards; now they will be like sheep and lambs. The Puritan commentator Matthew Poole was blunter. He dismissed the literal sense as “a gross and vain conceit of some Jews.” The passage, he said, must be taken spiritually, of fierce men made gentle by the gospel, as when Saul became Paul.
+**The first reading: a spiritual allegory.** This was the prevailing view among many Reformed and Puritan interpreters after the Reformation. Calvin himself is richer than the label suggests. The savagery of the beasts, he says, comes from the disorder that human sin brought into the world, and since Christ came to take away the curse, it is only fitting that he should restore the harmony there was at first. But what the prophet “chiefly means,” Calvin thinks, concerns people. Those who belong to Christ will have “no disposition to do injury.” Once they were like lions and leopards; now they will be like sheep and lambs. The Puritan commentator Matthew Poole was blunter. He dismissed the literal sense as “a gross and vain conceit of some Jews.” The passage must be understood “spiritually and metaphorically,” of fierce men made gentle by the gospel. Saul who became Paul is one example, and the jailer in Acts 16 is another.
 
-This way of reading was not confined to commentaries. The sixteenth-century French Protestant writer Georgette de Montenay included in her *Emblemes ou devises chrestiennes* an engraving entitled *Foedere perfecto*, “the covenant accomplished.” A lion, a wolf, and a lamb feed peacefully together around a bundle of fodder, while in the distance there are figures in the rain. The French verse below moves from these unlikely companions to Jews, Greeks, and other peoples, and declares that God has gathered them together through Christ. Here the stress falls on **Jew and Gentile reconciled by the gospel**, rather than simply on violent people becoming gentle.
+This way of reading was not confined to commentaries. The sixteenth-century French Protestant writer Georgette de Montenay included in her *Emblemes ou devises chrestiennes* an engraving entitled *Foedere perfecto*, “the covenant accomplished.” A lion, a wolf, and a lamb feed peacefully together around a bundle of fodder, while in the distance a few people stand at the foot of a hill, beside a cloud pouring down rain. The French verse below moves from these unlikely companions to “the Jew, the Greek, the gentle, the vicious,” and declares that through Christ God gathers them all to the true feast. Violent people made gentle still have their place here, but the picture is larger: **Jew and Gentile, born again through the gospel, are made one.**
 
 ![A page from Georgette de Montenay’s book of emblems, 1571: a lion, a wolf, and a lamb eating together, with a French poem below](/images/israeli-stamps-isaiah-hope/montenay-foedere-perfecto-1571.webp)
 
@@ -126,7 +126,7 @@ This way of reading was not confined to commentaries. The sixteenth-century Fren
 
 The picture recalls what Paul says of Christ: “he is our peace,” who has broken down the wall that divided us (Ephesians 2:14–16). Still, **a Christian emblem of the sixteenth century can show us how later believers applied Isaiah’s vision. It cannot by itself settle what the prophet meant in the eighth century BC.**
 
-Most modern evangelical commentators have reservations about the allegorical reading. Oswalt’s criticism is typical. If each animal is made to stand for some spiritual condition in human beings, he complains of “the absence in the text of any controls upon the process,” and everything comes to depend on the ingenuity of the interpreter. He contrasts this with the Song of the Vineyard in Isaiah 5. There the prophet tells us outright that “the vineyard of Yahweh of Armies is the house of Israel.” In chapter 11 he tells us nothing of the kind.
+A good many modern evangelical commentators have reservations about the allegorical reading, and Oswalt puts the case well. If each animal is made to stand for some spiritual condition in human beings, the trouble is “the absence in the text of any controls upon the process.” Everything comes to depend on the ingenuity of the interpreter. He contrasts this with the Song of the Vineyard in Isaiah 5. There the prophet tells us outright that “the vineyard of Yahweh of Armies is the house of Israel.” In chapter 11 he tells us nothing of the kind.
 
 **The second reading: a real renewal of creation.** Motyer speaks for this side. “There is an ‘Edenic’ element in Isaiah’s thinking,” he writes. Nature itself will be changed. He finds in verses 6 to 8 three aspects of the renewed creation:
 
@@ -138,14 +138,14 @@ Motyer is not alone in this. Others who take the same view often point to Hosea 
 
 **The third reading: an image, but one that takes in the whole world.** Oswalt himself takes a middle road. He allows that a literal fulfillment is possible. But eating meat is basic to what a lion is, and so a literal fulfillment would require “a basic alteration of the lion’s nature.” He thinks it more likely that the prophet is using an extended figure to make one large point: under the Messiah’s rule, the fears that go with insecurity, danger, and evil will be taken away. Oswalt is careful to add that this holds “not only for the individual but for the world as well,” and he cites Romans 8:19–21. Paul House, in the Mentor Commentary, stands close to him. The passage was not written to tell us what animals will eat at the end of time. It was written to give Isaiah’s hearers, and us, a set of pictures that comfort and challenge.
 
-**A different voice from critical scholarship.** In 2018 the *Journal of Biblical Literature* published an article called “Wolf and Lamb as Hyperbolic Blessing,” which questions the “return to Eden” from another direction. The author argues that the wild animals in the text are not so much at peace as tamed, and that the real concern is human safety. The passage does not say that people will go back to eating only plants. Nor, the author contends, are there enough parallels in the Old Testament or the ancient Near East to prove an allusion to peace among the animals in paradise. On this view the scene may not be Eden restored. It is poetic hyperbole, announcing that the curse of savage beasts (compare Leviticus 26:22) has been wholly removed. That brings us back, interestingly enough, to the rabbis and their debate over Leviticus 26.
+**Another scholarly voice.** In 2018 Joshua Van Ee, an Old Testament scholar at Westminster Seminary California, published an article in the *Journal of Biblical Literature* called “Wolf and Lamb as Hyperbolic Blessing,” which questions the “return to Eden” from another direction. He argues that the wild animals in the text are not merely at peace but tamed, and that the real concern is human safety. The passage does not say that people will go back to eating only plants. Nor, he contends, does anything in the Old Testament or the ancient Near East come close enough to prove an allusion to peace among the animals in paradise. On this view the scene may not be Eden restored. It is poetic hyperbole, announcing that the curse of savage beasts (compare Leviticus 26:22) has been wholly removed. That brings us back, interestingly enough, to the rabbis and their debate over Leviticus 26.
 
 **What should we make of all this?** When we lay these views side by side, a few things can be said with some confidence:
 
-- **Few today defend a purely spiritual allegory.** The main reason is the one Oswalt gives: the text supplies no key to the allegory. The gospel does reconcile enemies (Ephesians 2:14–16), but that is the New Testament’s application of the hope. It cannot stand in for Isaiah’s own meaning.
+- **The case for a purely spiritual allegory is weak.** The reason is the one Oswalt gives: the text supplies no key. The gospel does reconcile enemies (Ephesians 2:14–16), but that is the New Testament’s application of the hope. It cannot stand in for Isaiah’s own meaning.
 - **The Christian interpreters start from common ground.** Peace comes from the reign of the righteous King (verses 3–5), and its foundation is that “the earth will be full of the knowledge of Yahweh” (verse 9). They do not disagree about where the peace comes from. They disagree about how far it extends and what form it takes.
-- **The real question is how literally to press the details about the animals.** Motyer’s side looks to the shape of Isaiah’s own book. The “new heavens and new earth” of 65:17–25 repeat the vision of chapter 11 almost word for word, and 65:25 adds an echo of Genesis 3. Brevard Childs, in his Old Testament Library commentary, also points out that the new creation of chapter 65 deliberately answers to the messianic hope of chapter 11. Oswalt’s side reminds us that this is, after all, poetry, and ought not to be read as a handbook of zoology for the end times.
-- **Most evangelical commentators see both an “already” and a “not yet.”** The hope began to be fulfilled when Christ first came and the gospel broke down the dividing wall. It will be complete only in the new heavens and the new earth.
+- **The real question is how literally to press the details about the animals.** Motyer’s side looks to the shape of Isaiah’s own book. Isaiah 65:17 begins to describe “new heavens and a new earth,” and 65:25 gathers up the vision of chapter 11 in a single verse, adding an echo of Genesis 3. Brevard Childs, in his Old Testament Library commentary, likewise holds that the new creation of chapter 65 is intentionally identified with the messianic hope of chapter 11. Oswalt’s side reminds us that this is, after all, poetry, and ought not to be read as a handbook of zoology for the end times.
+- **The hope has both an “already” and a “not yet.”** Seen from the New Testament, it began to be fulfilled when Christ first came and the gospel broke down the dividing wall. It will be complete only in the new heavens and the new earth.
 
 Taking everything together, perhaps the safest conclusion is this. The wolf and the lamb are the language of poetry, but what they point to is more than peace of heart. It is a real renewal that takes in creation itself, and Romans 8 confirms it. As for what the lions will eat, Isaiah has not left us a menu, and we need not write one for him.
 
@@ -175,11 +175,11 @@ The hope did not begin or end with three stamps in 1962. Isaiah’s words have l
 
 **The verse that isn’t there.** People often speak of the day when “the lion shall lie down with the lamb,” and many suppose that they are quoting the Bible. What Isaiah 11:6 actually says is that the *wolf* will live with the lamb. The lion and the lamb are a later blending of separate images. On this point the little stamp is more faithful to the text than popular memory is.
 
-**The man who painted it more than sixty times.** Edward Hicks, a nineteenth-century American painter and Quaker preacher, returned to this passage again and again. More than sixty versions of his *Peaceable Kingdom* are known. In the foreground a lion, a leopard, a wolf, and an ox keep company with children. In the background, often, the Quaker leader William Penn is making his treaty with the Lenape people. For Hicks, Isaiah’s vision was not only something for a distant future. It was a peace that believers ought to be practicing today. It is telling that in his later versions the animals look more and more weary and tense. Many critics see in their faces his grief over the division he had witnessed among the Quakers themselves.
+**The man who painted it more than sixty times.** Edward Hicks, a nineteenth-century American painter and Quaker preacher, returned to this passage again and again. More than sixty versions of his *Peaceable Kingdom* are known. In the foreground a lion, a leopard, a wolf, and an ox keep company with children. In the background, often, the Quaker leader William Penn is making his treaty with the Lenape people. For Hicks, Isaiah’s vision was not only something for a distant future. It was a peace that believers ought to be practicing today. The animals themselves kept changing from one version to the next. In the middle of the 1840s he began to paint two leopards. One lies down quietly; the other arches its back and growls. Scholars have seen in the pair how hard it was to heal the division among the Quakers and bring his fellow Friends to peace.
 
 ![Edward Hicks, Peaceable Kingdom, about 1834: children and wild beasts at peace together, with William Penn meeting Native Americans in the background](/images/israeli-stamps-isaiah-hope/hicks-peaceable-kingdom-1834.webp)
 
-*Edward Hicks, Peaceable Kingdom, about 1834. National Gallery of Art, Washington; [collection page and open-access information](https://www.nga.gov/artworks/59908-peaceable-kingdom), public domain; reduced in size and converted to WebP for this site. This is an earlier version, not one of the late paintings mentioned above.*
+*Edward Hicks, Peaceable Kingdom, about 1834. National Gallery of Art, Washington; [collection page and open-access information](https://www.nga.gov/artworks/59908-peaceable-kingdom), public domain; reduced in size and converted to WebP for this site. This version is earlier than the paintings of the 1840s mentioned above.*
 
 ## A Question That Has Not Gone Out of Date
 
@@ -196,15 +196,19 @@ Three small pieces of paper, more than sixty years old, carry a hope that is twe
 ## Sources
 
 - [The Bible Odyssey on Israeli Stamps](https://www.juliantrubin.com/biblestamps.html): designers, date of issue, and inscriptions of the 1962 festival stamps, and the themes of the series from 1960 to 1963
+- [Israel 1961 (StampWorld)](https://stampworld.com/en/stamps/Israel/Postage%20stamps/1960-1969?year=1961): the three “Heroes of Israel” stamps of 1961
 - [Postage stamps and postal history of Israel (Wikipedia)](https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Israel): Israel’s first stamps and the tradition of tabs
 - [The Interpretation of Isaiah 11:6-9 (Brian Collins)](https://exegesisandtheology.com/2024/02/26/the-interpretation-of-isaiah-116-9/): Oswalt (NICOT 1:283), House, Motyer, and Poole
 - [The Carnivorous Nature and Suffering of Animals (Creation.com)](https://creation.com/en/articles/the-carnivorous-nature-and-suffering-of-animals): Motyer on the “Edenic” element in Isaiah
 - [The Significance of Creation in the Book of Isaiah (JETS 59/3, 2016)](https://etsjets.org/wp-content/uploads/2016/09/files_JETS-PDFs_59_59-3_JETS_59-3_449-471_Wardlaw.pdf): Childs on the relation between chapters 65 and 11
-- [Wolf and Lamb as Hyperbolic Blessing (JBL 137/2, 2018)](https://scholarlypublishingcollective.org/sblpress/jbl/article/137/2/319/179075/Wolf-and-Lamb-as-Hyperbolic-Blessing-Reassessing): abstract of the article questioning the “return to Eden”
-- [The wolf shall lay down with the lamb (Puritan Board)](https://puritanboard.com/threads/the-wolf-shall-lay-down-with-the-lamb.19956/): English quotations from Calvin’s commentary on Isaiah
+- [Wolf and Lamb as Hyperbolic Blessing (JBL 137/2, 2018)](https://scholarlypublishingcollective.org/sblpress/jbl/article/137/2/319/179075/Wolf-and-Lamb-as-Hyperbolic-Blessing-Reassessing): Joshua Van Ee’s article; [abstract at Project MUSE](https://muse.jhu.edu/article/699577/summary)
+- [Calvin, Commentary on Isaiah 11 (CCEL)](https://www.ccel.org/ccel/calvin/comment3/comm_vol13/htm/xviii.htm): on the restoration of creation and the prophet’s chief meaning
+- [Matthew Poole’s Commentary, Isaiah 11 (Bible Hub)](https://biblehub.com/commentaries/poole/isaiah/11.htm): Poole’s spiritual reading
 - [Nature and Miracles (Yeshivat Har Etzion)](https://etzion.org.il/en/philosophy/great-thinkers/rambam/nature-and-miracles): Maimonides, Laws of Kings 12:1, and the Raavad’s objection
-- [The Nature of the World in Future Times (OU Torah)](https://outorah.org/p/84848): the two rabbis in the *Sifra* on Leviticus 26:6
-- [Chartres Cathedral: Romanesque Stained Glass](https://www.chartres-csm.org/en/the-cathedral/the-romanesque-cathedral/the-romanesque-stained-glass-windows/): date, location, and tradition of the Tree of Jesse window
+- [The Nature of the World in Future Times (OU Torah)](https://outorah.org/p/84848): the two rabbis in the *Sifra* on Leviticus 26:6, and the Raavad’s note
+- [Chartres Cathedral: Romanesque Stained Glass](https://www.chartres-csm.org/en/the-cathedral/the-romanesque-cathedral/the-romanesque-stained-glass-windows/): the Tree of Jesse window in its setting
+- [Stained glass windows of Chartres Cathedral (Wikipedia)](https://en.wikipedia.org/wiki/Stained_glass_windows_of_Chartres_Cathedral): date and subject of the window
 - [Emblemes ou devises chrestiennes, 1571, Getty Research Institute copy](https://commons.wikimedia.org/wiki/File:Emblemes,_ov,_Devises_chrestiennes_%28IA_emblemesovdevise00mont%29.pdf): the original page of Montenay’s emblem 48
 - [French text of Foedere perfecto (DBNL)](https://www.dbnl.org/tekst/mont022cent01_01/mont022cent01_01_0051.php): the lines on Christ gathering Jews, Greeks, and others
+- [The Peaceable Kingdom (Colonial Williamsburg)](https://emuseum.colonialwilliamsburg.org/objects/58478/the-peaceable-kingdom): Hicks’s two leopards of the 1840s and the Quaker division
 - Scripture quotations are from the World English Bible (WEB), public domain, except where noted. The Hebrew follows the tabs of the stamps.
