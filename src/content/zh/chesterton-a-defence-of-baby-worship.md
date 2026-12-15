@@ -4,6 +4,7 @@ description: 每来一个孩子，万物便重造一遍，宇宙又一次受审�
 urlName: chesterton-a-defence-of-baby-worship
 pubDate: '2026-12-12'
 section: literature
+translationId: chesterton-a-defence-of-baby-worship
 tags:
 - 切斯特顿
 - 随笔
