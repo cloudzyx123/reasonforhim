@@ -149,7 +149,7 @@ content:
     filename:
       template: "{fields.urlName}.md"
       field: false
-    exclude: [chesterton-a-defence-of-baby-worship.md, ai-faith-john-lennox.md, sam-kamaleson-street-testimony.md, how-can-you-say-only-one-true-faith.md, tea-at-four.md, israeli-stamps-isaiah-hope.md, satirical-poem-modern-people-creed-steve-turner.md, science-faith-dialogue.md, larry-sanger-christian-testimony.md, how-404-pages-became-an-exhibition.md, george-macdonald-baby-poem.md]
+    exclude: [a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md, chesterton-a-defence-of-baby-worship.md, ai-faith-john-lennox.md, sam-kamaleson-street-testimony.md, how-can-you-say-only-one-true-faith.md, tea-at-four.md, israeli-stamps-isaiah-hope.md, satirical-poem-modern-people-creed-steve-turner.md, science-faith-dialogue.md, larry-sanger-christian-testimony.md, how-404-pages-became-an-exhibition.md, george-macdonald-baby-poem.md]
     operations:
       rename: false
       delete: false
@@ -469,6 +469,96 @@ content:
         options:
           format: markdown
 
+  - name: kid_asks_article
+    label: 一个孩子问：父母不信耶稣，能去天堂吗（精排保护）
+    type: file
+    path: src/content/zh/a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md
+    format: yaml-frontmatter
+    operations:
+      create: false
+      rename: false
+      delete: false
+    fields:
+      - name: urlName
+        component: url_name
+        readonly: true
+      - name: title
+        component: article_title
+      - name: description
+        component: article_description
+      - name: coverImage
+        component: article_cover
+      - name: coverAlt
+        component: article_cover_alt
+      - name: pubDate
+        component: publication_date
+      - name: updatedDate
+        component: updated_date
+      - name: section
+        component: article_section
+      - name: tags
+        component: article_tags
+      - name: draft
+        component: article_draft
+      - name: attribution
+        component: article_attribution
+      - name: series
+        component: article_series
+      - name: translationId
+        component: translation_id
+      - name: body
+        type: code
+        label: 正文（精排保护）
+        description: 此文含自定义图注排版，正文在此只读。需修订正文时请交给桌面博文发布助手；本页可调整摘要、标签及草稿状态。
+        readonly: true
+        options:
+          format: markdown
+
+  - name: kid_asks_article_en
+    label: A Child Asks（英文，精排保护）
+    type: file
+    path: src/content/en/a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md
+    format: yaml-frontmatter
+    operations:
+      create: false
+      rename: false
+      delete: false
+    fields:
+      - name: urlName
+        component: url_name
+        readonly: true
+      - name: title
+        component: article_title
+      - name: description
+        component: article_description
+      - name: coverImage
+        component: article_cover
+      - name: coverAlt
+        component: article_cover_alt
+      - name: pubDate
+        component: publication_date
+      - name: updatedDate
+        component: updated_date
+      - name: section
+        component: article_section
+      - name: tags
+        component: article_tags
+      - name: draft
+        component: article_draft
+      - name: attribution
+        component: article_attribution
+      - name: series
+        component: article_series
+      - name: translationId
+        component: translation_id
+      - name: body
+        type: code
+        label: 正文（精排保护）
+        description: 此文含自定义图注排版，正文在此只读。需修订正文时请交给桌面博文发布助手；本页可调整摘要、标签及草稿状态。
+        readonly: true
+        options:
+          format: markdown
+
   - name: lennox_article
     label: AI 与伦诺克斯（精排保护）
     type: file
@@ -698,7 +788,7 @@ content:
     path: src/content/en
     format: yaml-frontmatter
     subfolders: false
-    exclude: [tea-at-four.md, sam-kamaleson-street-testimony.md]
+    exclude: [a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md, tea-at-four.md, sam-kamaleson-street-testimony.md]
     filename:
       template: "{fields.urlName}.md"
       field: false
