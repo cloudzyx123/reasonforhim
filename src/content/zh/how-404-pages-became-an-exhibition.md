@@ -5,6 +5,7 @@ description: 一组随机出现的 404 页面，为什么又排成一场有次�
 coverImage: /images/how-404-pages-became-an-exhibition/cover.webp
 coverAlt: 空坟墓夹在两个「4」之间组成 404，旁边写着「十五种『找不到』」
 pubDate: 2026-12-11
+updatedDate: 2026-12-16
 section: literature
 tags:
   - 失落与寻见
@@ -13,6 +14,7 @@ tags:
   - 帕斯卡
   - C. S. 路易斯
 draft: false
+translationId: how-404-pages-became-an-exhibition
 ---
 ![空坟墓夹在两个「4」之间组成 404，旁边写着「十五种『找不到』」](/images/how-404-pages-became-an-exhibition/cover.webp)
 
@@ -30,7 +32,7 @@ draft: false
 
 我并不是第一个认真对待 404 页面的人。
 
-旅居伦敦的数字艺术家 Shinji Toya 曾策划一场名为《Ways of Going 404》的线上导览，从修辞、短暂性与空间感的角度重新思考 404。他邀请观众不仅观看精心设计的错误页面，也去访问那些早已失效、再也打不开的网址。他还预言，终有一天，这场导览自己的页面也会失效，它将成为一次对「互联网被遗忘之地」的巡礼。[^toya]
+旅居伦敦的数字艺术家 Shinji Toya 曾策划一场名为《Ways of Going 404》的线上导览，从修辞、短暂性与空间感的角度重新思考 404。他邀请观众不仅观看精心设计的错误页面，也去访问那些早已失效、再也打不开的网址。他还设想，也许有一天，这场导览自己的页面也会失效，到那时，它就成了一次对「互联网被遗忘之地」的巡礼。[^toya]
 
 2021 年，David Schmudde 的《Gallery 404》则展示了二十多年来的网络艺术作品今天在网上的真实模样：插件缺失，链接断裂，网址失效。他没有修复它们，而是让损毁本身被看见。他说，数字作品复制起来轻而易举，保存却极其困难。[^schmudde]那些原本属于未来的艺术，如今竟也成了需要保存的遗迹。古老的文明有它的废墟，数字文明也不例外。
 
@@ -60,7 +62,7 @@ draft: false
 
 *图：No. 08 安静的房间。[走进这一页 →](/zh/404/?variant=14&from=lost-and-found)*
 
-他在《思想录》里说：「人的一切不幸都来自一件事：不懂得安静地待在一个房间里。」[^pascal]所以，十五页里只有他那一页，没有一个醒目的「回首页」按钮，出口只是一行不起眼的文字链接。那一页劝人「不妨在这里坐一会儿」，页面本身也就不催你走。
+他在《思想录》里说：「人的一切不幸都来自一件事：不懂得安静地待在一个房间里。」[^pascal]所以，十五页里，只有他那一页没有醒目的「回首页」按钮，出口只是一行不起眼的文字链接。那一页劝人「不妨在这里坐一会儿」，页面本身也就不催你走。
 
 形式不只是承载内容，形式本身也在说话。我不想只是把几句经典名言搬进 404 页面，而是希望页面的形式，也成为对那些思想的一种诠释。
 
@@ -68,7 +70,7 @@ draft: false
 
 这十五个页面，其实有两种完全不同的遇见方式。
 
-一种是偶然的。一位读者点错了链接，或者打错了一个字母，就落进其中随机的一页。他不知道还有另外十四页，也无法预知下一次会看到什么。迷路本来就是偶然的，所以它们也应当偶然地出现。
+一种是偶然的。一位读者点错了链接，或者打错了一个字母，就落进其中随机的一页。他未必知道还有另外十四页，也无法预知下一次会看到什么。迷路本来就是偶然的，所以它们也应当偶然地出现。
 
 另一种是有秩序的。在[展览](/zh/lost-and-found/)里，同样十五页被排成一个序厅、四个展厅和一个终章，从书房出发，走过「找不到」「迷途与归途」「转身」「被寻找」，最后停在一座空坟墓前。
 
@@ -142,7 +144,7 @@ draft: false
 
 [^luke15]: 《路加福音》15:4。
 
-[^lewis]: C. S. Lewis, *Surprised by Joy*, 第十四章。此段为转述，原文作 “the steady, unrelenting approach of Him whom I so earnestly desired not to meet”，以及 “I gave in, and admitted that God was God, and knelt and prayed: perhaps, that night, the most dejected and reluctant convert in all England.”
+[^lewis]: C. S. Lewis, *Surprised by Joy*, 第十四章。此段为转述，原文作 “the steady, unrelenting approach of Him whom I so earnestly desired not to meet”，以及 “I gave in, and admitted that God was God, and knelt and prayed: perhaps, that night, the most dejected and reluctant convert in all England.” 这一步还只是归信有神论；他归信基督，是在 1931 年。
 
 [^matthew]: 《马太福音》28:6。
 
