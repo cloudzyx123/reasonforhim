@@ -241,6 +241,19 @@
           "submittedAt": 1797410579089
         }
       ]
+    },
+    "83e8ec1c15c84c6d6d5e258a5d675ec7": {
+      "url": "https://reasonforhim.com/en/did-jesus-betray-the-god-of-israel/",
+      "planned": true,
+      "targets": [
+        {
+          "channelId": "6b05aad08541f09ecb8b43c3",
+          "state": "pending",
+          "createdAt": 1797410579089,
+          "updatedAt": 1797410579089,
+          "retryAt": 0
+        }
+      ]
     }
   }
 }
