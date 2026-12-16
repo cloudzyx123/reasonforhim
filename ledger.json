@@ -208,13 +208,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797410579089,
           "updatedAt": 1797410579089,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797410579089,
-          "url": "https://reasonforhim.com/en/israeli-stamps-isaiah-hope/"
+          "url": "https://reasonforhim.com/en/israeli-stamps-isaiah-hope/",
+          "postId": "6b224f18dce9e2108cf40931",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-16T08:43:04.589Z",
+          "submittedAt": 1797410579089
         }
       ]
     }
