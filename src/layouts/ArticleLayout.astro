@@ -333,6 +333,19 @@ const related = others.map(entry => ({
     text-align:center
   }
 
+  /* Markdown image caption: a paragraph holding only <small> right after an image. */
+  .prose :global(p:has(> img) + p:has(> small:only-child)) {
+    margin-top:-14px;
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.75;
+    text-align:center
+  }
+
+  .prose :global(p:has(> img) + p > small:only-child) {
+    font-size:inherit
+  }
+
   /* Astro's GFM footnotes include matching references and return links. */
   .prose :global(.footnotes) {
     border-top:1px solid var(--line);
