@@ -4,7 +4,7 @@ title: "The Light Shone into My Home: A Testimony of Four Generations"
 description: "From idols to the Light, from enmity to waiting: one family's way home."
 coverImage: /images/the-light-shone-into-my-home/hands-reaching-toward-light.webp
 coverAlt: Two hands raised in the dark, with a beam of light slanting in from the right.
-pubDate: 2023-05-01
+pubDate: 2026-12-19
 section: life
 tags:
   - Testimony
