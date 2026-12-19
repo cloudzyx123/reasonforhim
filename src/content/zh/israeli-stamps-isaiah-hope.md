@@ -115,7 +115,7 @@ translationId: israeli-stamps-isaiah-hope
 
 至于动物之间的和平，基督教内部大致有三种读法。John Oswalt、Alec Motyer 等现代《以赛亚书》注释家，对这场讨论提出了颇有代表性的见解。
 
-**第一种：属灵寓意。** 在宗教改革以来的改革宗与清教徒解经传统中，可以读到这样的解释。加尔文的看法其实比这个标签丰富：他先肯定，野兽的凶残源于人犯罪带来的混乱，基督既来除去咒诅，恢复起初的和睦便在情理之中；只是他认为，先知主要的意思在于人：基督的子民将不再有伤人的性情，从前像狮子豹子，如今要像绵羊羊羔。清教徒解经家 Matthew Poole 说得更直接：照字面理解不过是一些犹太人粗陋虚妄的想法，这里应当属灵地、比喻地理解为福音使凶暴的人变得温柔，扫罗变成保罗、使徒行传16章那个禁卒，都是例证。
+**第一种：属灵寓意。** 在宗教改革以来的改革宗与清教徒解经传统中，可以读到这样的解释。加尔文的看法其实比“属灵寓意”这个标签丰富：他先肯定，野兽的凶残源于人犯罪带来的混乱，基督既来除去咒诅，恢复起初的和睦便在情理之中；只是他认为，先知主要的意思在于人：基督的子民将不再有伤人的性情，从前像狮子豹子，如今要像绵羊羊羔。清教徒解经家 Matthew Poole 说得更直接：照字面理解不过是一些犹太人粗陋虚妄的想法，这里应当属灵地、比喻地理解为福音使凶暴的人变得温柔，扫罗变成保罗、使徒行传16章那个禁卒，都是例证。
 
 这种寓意性的读法，不只存在于解经书里。16世纪法国新教作家 Georgette de Montenay 在《基督教寓意图集》（*Emblemes ou devises chrestiennes*）中，收入了一幅名为《盟约完成》（*Foedere perfecto*）的版画。画中，狮子、狼与羊羔围着一捆草料安然同食，远处山脚下，一朵落雨的云旁还站着几个人。画下的法文诗从这些原本不可能和平共处的动物，转向“犹太人、希腊人，温和的、凶恶的”，宣告神借着基督把他们都召聚到真正的筵席上。凶暴的人变得温柔，在这里仍有一席之地，但画面更大：**犹太人与外邦人因福音重生，合而为一。**
 
@@ -147,7 +147,7 @@ Paul House 同样提醒我们，先知无意细说末世的动物吃些什么。
 
 Van Ee 认为，这正是先知笔下的夸张之处。利未记26章里，神应许从百姓的地上除去恶兽（6节），也警告他们，若执意悖逆，神就要差遣野兽来伤害他们（22节）。以赛亚的画面更进了一步。野兽还在，竟温驯得像家畜一样。
 
-在 Van Ee 看来，第9节的“遍地”指以色列地。公义的君王掌权，百姓认识耶和华，神便不再用野兽惩罚他们。至于先知是否有意让人想起伊甸园，他认为，无论在旧约还是古代近东的文献中，都找不到足够相似的创世记述来证实这一点。
+在 Van Ee 看来，第9节的“遍地”指以色列地。公义的君王掌权，百姓认识耶和华，神便不再用野兽惩罚他们。至于先知是否有意让人想起伊甸园，他认为，无论在旧约还是古代近东的文献中，都找不到足够相似的、关于创造的文本来证实这一点。
 
 **怎样评估？** 把这些意见放在一起，我想有几点值得留意。
 
@@ -216,13 +216,13 @@ Van Ee 认为，这正是先知笔下的夸张之处。利未记26章里，神�
 - [The Bible Odyssey on Israeli Stamps](https://www.juliantrubin.com/biblestamps.html)：1962年节期邮票的设计者、发行日期与铭文，以及1960—1963年系列主题
 - [Israel 1961（StampWorld）](https://stampworld.com/en/stamps/Israel/Postage%20stamps/1960-1969?year=1961)：1961年“以色列的英雄”三枚邮票
 - [Postage stamps and postal history of Israel（Wikipedia）](https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_Israel)：以色列首套邮票与边纸传统
-- [史密森国家邮政博物馆藏1948年 Doar Ivri 带边纸邮票](https://postalmuseum.si.edu/object/npm_0.245498.1.7.9)与[以色列邮政《邮政指南》](https://israelpost.co.il/media/4284/170827.pdf)（2024年，第2.4.8条），分别可查边纸实物与邮票的使用条件。
-- John N. Oswalt, *The Book of Isaiah, Chapters 1–39*（NICOT，Eerdmans，1986），第283–284页。参见[《新美国圣经》修订版以赛亚书11:6](https://bible.usccb.org/bible/isaiah/11)对“寄居”的译法。
+- [史密森国家邮政博物馆藏1948年 Doar Ivri 带边纸邮票](https://postalmuseum.si.edu/object/npm_0.245498.1.7.9)与[以色列邮政《邮政指南》](https://israelpost.co.il/media/4284/170827.pdf)（2020年版，2024年修订第1版，第七部分第2.4.8条），分别可查边纸实物与邮票的使用条件。
+- John N. Oswalt, *The Book of Isaiah, Chapters 1–39*（NICOT，Eerdmans，1986），第283–284页。
+- [《新美国圣经》修订版以赛亚书11:6](https://bible.usccb.org/bible/isaiah/11)：the wolf shall be a guest of the lamb 的译法
 - J. Alec Motyer, *The Prophecy of Isaiah: An Introduction & Commentary*（IVP，1993），第124页。有关伊甸、野兽与锡安的解释转引自 [Robert J. M. Gurney](https://creation.com/en/articles/the-carnivorous-nature-and-suffering-of-animals)，参见该文注4。
 - Paul R. House, *Isaiah: A Mentor Commentary*，第1卷（Christian Focus，2019），第331页。有关末世动物饮食的论述转引自 [Brian Collins](https://exegesisandtheology.com/2024/02/26/the-interpretation-of-isaiah-116-9/)。另参 House 本人讲授的[旧约神学第13课](https://www.biblicaltraining.org/learn/institute/ot590-old-testament-theology/ot590-13-servant-passages)（约第7–8分钟），论再创造。
-- Brevard S. Childs, *Isaiah: A Commentary*（Old Testament Library，Westminster John Knox Press，2001），第538–539页。另参 [Wardlaw 论《以赛亚书》中的创造主题](https://etsjets.org/wp-content/uploads/2016/09/files_JETS-PDFs_59_59-3_JETS_59-3_449-471_Wardlaw.pdf)，第465页注72。
+- Brevard S. Childs, *Isaiah: A Commentary*（Old Testament Library，Westminster John Knox Press，2001），第539页。另参 [Wardlaw 论《以赛亚书》中的创造主题](https://etsjets.org/wp-content/uploads/2016/09/files_JETS-PDFs_59_59-3_JETS_59-3_449-471_Wardlaw.pdf)，第465页注72。
 - Joshua Van Ee, [“Wolf and Lamb as Hyperbolic Blessing: Reassessing Creational Connections in Isaiah 11:6–8”](https://doi.org/10.15699/jbl.1372.2018.360383)，*Journal of Biblical Literature* 137.2（2018），第319–337页。[作者公开的全文](https://www.researchgate.net/publication/325910771_Wolf_and_Lamb_as_Hyperbolic_Blessing_Reassessing_Creational_Connections_in_Isaiah_116-8)，尤见第326页注36、第331–332页及第335–337页。
-- [The wolf shall lay down with the lamb（Puritan Board）](https://puritanboard.com/threads/the-wolf-shall-lay-down-with-the-lamb.19956/)：加尔文相关段落的英译引文
 - [Calvin, Commentary on Isaiah 11（CCEL）](https://www.ccel.org/ccel/calvin/comment3/comm_vol13/htm/xviii.htm)：加尔文论受造界的恢复与先知的主要意思
 - [Matthew Poole’s Commentary, Isaiah 11（Bible Hub）](https://biblehub.com/commentaries/poole/isaiah/11.htm)：Poole 的属灵读法
 - [Nature and Miracles（Yeshivat Har Etzion）](https://etzion.org.il/en/philosophy/great-thinkers/rambam/nature-and-miracles)：迈蒙尼德《列王律》12:1 与拉阿瓦德的反驳
