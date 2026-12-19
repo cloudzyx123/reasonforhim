@@ -2,23 +2,24 @@
 urlName: the-light-shone-into-my-home
 title: "The Light Shone into My Home: A Testimony of Four Generations"
 description: "From idols to the Light, from enmity to waiting: one family's way home."
+coverImage: /images/the-light-shone-into-my-home/hands-reaching-toward-light.webp
+coverAlt: Two hands raised in the dark, with a beam of light slanting in from the right.
 pubDate: 2023-05-01
+section: life
 tags:
   - Testimony
   - Family
   - Reconciliation
   - The Prodigal Son
-section: life
 draft: false
-translationId: the-light-shone-into-my-home
-coverImage: /images/the-light-shone-into-my-home/hands-reaching-toward-light.webp
-coverAlt: Two hands raised in the dark, with a beam of light slanting in from the right.
 attribution:
   author: Lychee
   translator: Richard Zhang
+series: {}
+translationId: the-light-shone-into-my-home
+contentFormat: prose
 ---
-
-**Editor’s note.** “Lychee” is a pen name the author chose for herself. The brothers and sisters who know her call her by the name of a different fruit.
+**Editor’s note.** “Lychee” is a pen name the author chose for herself. The brothers and sisters who know her call her by the name of a different fruit. She wrote this testimony in 2023; it has been lightly edited for publication.
 
 ![Two hands raised in the dark, with a beam of light slanting in from the right](/images/the-light-shone-into-my-home/hands-reaching-toward-light.webp)
 
