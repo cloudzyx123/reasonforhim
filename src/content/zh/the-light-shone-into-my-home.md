@@ -19,7 +19,7 @@ series: {}
 translationId: the-light-shone-into-my-home
 contentFormat: prose
 ---
-编者按：「荔枝」是作者自取的笔名。认识她的弟兄姐妹，平时都叫她另一种水果的名字。
+编者按：「荔枝」是作者自取的笔名。认识她的弟兄姐妹，平时都叫她另一种水果的名字。本文写于2023年，近期发表前作了修订。
 
 ![昏暗中，两只手向上伸出，一束光从右侧斜照过来](/images/the-light-shone-into-my-home/hands-reaching-toward-light.webp)
 
