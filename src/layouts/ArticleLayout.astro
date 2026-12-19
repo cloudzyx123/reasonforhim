@@ -265,6 +265,36 @@ const related = others.map(entry => ({
     margin:0
   }
 
+  /* 编者按、译者按：段首粗体标签由 src/lib/editor-note.mjs 识别。
+     与正文分开：中文用楷体（无楷体时退到宋体），英文用无衬线；略小、灰色，细线分隔。 */
+  .prose :global(p.editor-note) {
+    font-family:Georgia,'Noto Serif','Times New Roman','Kaiti SC','STKaiti',KaiTi,'BiauKai',var(--serif-zh);
+    font-size:.95em;
+    line-height:1.9;
+    color:var(--muted);
+    margin-block:2em;
+    padding-block:1.1em;
+    border-block:1px solid var(--line)
+  }
+
+  .prose[lang='en'] :global(p.editor-note) {
+    font-family:var(--sans);
+    font-size:.9em
+  }
+
+  .prose :global(p.editor-note:first-child) {
+    margin-top:0;
+    padding-top:0;
+    border-top:0
+  }
+
+  .prose :global(p.editor-note > strong:first-child) {
+    color:var(--accent);
+    font-weight:600;
+    letter-spacing:.04em;
+    margin-right:.25em
+  }
+
   .prose :global(blockquote) {
     border-left:3px solid var(--accent);
     background:var(--paper);

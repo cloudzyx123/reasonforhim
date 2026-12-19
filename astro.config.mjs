@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import { mergeBlockquotesPlugin, quoteSourcePlugin } from './src/lib/blockquotes.mjs';
+import { editorNotePlugin } from './src/lib/editor-note.mjs';
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -31,9 +32,10 @@ export default defineConfig({
       filter: (page) => !page.includes('/subscribe/confirmed/') && !page.includes('/subscribe/check-email/') && !page.endsWith('/404/') && !page.endsWith('/analytics-preferences/'),
     }), englishNotFound],
 
-  // 相邻引用块（中间只隔空行）合并为一个，避免引文与出处被拆成两个框
+  // 相邻引用块（中间只隔空行）合并为一个，避免引文与出处被拆成两个框；
+  // 段首粗体写“编者按”等标签的段落排成按语样式（见 src/lib/editor-note.mjs）
   markdown: {
-    processor: satteri({ mdastPlugins: [mergeBlockquotesPlugin], hastPlugins: [quoteSourcePlugin] }),
+    processor: satteri({ mdastPlugins: [mergeBlockquotesPlugin], hastPlugins: [quoteSourcePlugin, editorNotePlugin] }),
   },
 
   i18n: {
