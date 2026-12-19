@@ -9,7 +9,7 @@ tags:
 - Logical Fallacies
 - Faith and Reason
 - Aldous Huxley
-draft: true
+draft: false
 coverImage: /images/the-ultimate-fallacy/horse-refusing-water.webp
 coverAlt: Engraving-style illustration of a horse led by a taut rope to a stone trough of clear water, its eyes shut and its head raised, refusing to drink.
 attribution:

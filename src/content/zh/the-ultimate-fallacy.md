@@ -10,7 +10,7 @@ tags:
 - 理性与信仰
 - 阿道司·赫胥黎
 - 中译
-draft: true
+draft: false
 coverImage: /images/the-ultimate-fallacy/horse-refusing-water.webp
 coverAlt: 版画风格插图：一匹马被缰绳牵到盛满清水的石槽边，却闭着眼昂起头，不肯喝水。
 attribution:
