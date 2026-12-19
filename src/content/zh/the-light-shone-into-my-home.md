@@ -2,21 +2,23 @@
 urlName: the-light-shone-into-my-home
 title: 那光，照进了我家——一个家族四代人的信主见证
 description: 一个家族四代人回家的故事：从拜偶像到投靠那光，从视父亲为仇敌，到在浪子的比喻里学会等他回家。
-pubDate: 2023-05-01
+coverImage: /images/the-light-shone-into-my-home/hands-reaching-toward-light.webp
+coverAlt: 昏暗中，两只手向上伸出，一束光从右侧斜照过来。
+pubDate: 2026-12-19
+updatedDate: ""
+section: life
 tags:
   - 信仰见证
   - 家庭
   - 和好
   - 浪子的比喻
-section: life
 draft: false
-translationId: the-light-shone-into-my-home
-coverImage: /images/the-light-shone-into-my-home/hands-reaching-toward-light.webp
-coverAlt: 昏暗中，两只手向上伸出，一束光从右侧斜照过来。
 attribution:
   author: 荔枝
+series: {}
+translationId: the-light-shone-into-my-home
+contentFormat: prose
 ---
-
 编者按：「荔枝」是作者自取的笔名。认识她的弟兄姐妹，平时都叫她另一种水果的名字。
 
 ![昏暗中，两只手向上伸出，一束光从右侧斜照过来](/images/the-light-shone-into-my-home/hands-reaching-toward-light.webp)
