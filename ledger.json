@@ -268,13 +268,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797689866453,
           "updatedAt": 1797689866453,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797689866453,
-          "url": "https://reasonforhim.com/zh/the-ultimate-fallacy/"
+          "url": "https://reasonforhim.com/zh/the-ultimate-fallacy/",
+          "postId": "6b2692374100e28c11638c9f",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-19T14:18:31.791Z",
+          "submittedAt": 1797689866453
         }
       ]
     }
