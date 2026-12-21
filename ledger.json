@@ -308,13 +308,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797831111506,
           "updatedAt": 1797831111506,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797831111506,
-          "url": "https://reasonforhim.com/zh/half-firewood-half-god/"
+          "url": "https://reasonforhim.com/zh/half-firewood-half-god/",
+          "postId": "6b28ba0a1ade8fa540e9cab2",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-21T05:32:58.443Z",
+          "submittedAt": 1797831111506
         }
       ]
     }
