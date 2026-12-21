@@ -5,6 +5,7 @@ description: "From idols to the Light, from enmity to waiting: one family's way 
 coverImage: /images/the-light-shone-into-my-home/hands-reaching-toward-light.webp
 coverAlt: Two hands raised in the dark, with a beam of light slanting in from the right.
 pubDate: 2026-12-19
+updatedDate: 2026-12-21
 section: life
 tags:
   - Testimony
@@ -72,6 +73,10 @@ If my story ended with the second chapter, it would be a happy ending. But I hav
 If Romans was why I could love my father after he left the first time, then this time, when he left again, the strength to keep loving him came from the Gospels—the very Gospels I had once found boring—and above all from the parable of the prodigal son in Luke 15:11–32.
 
 In the parable, the younger son asks for his share of the inheritance early, leaves home, and squanders everything in a distant country, until he is feeding pigs and longing to eat the pods they eat. Coming to his senses, he decides to go home as a hired servant. But his father sees him from far away, runs to embrace him, puts the best robe on him, a ring on his hand and shoes on his feet, and kills the fattened calf to celebrate. The elder son is angry and refuses to go in. His father comes out and pleads with him: “This your brother was dead, and is alive; he was lost, and is found” (Luke 15:32, ESV).
+
+![In a dim room, an old father in a red cloak bends over his kneeling younger son, both hands resting on his back; at right, the elder son, also in red, stands looking on](/images/the-light-shone-into-my-home/rembrandt-return-of-the-prodigal-son.webp)
+
+<small>Rembrandt, <em>The Return of the Prodigal Son</em>, c. 1668, oil on canvas. State Hermitage Museum, St Petersburg.</small>
 
 I read this parable three times, and each time I saw something different.
 
