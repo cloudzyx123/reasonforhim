@@ -32,7 +32,11 @@ const repeatedLennoxTitle = post.id === 'ai-faith-john-lennox'
 const duplicateTitle = firstHeading?.depth === 2 && (
   firstHeading.text.trim() === post.data.title.trim() || repeatedLennoxTitle
 );
-const sectionHeadings = headings.filter((heading,i) => !(i === 0 && duplicateTitle));
+// GFM 脚注的隐藏标题在 headings 里总是英文 “Footnotes”；目录里改用页面上可见的“编注”标签。
+const notesLabel = zh ? '编注' : 'Editorial notes';
+const sectionHeadings = headings
+  .filter((heading,i) => !(i === 0 && duplicateTitle))
+  .map(heading => heading.slug === 'footnote-label' ? { ...heading, text: notesLabel } : heading);
 const minimumDepth = Math.min(...sectionHeadings.map(h => h.depth));
 const toc = sectionHeadings.filter(h => h.depth <= minimumDepth + 1);
 const plain = (post.body ?? '').replace(/!\[[^\]]*\]\([^)]*\)/g,'').replace(/<[^>]*>/g,'');

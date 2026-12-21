@@ -74,3 +74,14 @@ test('built article links each numbered footnote in both directions', () => {
     assert.equal(attr(back[0], 'href'), `#user-content-fnref-${i}`);
   }
 });
+
+test('table of contents names the notes section in the page language', () => {
+  for (const [lang, label] of [['zh', '编注'], ['en', 'Editorial notes']]) {
+    const html = fs.readFileSync(path.join(root, 'dist', lang, 'tea-at-four', 'index.html'), 'utf8');
+    const toc = elements(parse(html), node => node.tagName === 'nav' && /目录|contents/i.test(attr(node, 'aria-label') ?? ''))[0];
+    assert.ok(toc, `${lang} article should have a table of contents`);
+    const link = elements(toc, node => node.tagName === 'a' && attr(node, 'href') === '#footnote-label')[0];
+    assert.ok(link, `${lang} table of contents should link to the notes`);
+    assert.equal(link.childNodes.map(child => child.value ?? '').join('').trim(), label);
+  }
+});
