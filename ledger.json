@@ -348,13 +348,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797894762600,
           "updatedAt": 1797894762600,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797894762600,
-          "url": "https://reasonforhim.com/en/we-are-not-a-dream-of-god/"
+          "url": "https://reasonforhim.com/en/we-are-not-a-dream-of-god/",
+          "postId": "6b29b297cb590a9c24ed91f2",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-21T23:13:27.799Z",
+          "submittedAt": 1797894762600
         }
       ]
     }
