@@ -1,8 +1,9 @@
 ---
 urlName: half-firewood-half-god
-title: 一块木头，一半烧火，一半当神
-description: 一位印度婆罗门女孩被一句经文刺痛，为了反驳而翻开圣经，却从此改变了一生；多年后，书架上的一本小圣经又等到了她的父亲。
+title: 一块木头，一半烧火，一半当神——一位印度婆罗门女教授的归主见证
+description: 印度婆罗门女孩乌玛被一句经文刺痛，为了反驳而翻开圣经，却从此改变了一生；多年后，她留在书架上的小圣经又等到了她的父亲。
 pubDate: 2026-12-20
+updatedDate: 2026-12-21
 tags:
   - 信仰见证
   - 印度
@@ -11,12 +12,13 @@ tags:
   - 以赛亚书
 section: life
 draft: false
+translationId: half-firewood-half-god
 coverImage: /images/half-firewood-half-god/firewood-cover.webp
 coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在火旁
 ---
 ![同一块劈开的木柴，一半在炉火中燃烧，另一半留在火旁](/images/half-firewood-half-god/firewood-cover.webp)
 
-**一位印度婆罗门女教授的归主见证**
+*整理：@Richard Zhang*
 
 **编者按**　本文根据乌玛·穆尔西（Uma Moorthy）在美国一间教会所作的见证视频整理，并参照她在其它场合的见证及相关报道补充而成。引号内的话，均译自她本人的讲述。
 
@@ -56,7 +58,7 @@ coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在�
 
 “我们实际上是在敬拜受造物，而不是造物主，”那位姊妹说，“所以，你如果有脑子，就想一想吧！”
 
-说着，她当着众人的面——就在乌玛的朋友们中间——指着乌玛。
+说着，她当着众人的面——就在乌玛的朋友们中间——指着乌玛。[^pointed]
 
 多年后讲起这一幕，乌玛借那位姊妹的原话自嘲：“那天我难受极了。你要是有脑子，就能想象一下——十几岁时被人当众这样点出来，是什么滋味。那天夜晚，我彻夜难眠。”
 
@@ -94,9 +96,7 @@ coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在�
 
 **而且，不必再献祭——因为他已经献上了自己。**
 
-“他不要我献上祭物，因为他已经在各各他的十字架上把自己献上了。我无需攀登喜马拉雅山，无需把自己浸在恒河里，也无需去萨巴里马拉朝圣、为他献上那些祭——因为他已经为我的罪牺牲了。是他背负我，我无需扛着他。”
-
-（萨巴里马拉是印度喀拉拉邦山中的一座神庙，朝圣者须先守约四十一天的斋戒苦行；传统上，十至五十岁的女性不得入内。）
+“他不要我献上祭物，因为他已经在各各他的十字架上把自己献上了。我无需攀登喜马拉雅山，无需把自己浸在恒河里，也无需去萨巴里马拉[^sabarimala]朝圣、为他献上那些祭——因为他已经为我的罪牺牲了。是他背负我，我无需扛着他。”
 
 “就在那一天，我接受了耶稣基督作我个人的救主。”
 
@@ -118,7 +118,7 @@ coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在�
 
 “我要再强调一次：没有人叫我去受洗。是主借着《哥林多后书》5章17节，吩咐我受洗。”
 
-2005年，在家人的逼迫中，她受了洗——那一天，她受了水洗，也受了圣灵的洗。距离那个海边的不眠之夜，已经过去七年。
+2005年，在家人的逼迫中，她受了洗——那一天，她受了水洗，也受了圣灵的洗。[^baptism]距离那个海边的不眠之夜，已经过去七年。
 
 ## 五、结巴的女孩，站上了讲台
 
@@ -192,7 +192,7 @@ coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在�
 
 “如今有人说，基督徒在使人改教。这是不可能的。你无法强迫一个人归信，我就是明证。归信是发自内心的确信。”
 
-“所以，救恩出于耶和华，圣经就是这样说的。”（参《约拿书》2:9）
+“所以，救恩出于耶和华，圣经就是这样说的。”[^salvation]
 
 她也曾常常问：主啊，为什么？为什么是我？我的姐姐们都比我出色得多。主给她的回答是：
 
@@ -228,7 +228,7 @@ coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在�
 
 <p><img src="/images/half-firewood-half-god/good-shepherd.webp" alt="夕阳下的好牧人肩扛一只羊羔，沿山路行走" width="420" height="525"></p>
 
-<small>《好牧人》。“我已造作，也必保抱；我必怀抱，也必拯救。”（赛46:4）</small>
+<small>好牧人。“我已造作，也必保抱；我必怀抱，也必拯救。”（赛46:4）</small>
 
 **二、不洁的人可以近前来**
 
@@ -253,3 +253,26 @@ coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在�
 > ——《哥林多前书》3:6
 
 我们无法使任何人归信。但我们可以栽种，可以浇灌，可以把一本小小的圣经，留在一个书架上。
+
+---
+
+## 观看见证视频
+
+- B 站（中英字幕）：[印度教授Uma的见证故事](https://www.bilibili.com/video/BV1VC411J7db/)，为何是祂（ReasonforHim）上传
+- YouTube 原视频：[Hindu Brahmin Prof from India met Jesus: Lovely Testimony](https://www.youtube.com/watch?v=Zug3x7_JTfI)，strongtower27 频道
+- 乌玛本人的 YouTube 频道：[Dr. Uma Moorthy OFFICIAL~Acts1:8 Ministries](https://www.youtube.com/@UmaMoorthy)
+
+<!-- footnotes-position -->
+
+**整理说明**：正文以上述见证视频为主干，她的话据中英字幕译出，口语略作顺读；视频中没有讲到的经历（如父母信主的经过），据下列报道及她本人视频的说明文字补充。各来源说法不一之处，见注释。开篇导语、小标题和“写在后面”是编者所加。
+
+## 资料来源
+
+- Michael Ashcraft，[Proud Brahmin Hindu worshiped a thousand gods](https://www.godreports.com/2023/11/proud-brahmin-hindu-worshiped-a-thousand-gods/)，God Reports，2023 年 11 月 16 日（据 StrongTower27 频道的乌玛见证视频写成）
+- [Testimony of Uma Moorthy: From Brahmin Faith to Christian Grace](https://feelingalive.in/testimony-of-uma-moorthy/)，Feeling Alive，2023 年 11 月 15 日
+- [Testimony of a Brahmin who accepted JESUS!](https://agapeloveishere.org/testimonies/testimony-of-a-brahmin-who-accepted-jesus-mrs-uma-moorthy/)，Agape Love Ministry（转载她本人 2018 年见证视频及说明）
+
+[^pointed]: **当众点名**　这里依照她在本视频中的讲述。God Reports 的报道则说，她并没有被那位姊妹单独点出来。
+[^sabarimala]: **萨巴里马拉**　印度喀拉拉邦山中的一座神庙。朝圣者须先守约四十一天的斋戒苦行；传统上，十至五十岁的女性不得入内。
+[^baptism]: **受洗的时间**　她在本视频中说“那天”受了洗。据 Feeling Alive 依她另一段见证视频所作的整理，她 1998 年信主，2005 年才在家人的逼迫中受洗。正文从后者。
+[^salvation]: **救恩出于耶和华**　视频的英文听写稿作 “salvation is a lot”，意思不通。她接着说“《圣经》就是这样说的”，因此推定原话是 “Salvation is of the Lord”，即《约拿书》2:9 的英王钦定本译文。
