@@ -10,8 +10,12 @@ tags:
   - 归信
   - 以赛亚书
 section: life
-draft: true
+draft: false
+coverImage: /images/half-firewood-half-god/firewood-cover.webp
+coverAlt: 同一块劈开的木柴，一半在炉火中燃烧，另一半留在火旁
 ---
+![同一块劈开的木柴，一半在炉火中燃烧，另一半留在火旁](/images/half-firewood-half-god/firewood-cover.webp)
+
 **一位印度婆罗门女教授的归主见证**
 
 **编者按**　本文根据乌玛·穆尔西（Uma Moorthy）在美国一间教会所作的见证视频整理，并参照她在其它场合的见证及相关报道补充而成。引号内的话，均译自她本人的讲述。
@@ -43,6 +47,10 @@ draft: true
 ## 二、海边营会上的那一指
 
 1998年，乌玛读12年级。学校组织学生去参加国际读经会（Scripture Union）的营会，地点在金奈以南的海滨古镇马哈巴利普拉姆。她去，只是图个好玩。
+
+![马哈巴利普拉姆的海岸神庙](/images/half-firewood-half-god/shore-temple.webp)
+
+<small>印度马哈巴利普拉姆海岸神庙（地点示意，非营会现场）。摄影：Nkumarm，<a href="https://commons.wikimedia.org/wiki/File:Shore_Temple_Mamallapuram_-_Mahabalipuram.jpg">原图</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>；仅缩放及格式转换。</small>
 
 营会最后一天，一位姊妹讲起《以赛亚书》44章：人砍下一棵树，一半拿来生火、烤饼、烤肉，另一半雕成神像，俯伏叩拜，还向它祷告说：“求你拯救我，因你是我的神。”（赛44:17）
 
@@ -156,6 +164,10 @@ draft: true
 
 父亲这才说出原委：有一天，他孤单寂寞，在书架上发现了那本圣经。他翻开来读，就再也停不下来。
 
+![书架前木桌上一本磨损明显的圣经](/images/half-firewood-half-god/old-bible.webp)
+
+<small>旧圣经（示意照片，非当事人所留实物）。</small>
+
 更奇妙的是，他那时视力衰退，连报纸都看不了——却读得了那本小圣经上密密麻麻的小字。
 
 乌玛给父亲买了一本大字版圣经寄回去。如今，父亲每天都会给她发经文。
@@ -214,11 +226,19 @@ draft: true
 
 “怀搋”（huái chuāi）就是抱在怀里、背在身上。这或许正是乌玛那一夜看见的分水岭：一边是要人扛着走的神，一边是扛着人走的神。
 
+<p><img src="/images/half-firewood-half-god/good-shepherd.webp" alt="夕阳下的好牧人肩扛一只羊羔，沿山路行走" width="420" height="525"></p>
+
+<small>《好牧人》。“我已造作，也必保抱；我必怀抱，也必拯救。”（赛46:4）</small>
+
 **二、不洁的人可以近前来**
 
 乌玛说，最让她惊讶的好消息，是她可以带着身体的“不洁”来敬拜。这里需要诚实地说：摩西的律法里同样有洁净的条例（《利未记》15章）。圣经的新鲜之处，不在于它从未提过“不洁”，而在于基督亲自除去了那道隔阂。
 
 福音书里，一个患血漏十二年的妇人，按律法是不洁的，与她接触的人和物都要沾染不洁（利15:19、25–27）。她挤进人群，摸了耶稣的衣裳。耶稣没有退开，反倒转过身来，称她为“女儿”：“女儿，你的信救了你，平平安安地回去吧！你的灾病痊愈了。”（《马可福音》5:34）
+
+<p><img src="/images/half-firewood-half-god/healing-bleeding-woman.webp" alt="罗马地下墓窟壁画中，妇人伸手触摸耶稣的衣裳" width="420" height="560"></p>
+
+<small>《耶稣医治血漏妇人》，4世纪上半叶，罗马马尔切利努斯与彼得地下墓窟壁画。<a href="https://commons.wikimedia.org/wiki/File:Healing_of_a_bleeding_women_Marcellinus-Peter-Catacomb.jpg">Wikimedia Commons</a>（公有领域作品的复制图）。</small>
 
 所以，“我们既因耶稣的血得以坦然进入至圣所”（《希伯来书》10:19）。决定谁能进来的，不再是圣所门口的那条界线，而是那位用自己的身体为我们开了又新又活之路的主（参《希伯来书》10:20）。
 
