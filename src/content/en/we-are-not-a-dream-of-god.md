@@ -66,7 +66,7 @@ Phillip E. Johnson, the author of *Darwin on Trial*, comments that the book show
 
 ---
 
-![Cover of the first English edition of The Soul of Science, published by Crossway in 1994.](/images/we-are-not-a-dream-of-god/the-soul-of-science-cover-en.webp)
+![Cover of the first English edition of The Soul of Science, published by Crossway in 1994.](/images/we-are-not-a-dream-of-god/the-soul-of-science-cover-en-1500.webp)
 
 **The book.** Nancy R. Pearcey and Charles B. Thaxton, *The Soul of Science: Christian Faith and Natural Philosophy* (Wheaton, IL: Crossway, 1994). Wang Yi reviewed the Chinese edition, translated by the biologist Pattle Pun (潘柏滔) and published by Jiangxi People’s Publishing House in December 2006.
 
