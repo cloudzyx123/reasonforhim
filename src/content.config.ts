@@ -29,10 +29,14 @@ const postSchema = z.object({
   // 历史文章迁移时可在源码中明确排除邮件和社交分发。
   syndicate: z.boolean().optional(),
   // 系列：同名系列的文章会在文末互相列出，并按 order 排出上一篇、下一篇。
-  series: z.object({
-    name: z.string().trim().min(1),
-    order: z.coerce.number().int().positive(),
-  }).nullish(),
+  // Pages CMS 有时把留空的系列存成 {}，视同未填写。
+  series: z.preprocess(
+    value => value && typeof value === 'object' && !Array.isArray(value) && Object.keys(value).length === 0 ? null : value,
+    z.object({
+      name: z.string().trim().min(1),
+      order: z.coerce.number().int().positive(),
+    }).nullish(),
+  ),
   // ↓↓↓ 双语配对的关键字段 ↓↓↓
   // 如果这篇文章"确实"是另一篇的翻译，两边填同一个 translationId，
   // hreflang 标签就会自动在两个页面之间互相声明。
