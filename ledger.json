@@ -301,6 +301,19 @@
           "submittedAt": 1797689866453
         }
       ]
+    },
+    "180de44316e8c00229fa77bd650a8ba1": {
+      "url": "https://reasonforhim.com/zh/half-firewood-half-god/",
+      "planned": true,
+      "targets": [
+        {
+          "channelId": "6b05aad08541f09ecb8b43c3",
+          "state": "pending",
+          "createdAt": 1797831111506,
+          "updatedAt": 1797831111506,
+          "retryAt": 0
+        }
+      ]
     }
   }
 }
