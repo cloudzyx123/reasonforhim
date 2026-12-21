@@ -3,13 +3,13 @@ urlName: we-are-not-a-dream-of-god
 section: faith
 title: "We Are Not God’s Dream: Wang Yi on The Soul of Science"
 description: "Why did the first modern scientists trust that nature is real, good, and orderly?"
-pubDate: '2026-12-16'
+pubDate: '2026-12-21'
 tags:
   - Science and faith
   - History of science
   - Christian worldview
   - Wang Yi
-draft: true
+draft: false
 translationId: we-are-not-a-dream-of-god
 attribution:
   author: Wang Yi
