@@ -5,7 +5,7 @@ description: 一个家族四代人回家的故事：从拜偶像到投靠那光�
 coverImage: /images/the-light-shone-into-my-home/hands-reaching-toward-light.webp
 coverAlt: 昏暗中，两只手向上伸出，一束光从右侧斜照过来。
 pubDate: 2026-12-19
-updatedDate: ""
+updatedDate: 2026-12-21
 section: life
 tags:
   - 信仰见证
@@ -72,6 +72,10 @@ contentFormat: prose
 如果说上一次爸爸离家之后我还能爱他，是因为罗马书；那么这一次他再次离家，我仍能以爱待他，动力来自福音书，正是我从前觉得无聊的福音书，尤其是路加福音15章11–32节“浪子的比喻”。
 
 这个比喻里，小儿子要父亲提前分家产，拿到钱就离家远走，在远方挥霍一空，落到替人放猪、恨不得拿猪吃的豆荚充饥的地步。他醒悟过来，决定回家当个雇工。父亲却远远看见他，跑上前抱住他，给他穿上上好的袍子，戴上戒指，穿上鞋，还宰了肥牛犊庆祝。大儿子知道后生气，不肯进门。父亲出来劝他说：“你这个兄弟是死而复活、失而又得的。”
+
+![昏暗的屋内，身披红袍的老父亲俯身，双手按在跪着的小儿子背上；右侧站着同样身披红袍的长子，垂目旁观](/images/the-light-shone-into-my-home/rembrandt-return-of-the-prodigal-son.webp)
+
+<small>伦勃朗《浪子回头》（The Return of the Prodigal Son），约1668年，布面油画，现藏圣彼得堡冬宫博物馆。</small>
 
 这个比喻我读了三次，每次看见的都不一样。
 
