@@ -168,7 +168,7 @@ const languageHref = (target: Lang) => target === lang ? path : alternates.find(
           <a href={`/${lang}/#about`}>{isZh ? '关于本站' : 'About this blog'}</a>
           <a href={`/${lang}/lost-and-found/`}>{isZh ? '404：失落与寻见' : '404: Lost and Found'}</a>
           <a href="https://www.youtube.com/@ReasonForHim" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-          <a href="https://space.bilibili.com/53749288" target="_blank" rel="noopener noreferrer">{isZh ? 'B 站 ↗' : 'Bilibili ↗'}</a>
+          {isZh && <a href="https://space.bilibili.com/53749288" target="_blank" rel="noopener noreferrer">B 站 ↗</a>}
           <a href={`/${lang}/rss.xml`}>{isZh ? 'RSS 订阅 ↗' : 'RSS feed ↗'}</a>
           <a href={HOME_SCREEN_GUIDE[lang].href}>{HOME_SCREEN_GUIDE[lang].label}</a>
         </nav>
