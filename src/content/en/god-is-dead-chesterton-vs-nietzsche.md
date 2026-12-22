@@ -10,7 +10,7 @@ tags:
 - Friedrich Nietzsche
 - Atheism
 - The Superman
-draft: true
+draft: false
 coverImage: /images/god-is-dead-chesterton-vs-nietzsche/chesterton-and-nietzsche.webp
 coverAlt: Two black-and-white photographs side by side. Left, Chesterton in a hat, pince-nez and heavy overcoat; right, Nietzsche in profile with a thick moustache.
 ---
