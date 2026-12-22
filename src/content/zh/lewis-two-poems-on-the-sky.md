@@ -1,6 +1,6 @@
 ---
 urlName: lewis-two-poems-on-the-sky
-title: 怎么也飞不进的那片天——C. S. 路易斯诗二首
+title: 怎么也飞不进的那片天——C. S. 路易斯科幻诗二首
 description: 当人类踌躇满志，准备征服太空的时候，路易斯却给他们唱起了摇篮曲。我们究竟要飞多远，才能抵达自己仰望的那片天？
 pubDate: '2026-12-22'
 updatedDate: '2026-12-22'
