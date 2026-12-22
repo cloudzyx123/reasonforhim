@@ -388,13 +388,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797947433597,
           "updatedAt": 1797947433597,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797947433597,
-          "url": "https://reasonforhim.com/zh/lewis-two-poems-on-the-sky/"
+          "url": "https://reasonforhim.com/zh/lewis-two-poems-on-the-sky/",
+          "postId": "6b2a806b819b3ab22ac18ec0",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-22T13:51:40.086Z",
+          "submittedAt": 1797947433597
         }
       ]
     }
