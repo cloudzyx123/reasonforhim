@@ -368,13 +368,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1797921733505,
           "updatedAt": 1797921733505,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1797921733505,
-          "url": "https://reasonforhim.com/en/god-is-dead-chesterton-vs-nietzsche/"
+          "url": "https://reasonforhim.com/en/god-is-dead-chesterton-vs-nietzsche/",
+          "postId": "6b2a1c068ce2727aa129d485",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-22T06:43:19.192Z",
+          "submittedAt": 1797921733505
         }
       ]
     }
