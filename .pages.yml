@@ -1016,7 +1016,7 @@ content:
     path: src/content/en
     format: yaml-frontmatter
     subfolders: false
-    exclude: [we-are-not-a-dream-of-god.md, half-firewood-half-god.md, a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md, tea-at-four.md, sam-kamaleson-street-testimony.md, how-404-pages-became-an-exhibition.md, israeli-stamps-isaiah-hope.md, the-ultimate-fallacy.md]
+    exclude: [we-are-not-a-dream-of-god.md, half-firewood-half-god.md, a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md, tea-at-four.md, sam-kamaleson-street-testimony.md, how-404-pages-became-an-exhibition.md, israeli-stamps-isaiah-hope.md, the-ultimate-fallacy.md, god-is-dead-chesterton-vs-nietzsche.md]
     filename:
       template: "{fields.urlName}.md"
       field: false
@@ -1061,6 +1061,50 @@ content:
         component: article_content_format
       - name: body
         component: visual_body
+
+  - name: god_is_dead_english_article
+    label: God Is Dead, Chesterton vs. Nietzsche (footnote protection)
+    type: file
+    path: src/content/en/god-is-dead-chesterton-vs-nietzsche.md
+    format: yaml-frontmatter
+    operations:
+      create: false
+      rename: false
+      delete: false
+    fields:
+      - name: urlName
+        component: url_name
+        readonly: true
+      - name: title
+        component: article_title
+      - name: description
+        component: article_description
+      - name: coverImage
+        component: article_cover
+      - name: coverAlt
+        component: article_cover_alt
+      - name: pubDate
+        component: publication_date
+      - name: updatedDate
+        component: updated_date
+      - name: section
+        component: article_section
+      - name: tags
+        component: article_tags
+      - name: draft
+        component: article_draft
+      - name: attribution
+        component: article_attribution
+      - name: series
+        component: article_series
+      - name: translationId
+        component: translation_id
+      - name: body
+        type: code
+        label: Body (Markdown, footnotes protected)
+        description: Keep the [^1] reference and definition when editing.
+        options:
+          format: markdown
 
   - name: ultimate_fallacy_english_article
     label: The Ultimate Fallacy (footnote protection)
