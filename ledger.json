@@ -408,13 +408,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1798041401490,
           "updatedAt": 1798041401490,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1798041401490,
-          "url": "https://reasonforhim.com/zh/lewis-prelude-to-space/"
+          "url": "https://reasonforhim.com/zh/lewis-prelude-to-space/",
+          "postId": "6b2bef7b2dbec32e4bc7ee3c",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-23T15:57:48.124Z",
+          "submittedAt": 1798041401490
         }
       ]
     }
