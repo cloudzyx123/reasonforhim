@@ -401,6 +401,19 @@
           "submittedAt": 1797947433597
         }
       ]
+    },
+    "7fad47522e32f42819882f96726cfa57": {
+      "url": "https://reasonforhim.com/zh/lewis-prelude-to-space/",
+      "planned": true,
+      "targets": [
+        {
+          "channelId": "6b05aad08541f09ecb8b43c3",
+          "state": "pending",
+          "createdAt": 1798041401490,
+          "updatedAt": 1798041401490,
+          "retryAt": 0
+        }
+      ]
     }
   }
 }
