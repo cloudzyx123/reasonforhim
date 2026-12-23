@@ -428,10 +428,13 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "pending",
+          "state": "unknown",
           "createdAt": 1798041401490,
           "updatedAt": 1798041401490,
-          "retryAt": 0
+          "retryAt": 0,
+          "code": "MUTATION_IN_FLIGHT",
+          "attemptAt": 1798041401490,
+          "url": "https://reasonforhim.com/en/lewis-prelude-to-space/"
         }
       ]
     }
