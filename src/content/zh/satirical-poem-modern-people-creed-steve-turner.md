@@ -14,15 +14,13 @@ tags:
   - 世界观辨析
 draft: false
 translationId: satirical-poem-modern-people-creed-steve-turner
+attribution:
+  author: 史蒂夫·特纳
+  translator: Richard Zhang
 ---
 ## 讽刺诗《（现代人的）信条》 - 史蒂夫·特纳
 
 ![达尔文、马克思与弗洛伊德的黑白肖像并列](../../assets/images/satirical-poem-modern-people-creed-steve-turner/z40dumldg.webp)
-
-<p class="poem-subtitle">《信条》<br />
-by 史蒂夫·特纳<br />
-Richard Zhang 译</p>
-
 
 我们信仰马克思弗洛伊德达尔文。
 我们相信一切都可行，
