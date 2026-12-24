@@ -3,7 +3,7 @@ urlName: three-objections-to-fairy-tales-and-cs-lewiss-response
 section: literature
 attribution:
   author: Joe Rigney
-  translator: 张云轩
+  translator: Richard Zhang
   sourceUrl: https://www.desiringgod.org/articles/three-objections-to-fairy-tales-and-c-s-lewiss-response
 title: 对童话的三种异议，以及C.S.路易斯的回应
 description: "整理C.S.路易斯对\"童话故事不适合儿童\"这一常见异议的三点回应，为童话文学正名。"
@@ -41,7 +41,7 @@ draft: false
 
 *图为拉斐尔《圣乔治与龙》（约1506年），对应上文路易斯提到的屠龙骑士。[美国国家美术馆藏，公有领域](https://www.nga.gov/artworks/28-saint-george-and-dragon)。*
 
-作者： [Joe Rigney](https://www.desiringgod.org/authors/joe-rigney)   译：张云轩
+作者： [Joe Rigney](https://www.desiringgod.org/authors/joe-rigney)   译：Richard Zhang
 
 原文刊载于desiringGod.com网站： [Three Objections to Fairy Tales and C. S. Lewis's Response](https://www.desiringgod.org/articles/three-objections-to-fairy-tales-and-c-s-lewiss-response#objection-3-fairy-tales-will-frighten-children)
 

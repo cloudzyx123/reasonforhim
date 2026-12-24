@@ -4,6 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
 import { mergeBlockquotesPlugin, quoteSourcePlugin } from './src/lib/blockquotes.mjs';
 import { editorNotePlugin } from './src/lib/editor-note.mjs';
+import { poemSubtitlePlugin } from './src/lib/poem-subtitle.mjs';
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -35,7 +36,7 @@ export default defineConfig({
   // 相邻引用块（中间只隔空行）合并为一个，避免引文与出处被拆成两个框；
   // 段首粗体写“编者按”等标签的段落排成按语样式（见 src/lib/editor-note.mjs）
   markdown: {
-    processor: satteri({ mdastPlugins: [mergeBlockquotesPlugin], hastPlugins: [quoteSourcePlugin, editorNotePlugin] }),
+    processor: satteri({ mdastPlugins: [mergeBlockquotesPlugin], hastPlugins: [quoteSourcePlugin, editorNotePlugin, poemSubtitlePlugin] }),
   },
 
   i18n: {

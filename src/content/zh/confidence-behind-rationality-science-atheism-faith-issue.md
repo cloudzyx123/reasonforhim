@@ -191,7 +191,7 @@ Not only does science fail to rule out the supernatural—the very doing of scie
 
 本文摘自约翰·伦诺克斯 (John Lennox) 所著《科学能解释一切吗？》(Can Sciene Explain Everything?)
 
-张云轩译，熊圣恩校对
+Richard Zhang 译，熊圣恩校对
 
 ![约翰·伦诺克斯在讲台前，旁边是他的书《Can Science Explain Everything?》，标题写着“John Lennox vs. Scientism”](../../assets/images/confidence-behind-rationality-science-atheism-faith-issue/9nedcmke4.webp)
 

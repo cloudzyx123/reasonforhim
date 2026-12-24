@@ -19,9 +19,9 @@ translationId: satirical-poem-modern-people-creed-steve-turner
 
 ![达尔文、马克思与弗洛伊德的黑白肖像并列](../../assets/images/satirical-poem-modern-people-creed-steve-turner/z40dumldg.webp)
 
-《信条》  
-by 史蒂夫·特纳  
-云轩 译
+<p class="poem-subtitle">《信条》<br />
+by 史蒂夫·特纳<br />
+Richard Zhang 译</p>
 
 
 我们信仰马克思弗洛伊德达尔文。
@@ -91,7 +91,7 @@ by 史蒂夫·特纳
 
 
 
-《机运》 – 后记
+### 《机运》 – 后记
 
 如果“机运”
 是众生之父，

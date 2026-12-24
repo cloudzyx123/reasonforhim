@@ -16,7 +16,7 @@ draft: false
 ---
 
 **作者：梅丽莎·凯恩·特拉维斯（Melissa Cain Travis）**  
-**翻译：云轩**
+**翻译：Richard Zhang**
 
 ![美国大峡谷，阳光照亮红褐色的岩层与深谷。](/images/science-faith-dialogue/grand-canyon.jpg)
 

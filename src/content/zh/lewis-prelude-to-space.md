@@ -26,7 +26,7 @@ attribution:
 
 ## 太空序曲
 
-<p class="poem-subtitle">——一首新婚颂</p>
+——一首新婚颂
 
 人如今血气方刚，
 自忖正当传种之年，
