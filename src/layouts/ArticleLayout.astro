@@ -260,6 +260,29 @@ const related = others.map(entry => ({
     text-emphasis-position:under;
   }
 
+  /* Book titles and foreign words are not emphasis: keep them italic, without dots. */
+  .prose[lang='zh-Hans'] :global(em.latin-em) {
+    font-style:italic;
+    text-emphasis:none;
+  }
+
+  /* A paragraph set wholly in italics is a caption, credit or note. */
+  .prose[lang='zh-Hans'] :global(p.italic-line) {
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.75;
+  }
+
+  .prose[lang='zh-Hans'] :global(p.italic-line em) {
+    font-style:normal;
+    text-emphasis:none;
+  }
+
+  .prose[lang='zh-Hans'] :global(p:has(> img) + p.italic-line) {
+    margin-top:-14px;
+    text-align:center;
+  }
+
   .prose :global(.article-author-bio) {
     margin-block:1.5em;
     padding:1em clamp(1rem, 3vw, 1.5rem);
