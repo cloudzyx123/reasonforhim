@@ -205,6 +205,11 @@ const related = others.map(entry => ({
     margin-block-end:1em;
   }
 
+  /* A poem's subtitle or dedication needs more room than a stanza break. */
+  .prose.poetry :global(> p.poem-subtitle) {
+    margin-block-end:2.2em;
+  }
+
   /* Markdown hard breaks already render as <br> followed by a newline. */
   .prose.poetry :global(> p:not(:has(img, br))) {
     white-space:pre-line;
