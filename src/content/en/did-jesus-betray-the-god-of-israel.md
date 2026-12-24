@@ -57,7 +57,7 @@ So the two disagreements cannot simply be put on the same footing. The first is 
 
 ![By candlelight, the high priest sits at a table with one finger raised, questioning Jesus, who stands before him with bound hands.](/images/mwpyjbwi-s79bwf55.jpg)
 
-*Gerrit van Honthorst, Christ before the High Priest, about 1617. National Gallery, London. Image: Wikimedia Commons (public domain).*
+<small>Gerrit van Honthorst, <em>Christ before the High Priest</em>, about 1617. National Gallery, London. Image: Wikimedia Commons (public domain).</small>
 
 Who, then, betrayed whom?
 

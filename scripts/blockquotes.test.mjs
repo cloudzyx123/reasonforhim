@@ -22,3 +22,8 @@ test('no published article source still has split blockquotes', () => {
     assert.deepEqual(findSplitBlockquotes(fs.readFileSync(`src/content/${lang}/${file}`, 'utf8')), [], file);
   }
 });
+
+test('English quote sources set with a closed em dash are marked', () => {
+  const en = fs.readFileSync('dist/en/half-firewood-half-god/index.html', 'utf8');
+  assert.match(en, /<p class="quote-source">—Psalm 51:5<\/p>/);
+});

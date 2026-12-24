@@ -19,7 +19,7 @@ attribution:
 
 ![A baby in a striped dress, grave-faced, looks up toward the upper right of the picture.](/images/chesterton-a-defence-of-baby-worship/baby-in-striped-dress-hollick.webp)
 
-*Ruth Hollick, [No title (Baby in striped dress)](https://www.ngv.vic.gov.au/explore/collection/work/13034/), 1920s. National Gallery of Victoria, Melbourne. Gift of Mrs Lucy Crosbie Morrison, 1992.*
+<small>Ruth Hollick, <a href="https://www.ngv.vic.gov.au/explore/collection/work/13034/"><em>No title (Baby in striped dress)</em></a>, 1920s. National Gallery of Victoria, Melbourne. Gift of Mrs Lucy Crosbie Morrison, 1992.</small>
 
 This essay comes from G. K. Chesterton’s first collection, *The Defendant* (1901). Its first paragraph happens to speak of a baby of three months; my Chinese translation, [here](/zh/chesterton-a-defence-of-baby-worship/), is dedicated to my second daughter, who is three months old. The notes below are my own.
 
@@ -33,7 +33,7 @@ The truth is that it is our attitude towards children that is right, and our att
 
 ![An elderly Chesterton sits between wicker chairs, his arms around two one-year-old girls on his lap; the girl on the right reaches toward a birthday cake with a single candle.](/images/chesterton-a-defence-of-baby-worship/chesterton-goddaughter-first-birthday-1924.webp)
 
-*Chesterton celebrates the first birthday of his god-daughter and her twin sister, 1924. The press caption called him the “big boy” of the English literary world. [P&A Photos press photograph, UNT Digital Library](https://texashistory.unt.edu/ark:/67531/metadc210542/).*
+<small>Chesterton celebrates the first birthday of his god-daughter and her twin sister, 1924. The press caption called him the “big boy” of the English literary world. <a href="https://texashistory.unt.edu/ark:/67531/metadc210542/">P&A Photos press photograph, UNT Digital Library</a>.</small>
 
 We should probably come considerably nearer to the true conception of things if we treated all grown-up persons, of all titles and types, with precisely that dark affection and dazed respect with which we treat the infantile limitations. A child has a difficulty in achieving the miracle of speech, consequently we find his blunders almost as marvellous as his accuracy. If we only adopted the same attitude towards Premiers and Chancellors of the Exchequer, if we genially encouraged their stammering and delightful attempts at human speech, we should be in a far more wise and tolerant temper. A child has a knack of making experiments in life, generally healthy in motive, but often intolerable in a domestic commonwealth. If we only treated all commercial buccaneers and bumptious tyrants on the same terms, if we gently chided their brutalities as rather quaint mistakes in the conduct of life, if we simply told them that they would ‘understand when they were older,’ we should probably be adopting the best and most crushing attitude towards the weaknesses of humanity. In our relations to children we prove that the paradox is entirely true, that it is possible to combine an amnesty that verges on contempt with a worship that verges upon terror. We forgive children with the same kind of blasphemous gentleness with which Omar Khayyam forgave the Omnipotent④.
 

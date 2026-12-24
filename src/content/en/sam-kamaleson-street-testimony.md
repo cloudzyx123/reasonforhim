@@ -29,7 +29,7 @@ The story begins earlier. In the 1950s, Kamaleson was studying veterinary medici
 
 ![A street scene in Madras, India, photographed in 1945](/images/sam-kamaleson-street-testimony/madras-street-1945.jpg)
 
-*Madras (now Chennai) in 1945—a historical street photograph, not a photograph of the event described here. Photograph by Frank Bond; Bond Photograph Library / Digital South Asia Library, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_Madras_Street_Scene_(BOND_0414).jpg).*
+<small>Madras (now Chennai) in 1945—a historical street photograph, not a photograph of the event described here. Photograph by Frank Bond; Bond Photograph Library / Digital South Asia Library, via <a href="https://commons.wikimedia.org/wiki/File:A_Madras_Street_Scene_(BOND_0414).jpg">Wikimedia Commons</a>.</small>
 
 What follows is Kamaleson’s account, edited for reading from an excerpt of one of his recorded talks. The recording begins partway through his story.
 
@@ -110,8 +110,6 @@ After graduating from Madras Veterinary College, he went to Asbury Theological S
 Returning to India, he twice served as pastor of Emmanuel Methodist Church in Chennai (1961–1968 and 1971–1974). In 1974 he became a vice president of World Vision International and went on to lead pastors’ conferences in dozens of countries until he retired in 1996. He also founded Bethel Agricultural Fellowship in 1963 to house and educate poor and orphaned children; it later grew to include a hospital and a school.
 
 Pastors in his native Tamil Nadu often called him *Annan*—“elder brother.” He died on February 28, 2021, at the age of ninety.
-
-## Editorial Notes
 
 <!-- footnotes-position -->
 

@@ -14,12 +14,13 @@ tags:
 coverImage: /images/satirical-poem-modern-people-creed-steve-turner/z40dumldg.webp
 coverAlt: Black-and-white portraits of Charles Darwin, Karl Marx, and Sigmund Freud.
 draft: false
+contentFormat: poetry
 translationId: satirical-poem-modern-people-creed-steve-turner
+attribution:
+  author: Steve Turner
 ---
 
 ![Black-and-white portraits of Charles Darwin, Karl Marx, and Sigmund Freud.](/images/satirical-poem-modern-people-creed-steve-turner/z40dumldg.webp)
-
-*By Steve Turner*
 
 We believe in Marxfreudanddarwin
 
@@ -114,6 +115,8 @@ worshipping his maker.
 
 Steve Turner, an English journalist, wrote “Creed” in 1993. The poem is quoted in Ravi Zacharias’s *Can Man Live Without God?*, pp. 42–44.
 
-![Cover of the Chinese edition of Can Man Live Without God? by Ravi Zacharias.](/images/satirical-poem-modern-people-creed-steve-turner/we08uzv23.webp)
-
 "Can Man Live Without God?" The answer is "No!"...But we try all the time....
+
+![Cover of the original English edition of Can Man Live Without God by Ravi Zacharias.](/images/satirical-poem-modern-people-creed-steve-turner/can-man-live-without-god-cover-en.webp)
+
+<small>Ravi Zacharias, <em>Can Man Live Without God</em> (Dallas: Word Publishing, 1994)</small>

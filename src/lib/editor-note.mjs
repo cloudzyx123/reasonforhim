@@ -16,7 +16,8 @@ export const editorNotePlugin = {
   element: {
     filter: ['p'],
     visit(node, ctx) {
-      if (ctx.parent(node)?.tagName === 'blockquote') return;
+      // 引文里的、脚注（li）里的“Editor’s note:”只是注文，不排成按语。
+      if (['blockquote', 'li'].includes(ctx.parent(node)?.tagName)) return;
       const first = node.children.find(child => !(child.type === 'text' && !child.value.trim()));
       if (first?.type !== 'element' || first.tagName !== 'strong') return;
       if (!EDITOR_NOTE_LABEL.test(ctx.textContent(first).trim())) return;

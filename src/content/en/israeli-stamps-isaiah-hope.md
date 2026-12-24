@@ -16,7 +16,7 @@ Not long ago I bought a set of Israeli stamps issued in 1962. There are three of
 
 ![Three Israeli New Year festival stamps from 1962, with full tabs: a wolf and a lamb, a leopard and a kid, a small child and a snake](/images/israeli-stamps-isaiah-hope/israel-stamps-1962-full-tabs.jpg)
 
-*Three Israeli New Year festival stamps, 1962, with full tabs. Author’s collection.*
+<small>Three Israeli New Year festival stamps, 1962, with full tabs. Author’s collection.</small>
 
 At first glance they might have been torn from an old children’s book of woodcuts. A wolf sits with a curly little lamb nestled against it. A leopard sits upright with a kid close at its side. A small child, all but naked, plays with a coiling snake.
 
@@ -89,7 +89,7 @@ This prophecy of stump and shoot became a favorite subject of Christian art, kno
 
 ![The twelfth-century Tree of Jesse window at Chartres Cathedral: branches rising from Jesse lead through the royal line of David to Christ](/images/israeli-stamps-isaiah-hope/chartres-tree-of-jesse.webp)
 
-*The Tree of Jesse window, Chartres Cathedral, about 1145–1155. Photograph, stitching, and perspective correction by Micheletb; [original image](https://commons.wikimedia.org/wiki/File:Chartres_49-rectifi%C3%A9.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); reduced in size and converted to WebP for this site.*
+<small>The Tree of Jesse window, Chartres Cathedral, about 1145–1155. Photograph, stitching, and perspective correction by Micheletb; <a href="https://commons.wikimedia.org/wiki/File:Chartres_49-rectifi%C3%A9.jpg">original image</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; reduced in size and converted to WebP for this site.</small>
 
 **The times.** Isaiah prophesied from about 740 to 700 BC, just when Assyria was sweeping across the Near East. In 722 BC it destroyed the northern kingdom of Israel. In 701 BC its armies stood before Jerusalem. Judah, in the south, had already bowed to Assyria in the days of King Ahaz. People had every reason to wonder whether the house of David had any future. The prophet’s answer was yes. But the future would not come from any strength left in the tree. It would be new life out of a stump.
 
@@ -123,7 +123,7 @@ This way of reading was not confined to commentaries. The sixteenth-century Fren
 
 ![A page from Georgette de Montenay’s book of emblems, 1571: a lion, a wolf, and a lamb eating together, with a French poem below](/images/israeli-stamps-isaiah-hope/montenay-foedere-perfecto-1571.webp)
 
-*Georgette de Montenay, Foedere perfecto, emblem 48 in Emblemes ou devises chrestiennes, 1571 edition. Getty Research Institute copy, digitized by the Internet Archive; taken from PDF page 113 of the [scan on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emblemes,_ov,_Devises_chrestiennes_%28IA_emblemesovdevise00mont%29.pdf), full page, converted to WebP; [Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/).*
+<small>Georgette de Montenay, <em>Foedere perfecto</em>, emblem 48 in <em>Emblemes ou devises chrestiennes</em>, 1571 edition. Getty Research Institute copy, digitized by the Internet Archive; taken from PDF page 113 of the <a href="https://commons.wikimedia.org/wiki/File:Emblemes,_ov,_Devises_chrestiennes_%28IA_emblemesovdevise00mont%29.pdf">scan on Wikimedia Commons</a>, full page, converted to WebP; <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark</a>.</small>
 
 The picture recalls what Paul says of Christ: “he is our peace,” who has broken down the wall that divided us (Ephesians 2:14–16). Still, **a Christian emblem of the sixteenth century can show us how later believers applied Isaiah’s vision. It cannot by itself settle what the prophet meant in the eighth century BC.**
 
@@ -180,7 +180,7 @@ Jerusalem was still a city cut in two by barbed wire and armistice lines, and th
 
 ![Houses in the shadow of the wall dividing Israeli and Jordanian Jerusalem, 1953](/images/israeli-stamps-isaiah-hope/jerusalem-border-wall-1953.webp)
 
-*Houses in the shadow of the border wall, Jerusalem, May 1953. Photograph: Benno Rothenberg / Meitar Collection / National Library of Israel / The Pritzker Family National Photography Collection; [original image](https://commons.wikimedia.org/wiki/File:Jerusalem_%28997008137441105171.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); uncropped, converted to WebP for this site.*
+<small>Houses in the shadow of the border wall, Jerusalem, May 1953. Photograph: Benno Rothenberg / Meitar Collection / National Library of Israel / The Pritzker Family National Photography Collection; <a href="https://commons.wikimedia.org/wiki/File:Jerusalem_%28997008137441105171.jpg">original image</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; uncropped, converted to WebP for this site.</small>
 
 Only the year before, in 1961, the Nazi war criminal Adolf Eichmann had been tried in Jerusalem. One after another, survivors of the Holocaust took the stand, and the whole nation had to look again at what had been done. Eichmann was executed in 1962, just a few months before these New Year stamps appeared.
 
@@ -198,7 +198,7 @@ The hope did not begin or end with three stamps in 1962. Isaiah’s words have l
 
 ![Edward Hicks, Peaceable Kingdom, about 1834: children and wild beasts at peace together, with William Penn meeting Native Americans in the background](/images/israeli-stamps-isaiah-hope/hicks-peaceable-kingdom-1834.webp)
 
-*Edward Hicks, Peaceable Kingdom, about 1834. National Gallery of Art, Washington; [collection page and open-access information](https://www.nga.gov/artworks/59908-peaceable-kingdom), public domain; reduced in size and converted to WebP for this site. This version is earlier than the paintings of the 1840s mentioned above.*
+<small>Edward Hicks, <em>Peaceable Kingdom</em>, about 1834. National Gallery of Art, Washington; <a href="https://www.nga.gov/artworks/59908-peaceable-kingdom">collection page and open-access information</a>, public domain; reduced in size and converted to WebP for this site. This version is earlier than the paintings of the 1840s mentioned above.</small>
 
 ## A Question That Has Not Gone Out of Date
 

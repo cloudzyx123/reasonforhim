@@ -7,6 +7,9 @@ updatedDate: '2026-12-01'
 section: literature
 contentFormat: poetry
 translationId: if-i-am-a-paralytic
+attribution:
+  author: Wang Yi
+  translator: Richard Zhang
 tags:
   - Poetry
   - Christian literature
@@ -15,13 +18,11 @@ tags:
 draft: false
 ---
 
-*By Wang Yi · June 21, 2018*
-
 In Mark 2:1–12, four men open a hole in a roof and lower a paralyzed man to Jesus. What is it like to be the one on the mat? In Wang Yi’s poem, even the rush of air is a wonder to a man who cannot move. He thinks he has come to see a doctor. Then Jesus speaks of forgiveness.
 
 ![A man on a mat is lowered through the roof into the crowded room where Jesus is waiting.](/images/if-i-were-paralyzed-a-poems-gospel-reflection/newton-healing-the-paralytic.webp)
 
-*The Sick of the Palsy Healed and His Sins Forgiven. Drawn by Charles Reuben Ryley and engraved by James Newton, c. 1795. [Wellcome Collection](https://wellcomecollection.org/works/cnz9nrvm). Public domain.*
+<small><em>The Sick of the Palsy Healed and His Sins Forgiven</em>. Drawn by Charles Reuben Ryley and engraved by James Newton, c. 1795. <a href="https://wellcomecollection.org/works/cnz9nrvm">Wellcome Collection</a>. Public domain.</small>
 
 ---
 
@@ -67,11 +68,11 @@ I turned and saw—Golgotha.
 
 ---
 
-*Translated from the Chinese by Richard Zhang, with editorial assistance from OpenAI.* [Read the original poem and reflection in Chinese.](/zh/if-i-were-paralyzed-a-poems-gospel-reflection/)
+*Poem dated June 21, 2018. Translated from the Chinese by Richard Zhang, with editorial assistance from OpenAI.* [Read the original poem and reflection in Chinese.](/zh/if-i-were-paralyzed-a-poems-gospel-reflection/)
 
 ![Men lower the paralyzed man through the roof as Jesus reaches toward him from the left.](../../assets/images/if-i-were-paralyzed-a-poems-gospel-reflection/ewl5awlno.webp)
 
-*James Tissot, The Palsied Man Let Down through the Roof, 1886–1896. Opaque watercolor over graphite. [Brooklyn Museum](https://opencollection.brooklynmuseum.org/objects/4504), 00.159.123.*
+<small>James Tissot, <em>The Palsied Man Let Down through the Roof</em>, 1886–1896. Opaque watercolor over graphite. <a href="https://opencollection.brooklynmuseum.org/objects/4504">Brooklyn Museum</a>, 00.159.123.</small>
 
 ## About Wang Yi
 

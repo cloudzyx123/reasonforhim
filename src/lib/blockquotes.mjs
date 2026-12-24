@@ -36,7 +36,7 @@ export const quoteSourcePlugin = {
     filter: ['p'],
     visit(node, ctx) {
       if (ctx.parent(node)?.tagName !== 'blockquote') return;
-      if (/^\s*(——|—\s|―)/.test(ctx.textContent(node))) ctx.setProperty(node, 'className', ['quote-source']);
+      if (/^\s*[—―]/.test(ctx.textContent(node))) ctx.setProperty(node, 'className', ['quote-source']);
     },
   },
 };

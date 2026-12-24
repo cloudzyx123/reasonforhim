@@ -59,7 +59,7 @@ Pascal has a room where no one hurries you out.
 
 ![An empty wooden chair, above the words “Perhaps sit here for a while.”](/images/how-404-pages-became-an-exhibition/quiet-room-en.webp)
 
-*No. 08, A Quiet Room. [Step into this page →](/en/404/?variant=14&from=lost-and-found)*
+<small>No. 08, A Quiet Room. <a href="/en/404/?variant=14&from=lost-and-found">Step into this page →</a></small>
 
 “All human unhappiness,” he writes in the *Pensées*, “comes from one thing: not knowing how to remain quietly in a room.”[^pascal] So his is the only one of the fifteen without a prominent button to take you home. The way out is a plain line of linked text. The page says, “Perhaps sit here for a while,” and having said so, it does not rush you.
 
@@ -105,7 +105,7 @@ We think we are the ones doing the seeking, and find out later that we were bein
 
 ![An open, empty tomb, its round stone rolled aside, above the words “He is not here.”](/images/how-404-pages-became-an-exhibition/empty-tomb-en.webp)
 
-*No. 15, The Empty Tomb. [Step into the last page →](/en/404/?variant=5&from=lost-and-found)*
+<small>No. 15, The Empty Tomb. <a href="/en/404/?variant=5&from=lost-and-found">Step into the last page →</a></small>
 
 The last exhibit is an empty tomb. The women went early in the morning. They had not come to the wrong place. Yet they did not find the one they were looking for. “He is not here, for he has risen, just like he said.”[^matthew]
 

@@ -418,6 +418,11 @@ const related = others.map(entry => ({
     color:var(--muted)
   }
 
+  /* A rule written just before the notes would double the notes' own top line. */
+  .prose :global(hr:has(+ .footnotes)) {
+    display:none
+  }
+
   .prose :global(.footnotes)::before {
     content:'编注';
     display:block;

@@ -16,3 +16,8 @@ test('built articles mark editor notes but not author bios', () => {
   const larry = fs.readFileSync('dist/zh/larry-sanger-christian-testimony/index.html', 'utf8');
   assert.equal((larry.match(/class="editor-note"/g) ?? []).length, 2);
 });
+
+test('footnotes that open with an editor label stay plain notes', () => {
+  const en = fs.readFileSync('dist/en/the-ultimate-fallacy/index.html', 'utf8');
+  assert.equal((en.match(/class="editor-note"/g) ?? []).length, 1);
+});

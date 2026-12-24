@@ -19,11 +19,9 @@ attribution:
   sourceUrl: https://george-macdonald.com/etexts/selected_poems.html
 ---
 
-*By George MacDonald*
-
 ![By a window, a boy in blue sits on a wooden chair holding a baby on his lap; the baby, fingers at her mouth, smiles out of the picture.](/images/george-macdonald-baby-poem/diamond-and-baby-jessie-willcox-smith.webp)
 
-*Illustration by Jessie Willcox Smith for the 1919 edition of At the Back of the North Wind. [Wikimedia Commons](https://en.wikipedia.org/wiki/File:At_the_back_of_the_North_Wind_(1919)_(14750901544).jpg). Public domain.*
+<small>Illustration by Jessie Willcox Smith for the 1919 edition of <em>At the Back of the North Wind</em>. <a href="https://en.wikipedia.org/wiki/File:At_the_back_of_the_North_Wind_(1919)_(14750901544).jpg">Wikimedia Commons</a>. Public domain.</small>
 
 This little poem comes from chapter 33 of George MacDonald’s *At the Back of the North Wind*, where the boy Diamond sings it to his baby sister as he holds her in his arms. The text below follows the George MacDonald Society’s [Selected Poems](https://george-macdonald.com/etexts/selected_poems.html); the novel’s text differs in a few words. A Chinese translation, dedicated to my three-month-old second daughter, is [here](/zh/george-macdonald-baby-poem/).
 
@@ -65,4 +63,4 @@ God thought about you, and so I am here.
 
 ![In a wood, a mother in a blue mantle sits against a tree with a sleeping infant in her lap; three angels in white gather close and play to them, one on a violin and one on a mandolin.](/images/george-macdonald-baby-poem/song-of-the-angels-bouguereau.webp)
 
-*William-Adolphe Bouguereau, Song of the Angels (La Vierge aux anges), 1881. Forest Lawn Museum. [Wikipedia](https://en.wikipedia.org/wiki/La_Vierge_aux_anges). Public domain.*
+<small>William-Adolphe Bouguereau, <em>Song of the Angels (La Vierge aux anges)</em>, 1881. Forest Lawn Museum. <a href="https://en.wikipedia.org/wiki/La_Vierge_aux_anges">Wikipedia</a>. Public domain.</small>
