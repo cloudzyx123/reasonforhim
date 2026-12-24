@@ -140,35 +140,6 @@ components:
       switcher: true
 
 content:
-  - name: cms_protection_test
-    label: CMS 保护测试（临时）
-    type: collection
-    path: test-fixtures/pages-cms-protection-20261224
-    format: yaml-frontmatter
-    subfolders: false
-    filename:
-      template: "{fields.urlName}.md"
-      field: false
-    commit:
-      templates:
-        create: "[skip ci] CMS 保护测试草稿：{path}"
-    fields:
-      - name: urlName
-        component: url_name
-      - name: title
-        component: article_title
-      - name: description
-        component: article_description
-      - name: pubDate
-        component: publication_date
-      - name: section
-        component: article_section
-      - name: draft
-        component: article_draft
-      - name: body
-        component: visual_body
-
-
   - name: chinese_articles
     label: 中文文章（新建与编辑）
     type: collection
