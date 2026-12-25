@@ -448,13 +448,17 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "unknown",
+          "state": "sent",
           "createdAt": 1798184166157,
           "updatedAt": 1798184166157,
           "retryAt": 0,
-          "code": "MUTATION_IN_FLIGHT",
+          "code": null,
           "attemptAt": 1798184166157,
-          "url": "https://reasonforhim.com/en/scripture-speaks-for-itself/"
+          "url": "https://reasonforhim.com/en/scripture-speaks-for-itself/",
+          "postId": "6b2e1d281444d0e1aa32ee3f",
+          "bufferStatus": "sent",
+          "sentAt": "2026-12-25T07:37:12.327Z",
+          "submittedAt": 1798184166157
         }
       ]
     }
