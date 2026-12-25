@@ -461,6 +461,19 @@
           "submittedAt": 1798184166157
         }
       ]
+    },
+    "e57ec3a7aa52ebc21e250e55b145b8a3": {
+      "url": "https://reasonforhim.com/zh/scripture-speaks-for-itself/",
+      "planned": true,
+      "targets": [
+        {
+          "channelId": "6b05aad08541f09ecb8b43c3",
+          "state": "pending",
+          "createdAt": 1798184166157,
+          "updatedAt": 1798184166157,
+          "retryAt": 0
+        }
+      ]
     }
   }
 }
