@@ -322,9 +322,7 @@ coverAlt: 晨光照在木桌上摊开的圣经，窗边投下枝叶的影子，�
 
 **原文出处**　John M. Frame, “Scripture Speaks for Itself,” in *God’s Inerrant Word: An International Symposium on the Trustworthiness of Scripture*, ed. John Warwick Montgomery (Minneapolis: Bethany Fellowship, 1974), 178–200。后收入弗雷姆《西方哲学与神学史》（*A History of Western Philosophy and Theology*, 2015），附录 I。
 
-**译文说明**　安妮的[中译文](https://eddyemma.com/translations/20250710-johnframe-annie-bible-authority/)原载于 Eddy & Emma 的博客。本文经译者安妮授权转载，由 Richard Zhang 据[作者网站所载英文版](https://frame-poythress.org/scripture-speaks-for-itself/)校订。经文引语主要采用《和合本》上帝版。原注选录，重新编号。编者按及标明“校注”的文字由校者所加。
-
-**延伸阅读**　[译者安妮的微信文章](https://mp.weixin.qq.com/s/sObldFp8W7Da_W_iWDqkqw)
+**译文说明**　[中译文](https://mp.weixin.qq.com/s/sObldFp8W7Da_W_iWDqkqw)原载于微信公众号「安妮毛毛」。本文经译者安妮授权转载，由 Richard Zhang 据[作者网站所载英文版](https://frame-poythress.org/scripture-speaks-for-itself/)校订。经文引语主要采用《和合本》上帝版。原注选录，重新编号。编者按及标明“校注”的文字由校者所加。
 
 未经许可，请勿转载。
 
