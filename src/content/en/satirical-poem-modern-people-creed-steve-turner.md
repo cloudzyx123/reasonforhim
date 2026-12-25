@@ -117,6 +117,6 @@ Steve Turner, an English journalist, wrote “Creed” in 1993. The poem is quot
 
 "Can Man Live Without God?" The answer is "No!"...But we try all the time....
 
-![Cover of the original English edition of Can Man Live Without God by Ravi Zacharias.](/images/satirical-poem-modern-people-creed-steve-turner/can-man-live-without-god-cover-en.webp)
+<p><img src="/images/satirical-poem-modern-people-creed-steve-turner/can-man-live-without-god-cover-en.webp" alt="Cover of a later English edition of Can Man Live Without God by Ravi Zacharias, showing a church notice board under a gabled roof." width="360" height="549" loading="lazy" /></p>
 
-<small>Ravi Zacharias, <em>Can Man Live Without God</em> (Dallas: Word Publishing, 1994)</small>
+<small>Ravi Zacharias, <em>Can Man Live Without God</em> (first published 1994). Cover of a later edition.</small>

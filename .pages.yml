@@ -1108,7 +1108,7 @@ content:
     path: src/content/en
     format: yaml-frontmatter
     subfolders: false
-    exclude: [we-are-not-a-dream-of-god.md, half-firewood-half-god.md, a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md, tea-at-four.md, sam-kamaleson-street-testimony.md, how-404-pages-became-an-exhibition.md, israeli-stamps-isaiah-hope.md, the-ultimate-fallacy.md, god-is-dead-chesterton-vs-nietzsche.md]
+    exclude: [we-are-not-a-dream-of-god.md, half-firewood-half-god.md, a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven.md, tea-at-four.md, sam-kamaleson-street-testimony.md, how-404-pages-became-an-exhibition.md, israeli-stamps-isaiah-hope.md, the-ultimate-fallacy.md, god-is-dead-chesterton-vs-nietzsche.md, satirical-poem-modern-people-creed-steve-turner.md]
     filename:
       template: "{fields.urlName}.md"
       field: false
@@ -1327,6 +1327,52 @@ content:
         type: code
         label: Body (Markdown, footnotes protected)
         description: Keep the footnote references, definitions, and position marker when editing.
+        options:
+          format: markdown
+
+  - name: modern_people_creed_english_article
+    label: Creed by Steve Turner (verse protection)
+    type: file
+    path: src/content/en/satirical-poem-modern-people-creed-steve-turner.md
+    format: yaml-frontmatter
+    operations:
+      create: false
+      rename: false
+      delete: false
+    fields:
+      - name: urlName
+        component: url_name
+        readonly: true
+      - name: title
+        component: article_title
+      - name: description
+        component: article_description
+      - name: coverImage
+        component: article_cover
+      - name: coverAlt
+        component: article_cover_alt
+      - name: pubDate
+        component: publication_date
+      - name: updatedDate
+        component: updated_date
+      - name: section
+        component: article_section
+      - name: tags
+        component: article_tags
+      - name: draft
+        component: article_draft
+      - name: attribution
+        component: article_attribution
+      - name: series
+        component: article_series
+      - name: translationId
+        component: translation_id
+      - name: contentFormat
+        component: article_content_format
+      - name: body
+        type: code
+        label: Body (Markdown, verse lines protected)
+        description: Keep the two trailing spaces that break the verse lines, and the size of the book cover image.
         options:
           format: markdown
 
