@@ -3,8 +3,10 @@ urlName: a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-
 section: scripture
 title: 一封沉痛的挽回书信——再思教会自由化和LGBT运动
 description: 2024年，联合卫理公会废除有关同性恋的禁令。一位在宣教禾场事奉的弟兄写信给他当年受洗的教会，忍痛断绝关系，也呼唤他们重新悔改。
+coverImage: /images/a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement/letter-writer-cover.webp
+coverAlt: 插画：一位蓄须的男子在石柱前伏案写信。
 pubDate: 2024-08-15
-updatedDate: 2026-12-23
+updatedDate: 2026-12-25
 tags:
   - 基督教性伦理
   - 婚姻

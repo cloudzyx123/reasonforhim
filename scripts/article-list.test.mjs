@@ -216,6 +216,7 @@ test('both languages ship a date-sorted catalogue, working thumbnails, and clean
 test('reviewed body images take priority in the archive, with language-specific picks', async () => {
   const expected = {
     zh: {
+      'a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement': 'letter-writer-cover.webp',
       'a-kid-asks-if-my-parents-dont-believe-in-jesus-can-they-go-to-heaven': 'christ-blessing-the-children.webp',
       'ai-faith-john-lennox': 'bruegel-tower-of-babel.webp',
       'augustine-confessions-astrology-confusion-three-modern-versions': 'ldy2cxny7.webp',
@@ -229,6 +230,7 @@ test('reviewed body images take priority in the archive, with language-specific 
       'three-objections-to-fairy-tales-and-cs-lewiss-response': 'raphael-saint-george-and-the-dragon.webp',
     },
     en: {
+      'a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement': 'letter-writer-cover.webp',
       'sam-kamaleson-street-testimony': 'madras-street-1945.jpg',
       'tea-at-four': 'tea-afternoon.webp',
     },
@@ -240,11 +242,6 @@ test('reviewed body images take priority in the archive, with language-specific 
       const [img] = nodes(row, node => node.tagName === 'img');
       assert.ok(attr(img, 'src').endsWith(`/${id}/${file}-160.webp`), `${lang}/${id} uses its own article image`);
       assert.ok(attr(img, 'alt').trim());
-    }
-    if (lang === 'zh') {
-      const [row] = nodes(document, node => attr(node, 'data-post') === 'a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement');
-      const [img] = nodes(row, node => node.tagName === 'img');
-      assert.equal(attr(img, 'src'), '/_thumbs/editorial/grace.webp-160.webp');
     }
   }
 });

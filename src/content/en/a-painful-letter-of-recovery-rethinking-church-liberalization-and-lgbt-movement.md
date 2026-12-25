@@ -3,7 +3,10 @@ urlName: a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-
 section: scripture
 title: "A Painful Letter to My Church: Rethinking Church Liberalization and the LGBT Movement"
 description: After the United Methodist Church lifted its bans on gay clergy and same-sex weddings, a brother on the mission field wrote to the church where he was baptized.
+coverImage: /images/a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement/letter-writer-cover.webp
+coverAlt: Illustration of a bearded man writing a letter at a desk before stone columns.
 pubDate: 2026-12-23
+updatedDate: 2026-12-25
 tags:
   - Christian Sexual Ethics
   - Homosexuality

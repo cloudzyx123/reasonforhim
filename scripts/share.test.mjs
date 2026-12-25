@@ -47,11 +47,12 @@ test('built article uses the same canonical URL throughout, with static links an
   assert.ok(nodes(tree, node => attr(node, 'data-progress-fill') !== undefined).length);
 });
 
-test('articles advertise their own JPEG cover when available and retain the section fallback', async () => {
+test('articles advertise their own JPEG cover', async () => {
   for (const [lang, slug, expectedPath] of [
     ['zh', 'sam-kamaleson-street-testimony', '/share/zh/sam-kamaleson-street-testimony.jpg'],
     ['en', 'tea-at-four', '/share/en/tea-at-four.jpg'],
-    ['zh', 'a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement', '/share/grace.jpg'],
+    ['zh', 'a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement', '/share/zh/a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement.jpg'],
+    ['en', 'a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement', '/share/en/a-painful-letter-of-recovery-rethinking-church-liberalization-and-lgbt-movement.jpg'],
   ]) {
     const tree = parse(fs.readFileSync(`dist/${lang}/${slug}/index.html`, 'utf8'));
     const meta = (key, value) => attr(nodes(tree, node => node.tagName === 'meta' && attr(node, key) === value)[0], 'content');
