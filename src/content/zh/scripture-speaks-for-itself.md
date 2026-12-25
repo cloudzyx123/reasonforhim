@@ -14,7 +14,11 @@ tags:
   - 翻译
 updatedDate: '2026-12-25'
 draft: false
+coverImage: /images/scripture-speaks-for-itself/morning-light.webp
+coverAlt: 晨光照在木桌上摊开的圣经，窗边投下枝叶的影子，桌旁有一把空椅
 ---
+
+![晨光照在木桌上摊开的圣经，窗边投下枝叶的影子，桌旁有一把空椅](/images/scripture-speaks-for-itself/morning-light.webp)
 
 **编者按**　有人说：“我信的是上帝，又不是一本书，何必那么看重圣经？”<br><br>
 不妨顺着这句话再问下去。你所信的这位上帝，你是从哪里认识他的？你怎么知道自己的罪已经蒙了赦免？若有一天，上帝的心意与你的心意相左，你又从何得知？<br><br>
