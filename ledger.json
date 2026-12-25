@@ -448,10 +448,13 @@
       "targets": [
         {
           "channelId": "6b05aad08541f09ecb8b43c3",
-          "state": "pending",
+          "state": "unknown",
           "createdAt": 1798184166157,
           "updatedAt": 1798184166157,
-          "retryAt": 0
+          "retryAt": 0,
+          "code": "MUTATION_IN_FLIGHT",
+          "attemptAt": 1798184166157,
+          "url": "https://reasonforhim.com/en/scripture-speaks-for-itself/"
         }
       ]
     }
